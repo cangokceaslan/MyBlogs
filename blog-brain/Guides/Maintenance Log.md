@@ -17,3 +17,8 @@
 
 - Verified access to the Next.js App Router revalidation guide in Google Chrome. Added the browser requirement to the shared maintenance guide for future research chats.
 - Next round: include the Chrome requirement in the research brief and record any access gaps with the source.
+
+## 2026-12-17 · First reader signal
+
+- Verified one public developer question in Chrome and linked it from the Next.js candidate. Separated the reported behavior from the documented API contract.
+- Next round: collect another independent signal or verify the versioned mutation and navigation sequence when an example is authorized.

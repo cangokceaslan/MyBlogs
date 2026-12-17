@@ -13,10 +13,11 @@ For trending topics, separate a real change from reader demand. Google Trends us
 
 ## Next.js rendering follow-up
 
-- **Logged:** 2026-12-17. **State:** verify reader need.
+- **Logged:** 2026-12-17. **State:** reader question observed, reproduction pending.
 - **Observed change:** Next.js 16 introduced Cache Components with partial prerendering and `use cache`. The current revalidation guide distinguishes setups with Cache Components enabled from the previous caching model. [Next.js 16 announcement](https://nextjs.org/blog/next-16), [Revalidating with Cache Components](https://nextjs.org/docs/app/getting-started/revalidating), [Caching without Cache Components](https://nextjs.org/docs/app/guides/caching-without-cache-components)
-- **Potential reader question:** Which revalidation guidance applies when maintaining a Next.js App Router project, and what configuration determines the answer? This is an editorial hypothesis. Reader demand and reproduction remain open.
+- **Reader question:** A developer using Next.js 16 and Cache Components reported an unexpected fetch after tag revalidation and inconsistent freshness on link navigation. This gives one concrete reader problem. The report does not establish frequency or a framework defect. Checked in Google Chrome on 2026-12-17. [Next.js discussion #91785](https://github.com/vercel/next.js/discussions/91785)
+- **Scope:** Explain what data the user who performed a mutation should see immediately and what a later visitor may see during background revalidation. The official guide distinguishes immediate expiration with `updateTag` in Server Actions from stale-while-revalidate with `revalidateTag(tag, "max")`. The timing reported in the discussion still needs reproduction. [Next.js revalidation guide](https://nextjs.org/docs/app/getting-started/revalidating)
 - **Overlap:** The read-only Studio example already covers SSR, CSR and ISR. Use the existing slug in [[Studio/Studio Article Schema]] when checking coverage. A candidate follow-up should contribute a versioned decision or reproducible comparison.
-- **Promotion evidence needed:** A real question or recurring confusion, a version and configuration matrix, and an example verified under relevant configurations. Record deployment context if it changes the result.
+- **Promotion evidence needed:** Record the exact Next.js version, Cache Components setting, build mode, and deployment context. In a later authorized reproduction, compare the mutation response, first navigation, and later refresh for each tag API. Use request timestamps and observed rendered values to distinguish a background refresh from a browser navigation. Keep the candidate in discovery until the observed behavior is reproducible.
 
 Use [[Research/Technical Blogging Practices]] for ways to turn discoveries into useful explanations and [[Templates/Article Brief]] when moving a candidate into editorial work.
