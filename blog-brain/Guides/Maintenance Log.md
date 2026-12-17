@@ -95,3 +95,8 @@
 
 - Verified Google guidance on lists and W3C guidance on row and column headers in Chrome. Added criteria for choosing a compact table, a list, or prose.
 - Inspected the local article table stylesheet and documented the narrow-screen handoff check. Next round: verify live semantic headers during a suitable read-only review before relying on them.
+
+## 2026-12-17 · Accessible links and citations
+
+- Verified Google Search Central and W3C link-purpose guidance in Chrome. Added actionable link checks to the indexed SEO note and Studio handoff.
+- Inspected the local article renderer's treatment of absolute and root-relative links. Next round: include link labels, destination versions, and navigation behavior in an authorized read-only review of a suitable example.

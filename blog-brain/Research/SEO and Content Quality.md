@@ -8,6 +8,14 @@ English counterpart to [[Araştırma/SEO-Kalite-Chat]].
 - **Visual accessibility:** Describe useful images in context, mark purely decorative images with empty alt text where supported, name the action for functional images, and give complex diagrams equivalent text. Keep text readable and retain useful captions and sources.
 - **Quality gate:** Verify claims, dates and versions, links and writing intent. Review title, headings and snippet-friendly summary. Check accessible images, descriptive links, and readable mobile layout. Use search essentials as a technical check and treat visibility as an outcome to observe.
 
+## Links that help readers and support claims
+
+- Place source links close to the claim they support. Link to the specific section or version when available, and keep the full evidence record in the article brief.
+- Use concise labels that tell the reader where they will go or what they can do. Read the labels by themselves during review. If context is necessary, put it in the same sentence, paragraph, list item, or table cell. Give links with different purposes distinct labels.
+- Link to a related public article when it answers a prerequisite or offers a relevant next step. Check the destination and anchor. Keep internal references to editorial notes in the vault.
+
+Google's link guidance covers crawlable links and informative link text. W3C's link-purpose guidance explains what context can make a link understandable to assistive-technology users. Both sources were checked in Chrome on 17 December 2026. [Google Search Central: Link best practices](https://developers.google.com/search/docs/crawling-indexing/links-crawlable), [W3C: Understanding link purpose in context](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html)
+
 ## Original source links
 
 - [Creating helpful, reliable, people-first content — Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
