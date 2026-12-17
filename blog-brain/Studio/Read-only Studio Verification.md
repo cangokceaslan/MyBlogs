@@ -35,3 +35,7 @@ In Chrome at a temporary viewport of 320 × 750 CSS pixels on 17 December 2026, 
 ### Keyboard interaction at narrow width
 
 A separate Chrome pass at 320 × 750 CSS pixels reached the cover preview button, all four code-copy controls, and the table wrapper using Tab. With focus on the table wrapper, one Right Arrow press increased its horizontal scroll offset from 0 to 40 pixels. Tab then moved focus out of the wrapper. The cover and copy buttons were not activated. These observations establish focus and table scrolling for this sample in the tested Chrome session. They do not establish control activation, focus visibility, or other browser behavior. The viewport override was reset.
+
+### Cover preview keyboard activation
+
+On the published sample in Chrome on 17 December 2026, Tab reached the cover button and Enter opened a dialog marked `aria-modal="true"`. Focus moved to the close button. Tab and Shift+Tab stayed on that button in the observed preview. Escape dismissed the dialog and returned focus to the opening button. These checks are consistent with the corresponding expectations in the [W3C APG modal dialog pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/). They cover the existing cover preview in Chrome. Inline images and copy-button activation were not tested.

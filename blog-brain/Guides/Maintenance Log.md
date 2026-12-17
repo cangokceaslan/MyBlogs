@@ -170,3 +170,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Verified keyboard focus on the existing published sample's cover preview, four copy controls, and table wrapper at a narrow viewport. Measured horizontal table scrolling and focus exit. Reset the viewport.
 - Updated the Studio handoff with observed behavior and remaining activation checks. Next round: preserve this distinction when reviewing other public content or an authorized preview.
+
+## 2026-12-17 · Public cover preview interaction
+
+- Verified the existing cover preview in Chrome with keyboard input and checked W3C APG modal dialog guidance. Recorded focus entry, containment, Escape dismissal, and return to the opener.
+- Updated accessibility guidance and the Studio handoff while retaining the limits of the sample. Next round: review inline images separately if a suitable public example is available.
