@@ -44,3 +44,8 @@
 
 - Verified Google Technical Writing's peer-editing and sample-code guidance in Chrome. Added a review template for reproducibility, tone, specific findings and editorial decisions.
 - Linked the template from the article brief, reviewer role and blog voice note. Next round: review how the handoff records source freshness and changes after a published article is revised.
+
+## 2026-12-17 · Published article maintenance
+
+- Verified Google guidance on article dates and freshness in Chrome. Inspected Studio's source mapping for publication and modified metadata.
+- Added an article maintenance guide and revision record to the brief. Next round: review the read-only Studio/MCP verification process so future contract checks can be repeated and compared.

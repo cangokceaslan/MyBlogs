@@ -11,6 +11,6 @@ The article note is the working record. Copy [[Templates/Article Brief]] to `Art
 | Review | Check technical evidence first. Read the draft aloud for flow, then check links, SEO, and accessibility. | Each blocking issue resolved or explicitly deferred by the editor |
 | Studio-ready | Map fields, separate cover and body images, and prepare the handoff. | Approved local package with unresolved issues visible |
 
-Capture dated signals in the [[Research/Discovery Register]]. Use [[Research/Technical Blogging Practices]] to seed discovery and [[Research/Research Index]] for review criteria. Track future maintenance by recording affected versions and a review trigger. For the original process, see [[Rehber/Editoryal Akış|Turkish editorial workflow]].
+Capture dated signals in the [[Research/Discovery Register]]. Use [[Research/Technical Blogging Practices]] to seed discovery and [[Research/Research Index]] for review criteria. Use [[Guides/Article Maintenance]] to track affected versions, source checks, and corrections. For the original process, see [[Rehber/Editoryal Akış|Turkish editorial workflow]].
 
 For blog voice, give one concrete moment that explains why the author investigated, then show the observation and its implication. Apply the two review passes in [[Research/Technical Blog Voice]]. Invite feedback about a specific configuration, example, or observation when it would help readers or improve the article.
