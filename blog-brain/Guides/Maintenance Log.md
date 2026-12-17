@@ -112,3 +112,8 @@
 - Added local graph navigation instructions, hub aliases and tags, and links among article, research, editorial, Studio, and AgenticOS notes. Preserved Turkish examples and exact live labels where needed.
 - Opened the README local graph in Obsidian 1.15.1 and verified the English property labels and connected hubs. AgenticOS still showed Blog Brain in an existing workflow review scope. No execution or saved workflow edits were performed.
 - Next round: continue source research, including verified attribution records for visual assets, and check external AgenticOS references if new saved workflows are added.
+
+## 2026-12-17 · Visual origin and credit
+
+- Added indexed Creative Commons guidance based on Chrome verification. Connected asset identity, applicable terms, edits, and visible credit to the visual-production guide and brief.
+- Next round: verify how public metadata and preview crops affect image credit and alt-text checks before using an asset in an authorized handoff.
