@@ -165,3 +165,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Measured the already public article at 320 CSS pixels in Chrome. Its comparison table overflow was contained within the local wrapper, and the document and article widths matched their respective scroll widths.
 - Linked the measured result to the handoff. Next round: verify keyboard reachability on an appropriate read-only sample. No viewport settings were retained.
+
+## 2026-12-17 · Narrow keyboard interaction
+
+- Verified keyboard focus on the existing published sample's cover preview, four copy controls, and table wrapper at a narrow viewport. Measured horizontal table scrolling and focus exit. Reset the viewport.
+- Updated the Studio handoff with observed behavior and remaining activation checks. Next round: preserve this distinction when reviewing other public content or an authorized preview.

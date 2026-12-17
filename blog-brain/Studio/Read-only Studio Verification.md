@@ -31,3 +31,7 @@ A read-only DOM check in Google Chrome on 17 December 2026 found `<html lang="tr
 ### Narrow public rendering
 
 In Chrome at a temporary viewport of 320 × 750 CSS pixels on 17 December 2026, the published sample's document width and scroll width were both 320 pixels. The article width and scroll width were both 288 pixels. The table wrapper was 288 pixels wide with 680 pixels of scrollable content and computed horizontal overflow set to `auto`. The wrapper exposed no explicit `tabindex`. That attribute observation does not establish keyboard reachability. The preview and clipboard controls were not activated, and the temporary viewport override was reset.
+
+### Keyboard interaction at narrow width
+
+A separate Chrome pass at 320 × 750 CSS pixels reached the cover preview button, all four code-copy controls, and the table wrapper using Tab. With focus on the table wrapper, one Right Arrow press increased its horizontal scroll offset from 0 to 40 pixels. Tab then moved focus out of the wrapper. The cover and copy buttons were not activated. These observations establish focus and table scrolling for this sample in the tested Chrome session. They do not establish control activation, focus visibility, or other browser behavior. The viewport override was reset.
