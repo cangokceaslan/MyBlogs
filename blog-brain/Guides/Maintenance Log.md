@@ -85,3 +85,8 @@
 
 - Checked the existing public schema sample in Chrome. Confirmed the rendered heading, derived cover text, code-copy controls, and comparison table in the accessibility tree.
 - Next round: retain source findings separately from observed public behavior. Verify semantic headers and relevant inline image behavior only when a suitable example is available.
+
+## 2026-12-17 · Claim evidence in drafts
+
+- Rechecked Google Search Central's guidance on clear sourcing and first-hand work in Chrome. Added practical wording and evidence requirements for documented claims, observations, inferences and open questions.
+- Connected the guidance to the article brief's claim table. Next round: review how evidence and accessibility checks inform the choice between a comparison table and prose in a Studio handoff.

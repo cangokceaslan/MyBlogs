@@ -20,9 +20,11 @@ cover_id: ""
 
 ## Evidence
 
-| Claim | Source and location | Version, date or environment | Status |
-| --- | --- | --- | --- |
-| | | | open |
+Use [[Research/Blog Writing Research#Carry evidence into the draft|the evidence guidance]] to distinguish a source statement, a direct observation, and an inference.
+
+| Claim | Basis and source location | Version, date or environment | Observation or caveat | Status |
+| --- | --- | --- | --- | --- |
+| | | | | open |
 
 ## Visual plan
 
