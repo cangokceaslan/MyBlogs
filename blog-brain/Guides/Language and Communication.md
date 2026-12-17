@@ -19,6 +19,17 @@ For example, “Önbellek geçersiz kılma işleminin gerçekleştirilmesinin ar
 4. Define unfamiliar abbreviations on first use. Give the English equivalent in parentheses when readers are likely to encounter it in documentation or code. Keep one term for the rest of the article.
 5. Match title, subtitle, body, captions and alt text to the article's language. In an English article, write idiomatic English throughout.
 
+## Language pass for a technical article
+
+| Text | Review decision |
+| --- | --- |
+| Explanations, instructions, title, subtitle, captions, and alt text | Write in the requested article language. Read a short section aloud and replace awkward translated phrasing with natural wording that keeps the same scope. |
+| Commands, API symbols, filenames, and configuration keys | Copy spelling from the relevant version and use code formatting. Explain the role of the token in the surrounding sentence. |
+| Interface labels and error output | Show the literal label or output from the observed version or locale, and explain what it means in the article language. Avoid translating text the reader must locate verbatim. |
+| Terms with competing translations | Record the chosen form and the reason in the article brief if the choice affects a central claim. Use the same term in body copy, figures, and captions. |
+
+The Turkish-first policy is a Blog Brain editorial decision. Microsoft lists a Turkish localization guide as a product-language reference. Google Developer Documentation supports a conversational tone and distinct code styling. The source pages and the Turkish guide listing were checked in Chrome on 17 December 2026. [Microsoft localization style guides](https://learn.microsoft.com/en-us/globalization/reference/microsoft-style-guides), [Google voice and tone](https://developers.google.com/style/tone), [Google code in text](https://developers.google.com/style/code-in-text)
+
 ## Working with the reader
 
 Address the reader directly where they have a choice to make or an action to take. Use first person for observations the author made. In project updates, state the result, its evidence, and any decision or unresolved point that affects the next step. Give technical detail where it helps the reader verify or act.

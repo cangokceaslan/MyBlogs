@@ -16,6 +16,7 @@ cover_id: ""
 
 - Reader, starting knowledge, question, and expected outcome
 - Format, scope, target version, and distinctive contribution
+- Terminology choices if they affect understanding, and the UI language if examples quote interface labels. See [[Guides/Language and Communication#Language pass for a technical article|the language pass]].
 - Link to the [[Research/Discovery Register|discovery signal]], including date, related articles, and overlap decision
 
 ## Evidence

@@ -17,7 +17,7 @@ Use these English notes for day-to-day editorial work. Working summaries link to
 | Studio title, subtitle, metadata, and search snippets | [[Research/Studio Search Metadata]] | |
 | Search infrastructure and editorial scoring | [[Research/SEO and Quality Supplement]] | [[Research/Source Notes/SEO and Quality Initial Research]] |
 | Chrome-checked writing, terminology, captions, and table headers | [[Research/Writing and Visual Source Checks]] | |
-| Sentence clarity and Turkish technical terminology | [[Research/Communication-Style-Side]] | |
+| Sentence clarity and Turkish technical terminology | [[Guides/Language and Communication]] | [[Research/Communication-Style-Side]] |
 | Author voice, reader relationship, and technical flow | [[Research/Technical Blog Voice]] | |
 | First-person technical blogging practices | [[Research/Technical Blogging Practices]] | |
 | Topic signals and candidate evidence | [[Research/Discovery Register]] | |

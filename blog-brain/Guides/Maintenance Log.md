@@ -140,3 +140,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Checked visual focus and non-color cues in Chrome. Added an evidence table for consequential diagram elements and benchmark values to the visual brief and documented the caption and text-equivalent review.
 - Next round: assess whether copy-ready visual equivalents and article claims remain aligned during a future authorized review.
+
+## 2026-12-17 · Language review pass
+
+- Checked Microsoft’s localization guide listing and Google’s tone and code style guidance in Chrome. Added a decision table for localized prose, exact code symbols, UI labels and technical terminology.
+- Linked the pass from the article brief and research index. Next round: check language consistency across exported body, subtitle, media captions and Studio metadata when a relevant review is authorized.
