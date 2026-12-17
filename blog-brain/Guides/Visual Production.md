@@ -19,3 +19,14 @@ Use [[Research/Accessible Visuals]] for source-backed design and export checks.
 5. Record review status, export filename, MIME, dimensions, byte count, alt, and rights. After a separately authorized upload, record the completed file ID for the cover and CDN URL for inline images. Verify the live draft layout and mobile crop during that authorized review.
 
 A cover is attached through an article's file relation. An inline image travels inside Markdown. The public article source uses the cover as video fallback when a YouTube ID resolves, and displays the cover directly when there is no resolved video. See [[Studio/Studio Article Schema]] and [[Studio/Studio Handoff]].
+
+## Review before handoff
+
+| Check | What to verify |
+| --- | --- |
+| Editorial cover | The subject is recognizable at thumbnail size and important content survives cropping. Keep any unique technical explanation in the article body. |
+| Screenshot | The image shows the claimed state and version. Crop to the relevant UI. Inspect the export for identifiable or sensitive information. Put commands and messages the reader may need to copy in article text. |
+| Diagram or benchmark | Compare labels, arrow directions, units, and values against the evidence. Read the text equivalent on its own and check that it explains the same relationship or result. |
+| All assets | Confirm filename, file type, rights, and intended placement. Review narrow and wide layouts. For inline images, check the alt and any adjacent explanation in context. |
+
+The inspected Studio article page derives the cover alt from the title. Reserve author-written equivalents for inline Markdown or the surrounding article text. See [[Studio/Studio Article Schema]] for the observed boundary.

@@ -13,5 +13,6 @@ article_language: tr
 - Production method, prompt and iteration history
 - Provenance, license, attribution and reviewer
 - Export filename, MIME, dimensions, and byte count
-- Alt text, caption, and long description where needed
+- Inline alt text, caption, and exact location of any equivalent prose or table
+- Claim or interface state to verify, narrow and wide review result, and any blocker
 - Studio file ID or CDN URL after authorized upload

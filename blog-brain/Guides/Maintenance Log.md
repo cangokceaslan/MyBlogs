@@ -23,3 +23,9 @@
 - Removed the topic-specific candidate from the discovery register. Kept its general evidence intake and the separate Studio schema verification record.
 - Checked first-person blogging sources and technical self-editing guidance in Chrome. Added author voice, narrative flow, and reader feedback checks to the editorial workflow and research index.
 - Next round: extend comparisons across technical bloggers and turn verified practices into reusable review prompts. Give each research chat its own source note and coordinate Chrome use before starting concurrent work.
+
+## 2026-12-17 · Visual evidence and accessibility
+
+- Verified W3C guidance for complex images and Google Images guidance for filenames, surrounding text and useful alt in Chrome.
+- Added export checks to the visual guide and brief. Inspected how Studio's public article, listing card, and video fallback derive cover alt and documented a practical handoff for inline text equivalents.
+- Next round: compare first-person technical writing and illustration methods with the shared review criteria. Confirm actual page rendering during a future authorized preview.
