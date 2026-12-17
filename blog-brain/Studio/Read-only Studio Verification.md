@@ -27,3 +27,7 @@ None of the ten H2–H4 headings in the article body had an ID, and the body had
 ### Published language signals
 
 A read-only DOM check in Google Chrome on 17 December 2026 found `<html lang="tr">`, no `lang` on the article body element, Open Graph locale `tr_TR`, and `BlogPosting.inLanguage` of `tr-TR` on the existing Turkish sample. The local root and article layouts account for those values. A future English article can be authored in English in the vault, while the inspected public implementation has no per-article language field. The test does not establish behavior on a deployed English article. [W3C: Language of Page](https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html) explains how HTML language information helps user agents choose suitable processing and pronunciation.
+
+### Narrow public rendering
+
+In Chrome at a temporary viewport of 320 × 750 CSS pixels on 17 December 2026, the published sample's document width and scroll width were both 320 pixels. The article width and scroll width were both 288 pixels. The table wrapper was 288 pixels wide with 680 pixels of scrollable content and computed horizontal overflow set to `auto`. The wrapper exposed no explicit `tabindex`. That attribute observation does not establish keyboard reachability. The preview and clipboard controls were not activated, and the temporary viewport override was reset.

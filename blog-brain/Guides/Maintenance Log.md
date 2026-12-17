@@ -160,3 +160,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Checked W3C reflow and keyboard guidance in Chrome. Added narrow view and keyboard prompts for prose, copy controls, preview controls and wide comparison elements.
 - Linked the prompts from the Studio handoff and kept local overflow styles separate from untested keyboard behavior. Next round: record actual preview outcomes when a relevant read-only review is authorized.
+
+## 2026-12-17 · Sample page reflow
+
+- Measured the already public article at 320 CSS pixels in Chrome. Its comparison table overflow was contained within the local wrapper, and the document and article widths matched their respective scroll widths.
+- Linked the measured result to the handoff. Next round: verify keyboard reachability on an appropriate read-only sample. No viewport settings were retained.
