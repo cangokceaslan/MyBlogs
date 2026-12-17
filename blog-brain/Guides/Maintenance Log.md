@@ -65,3 +65,8 @@
 - Preserved both English Side chat notes and indexed their local evidence. Applied the communication guidance to terminology and sentence review, and applied the visual decision matrix to the production guide.
 - The communication note reports that Chrome automation was unavailable in its session. The visual note uses existing vault references. The main chat left Chrome untouched while the research chats were assigned browser access.
 - Next round: recheck any source links that need fresh confirmation once Chrome is released. Use the two guides in the next authorized editorial review.
+
+## 2026-12-17 · Scoped AgenticOS retrieval
+
+- Inspected the local scoped tool implementation and execution inventory. Documented the difference between metadata search and bounded note reads, plus the ready-Brain and scope checks.
+- Next round: when Chrome is available again, recheck the external source links in the Side chat notes that still need fresh confirmation.
