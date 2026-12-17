@@ -145,3 +145,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Checked Microsoft’s localization guide listing and Google’s tone and code style guidance in Chrome. Added a decision table for localized prose, exact code symbols, UI labels and technical terminology.
 - Linked the pass from the article brief and research index. Next round: check language consistency across exported body, subtitle, media captions and Studio metadata when a relevant review is authorized.
+
+## 2026-12-17 · Rendered article language
+
+- Verified W3C language-of-page guidance and checked the published Turkish sample's HTML language, article-level override, Open Graph locale, and structured-data language in Chrome.
+- Linked the evidence to search metadata and the English-draft handoff. Next round: carry the distinction between editorial language and platform language into any authorized multilingual preview review.

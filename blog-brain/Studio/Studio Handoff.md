@@ -14,7 +14,7 @@ For same-page heading links, verify the rendered target. Browser fragments depen
 
 For tables, check on a narrow viewport and confirm that the essential conclusion is available in prose. The inspected article stylesheet wraps tables in horizontal overflow and gives the table a 680 px minimum width. In an authorized preview, verify actual header associations where comparisons depend on them. The inspected public sample had a column header row and no body-row headers or caption. See [[Studio/Read-only Studio Verification]] for current evidence limits.
 
-Before handing off, use [[Research/Studio Search Metadata]] to check the subtitle summary, canonical path, and the site-wide metadata language limitation for English copy.
+Before handing off, use [[Research/Studio Search Metadata]] to check the subtitle summary and canonical path. Review the headline, subtitle, body, captions, and alternative text in the requested article language. For English copy, record the [[Studio/Read-only Studio Verification#Published language signals|site-wide HTML and metadata language limitation]] in the handoff so it can be reviewed separately.
 
 Prefer the Studio detail form for operator review. The source has a JSON import option that merges a parsed file into local form state before Save. Check the visible fields after import, especially the category and cover relation. For a future API/MCP handoff, supply only changed fields and use a verified ID. After an ambiguous response, read current state before repeating any write or upload. Signed addresses and upload tickets belong only to the authorized transfer session.
 
