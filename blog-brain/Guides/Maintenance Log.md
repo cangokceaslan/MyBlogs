@@ -34,3 +34,8 @@
 
 - Verified guidance for snippets and meta tags using Google Chrome. Mapped the inspected Studio path, title, subtitle, keywords and cover to their metadata uses and recorded the site-wide language limitation.
 - Indexed the mapping and added a Studio handoff reference. Next round: compare how technical bloggers carry a clear promise from headline into the opening and retain actionable examples in the editorial guide.
+
+## 2026-12-17 · Technical blog openings
+
+- Checked primary writing examples from Josh W. Comeau and Julia Evans in Chrome. Added result-first, observed-surprise, and prediction-based opening patterns to the indexed voice note.
+- Connected the opening review to the article brief. Next round: extend peer-review guidance for technical examples and tone, with a reusable way to record reviewer observations.
