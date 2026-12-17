@@ -1,0 +1,14 @@
+# Editorial Workflow
+
+The article note is the working record. Copy [[Templates/Article Brief]] to `Articles/` when an article is authorized. Keep scope, sources, decisions, visual briefs, and Studio handoff linked from that note. The default article language is Turkish. Set `article_language: en` when requested.
+
+| Stage | Work | Exit evidence |
+| --- | --- | --- |
+| Discovery | Capture the actual question, reader skill level, a recent signal with its date, and a specific reason to cover the topic. Check the vault and use Studio read-only search for overlap when available. | One reader outcome, a distinctive contribution, and a proposed format |
+| Research | List material claims. Use primary docs, release notes, specs or reproducible observations. Record source section, version, date, and limitations. Investigate discrepancies. | Core claims supported, scoped, or marked open |
+| Outline | Put the answer early. Choose a tutorial, task guide, reference, explanation, or comparison. Assign one job per section and identify visual needs. | Scope, sections, and evidence mapped to the reader's questions |
+| Draft and visuals | Explain decisions, include versioned examples, and record what was tested. Brief each useful image. | Standalone Markdown and reviewed visual plan |
+| Review | Check factual accuracy, language, links, headings, technical reproducibility, accessibility, and search intent. | Each blocking issue resolved or explicitly deferred by the editor |
+| Studio-ready | Map fields, separate cover and body images, and prepare the handoff. | Approved local package with unresolved issues visible |
+
+Use [[Research/Technical Blogging Practices]] to seed discovery and [[Research/Research Index]] for review criteria. Track future maintenance by recording affected versions and a review trigger. For the original process, see [[Rehber/Editoryal Akış|Turkish editorial workflow]].

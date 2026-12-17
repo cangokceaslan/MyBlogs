@@ -1,0 +1,17 @@
+# Blog Brain
+
+This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspace in AgenticOS. Use it to discover topics, retain evidence, design visuals, and prepare Studio handoffs.
+
+| Start here | Use it for |
+| --- | --- |
+| [[Guides/Editorial Workflow]] | Move a topic from discovery through editorial sign-off |
+| [[Research/Research Index]] | Find research in English and preserved Turkish originals |
+| [[Guides/Agentic Editorial System]] | Coordinate roles, evidence, and human decisions |
+| [[Guides/AgenticOS Integration]] | Understand the installed Workspace, Brain, and MCP boundary |
+| [[Studio/Studio Article Schema]] | Verify field types, relations, defaults, and constraints |
+| [[Studio/Studio Handoff]] | Prepare the fields, media, and preview review |
+| [[Guides/Visual Production]] | Brief, generate, verify, and package editorial visuals |
+| [[Templates/Article Brief]] · [[Templates/Visual Brief]] | Start reusable work in Obsidian |
+| [[Guides/Vault Maintenance and Delivery]] · [[Guides/Maintenance Log]] | Maintain and deliver vault changes |
+
+Vault documentation is in English. Articles default to Turkish (`tr`). Use English (`en`) when the user explicitly requests it. The original Turkish guides and research remain available through the English notes.
