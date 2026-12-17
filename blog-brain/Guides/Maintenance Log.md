@@ -155,3 +155,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Verified Obsidian's path and property search syntax in Chrome. Documented the existing stage vocabulary with criteria and native queue filters, and linked the state decisions from the workflow and article brief.
 - Next round: apply the filters to an authorized article once one exists. The vault currently contains an article index and templates, so a nonempty queue was not tested.
+
+## 2026-12-17 · Reflow and keyboard preview prompts
+
+- Checked W3C reflow and keyboard guidance in Chrome. Added narrow view and keyboard prompts for prose, copy controls, preview controls and wide comparison elements.
+- Linked the prompts from the Studio handoff and kept local overflow styles separate from untested keyboard behavior. Next round: record actual preview outcomes when a relevant read-only review is authorized.
