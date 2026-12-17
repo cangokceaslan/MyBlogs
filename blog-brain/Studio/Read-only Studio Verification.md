@@ -17,3 +17,9 @@ On 17 December 2026, all five read calls above succeeded against the existing ex
 Opened the already published [schema sample](https://www.cangokceaslan.com/yazi/nextjs-react-ssr-csr-isr-karsilastirma) in Google Chrome on 17 December 2026. The accessibility tree exposed the matching H1, the title-derived cover alt, the cover preview button, four code-copy controls, and a comparison table. This corroborates those visible features for that page.
 
 The observed table's first row appeared as cells in Chrome's accessibility tree. Semantic header associations remain unverified. The sample also did not establish the empty-alt inline image fallback or clipboard behavior. Keep those distinct from the source findings in [[Studio/Studio Article Schema]]. No form or copy controls were used.
+
+### Rendered HTML follow-up
+
+A read-only DOM check in Chrome on 17 December 2026 confirmed one table with a single `thead` row and four `th` cells. The observed table has no `scope` attributes, body-row header cells, or HTML caption. The first row is marked as headers in the HTML despite the earlier accessibility-tree display. This check establishes the markup and does not establish how every assistive technology announces the table.
+
+None of the ten H2–H4 headings in the article body had an ID, and the body had no fragment-only links. The published page included a canonical URL, `og:image`, `og:image:alt`, and a `summary_large_image` card. It had no Open Graph image width or height tags. Third-party card crops and clipboard behavior were not exercised. See [[Research/Studio Search Metadata]] for the local implementation.

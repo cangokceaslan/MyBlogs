@@ -130,3 +130,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 - Added links across writing evidence, SEO review, visual explanation, and article maintenance. Linked related stages from the editorial workflow. Kept existing paths, source notes, and AgenticOS references.
 - Validated 40 notes and 172 directed relationships, with zero unresolved targets or heading fragments. The full vault forms one component. Removing home, research index, provenance index, and navigation guide leaves one 36-note component, where the maintenance log is the only leaf. Before this pass the same filtered graph had a separate two-note SEO research branch. Confirmed the connected global graph in Obsidian 1.15.1 with orphans shown. Added a handoff check for public heading anchors based on MDN verified in Chrome and the inspected Studio renderer.
 - Next round: spot-check topic branches as new notes are added and record any live rendering limits independently of vault link validity.
+
+## 2026-12-17 · Live markup verification
+
+- Inspected the published schema sample's DOM in Chrome. Confirmed the table header elements, absent body-row headers and caption, and the absence of generated heading IDs in this sample.
+- Confirmed social image and alt metadata without image dimension tags. Updated the verification note, metadata research and handoff. Next round: use this evidence to choose content structures that remain clear across authorized previews.
