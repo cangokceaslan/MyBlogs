@@ -12,6 +12,8 @@ A cover introduces the subject and may appear in listings, social previews, or a
 
 Use a table for comparable options or exact values. Give it meaningful header labels, units and relevant version or test conditions. Use a diagram for branching, sequence or relationships. Put simple linear steps in a numbered list when it takes less effort to follow. Choose a screenshot when recognizing a real interface state matters, and keep copyable commands or error text in the article. Introduce each visual beside the question it answers, then tell the reader what to notice. See [[Research/Visual-Storytelling-Side|the visual storytelling note]] for the decision matrix and evidence checks.
 
+For a narrow layout, write the key comparison in prose so readers can understand it before scrolling across the full table. Use comparable units and describe missing values. If each row needs several sentences or there is only one decisive difference, consider short subsections or bullets. See [[Research/Writing and Visual Source Checks#When a table earns its place|the table and list guidance]].
+
 ## Brief to approved asset
 
 Use [[Research/Accessible Visuals]] for source-backed design and export checks. Write the caption or takeaway before producing the visual. For a table, identify its subject and use clear headers. See [[Research/Writing and Visual Source Checks]] for directly verified sources.

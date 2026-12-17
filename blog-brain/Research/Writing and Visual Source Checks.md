@@ -11,4 +11,8 @@ Verified directly in Google Chrome on 17 December 2026. The separate [[Research/
 | Google's code style guidance marks omissions explicitly and advises against click-to-copy for incomplete blocks. | Keep runnable examples complete and label excerpts before the block. Put expected or observed output in a separate block. [Google Developer Documentation Style Guide: Code samples](https://developers.google.com/style/code-samples) |
 | W3C WAI recommends using actual text where readers need to read text, and providing an equivalent when text must appear in an image. | Put commands, error messages, and essential labels in nearby copyable text. Keep the screenshot for recognition of the interface state. [W3C WAI: Images of Text](https://www.w3.org/WAI/tutorials/images/textual/) |
 
+## When a table earns its place
+
+Use a short paragraph for one finding, bullets for independent points, or numbered steps when order changes the result. Use a table when readers need to match rows to the same criteria repeatedly. Put the decision and units near the table. If headers must identify both a row and a column, W3C demonstrates using semantic header cells with explicit scope. A first column that looks like a header needs a render check when the relationship matters. Verified in Chrome on 17 December 2026. [Google Technical Writing: Lists and tables](https://developers.google.com/tech-writing/one/lists-and-tables), [W3C WAI: Tables with Two Headers](https://www.w3.org/WAI/tutorials/tables/two-headers/)
+
 These checks cover writing and visual design practices. Studio's live rendered table semantics were not tested.

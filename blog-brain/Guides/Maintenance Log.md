@@ -90,3 +90,8 @@
 
 - Rechecked Google Search Central's guidance on clear sourcing and first-hand work in Chrome. Added practical wording and evidence requirements for documented claims, observations, inferences and open questions.
 - Connected the guidance to the article brief's claim table. Next round: review how evidence and accessibility checks inform the choice between a comparison table and prose in a Studio handoff.
+
+## 2026-12-17 · Comparison tables and prose
+
+- Verified Google guidance on lists and W3C guidance on row and column headers in Chrome. Added criteria for choosing a compact table, a list, or prose.
+- Inspected the local article table stylesheet and documented the narrow-screen handoff check. Next round: verify live semantic headers during a suitable read-only review before relying on them.
