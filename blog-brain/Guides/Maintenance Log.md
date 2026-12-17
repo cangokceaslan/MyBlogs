@@ -39,3 +39,8 @@
 
 - Checked primary writing examples from Josh W. Comeau and Julia Evans in Chrome. Added result-first, observed-surprise, and prediction-based opening patterns to the indexed voice note.
 - Connected the opening review to the article brief. Next round: extend peer-review guidance for technical examples and tone, with a reusable way to record reviewer observations.
+
+## 2026-12-17 · Peer review record
+
+- Verified Google Technical Writing's peer-editing and sample-code guidance in Chrome. Added a review template for reproducibility, tone, specific findings and editorial decisions.
+- Linked the template from the article brief, reviewer role and blog voice note. Next round: review how the handoff records source freshness and changes after a published article is revised.

@@ -25,4 +25,4 @@ Read the headline, subtitle, and first few paragraphs together. A reviewer shoul
 1. **Technical pass:** Match findings to evidence and confirm versions, prerequisites, example output, caveats, and the boundary between observation and inference.
 2. **Blog pass:** Read the opening and transitions aloud. Keep the author's reason for investigating, the turning point, and a takeaway the reader can apply. Use the vocabulary that feels natural to a technical reader in the requested language. Give examples space to answer the question they were introduced for.
 
-If feedback is later available, log the specific question or correction, its evidence, and whether it calls for clarification or factual revision. Link any changed claim to the updated evidence. Use this with [[Guides/Editorial Workflow]].
+If feedback is later available, log the specific question or correction, its evidence, and whether it calls for clarification or factual revision. Link any changed claim to the updated evidence. Use this with [[Guides/Editorial Workflow]] and the [[Templates/Peer Review|peer review template]].

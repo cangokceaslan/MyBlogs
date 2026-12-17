@@ -36,6 +36,6 @@ Link a [[Templates/Visual Brief|visual brief]] for each needed asset. Record pla
 
 - [ ] Reader goal, language and scope are confirmed.
 - [ ] Headline, subtitle, opening and first example make the same promise. Use [[Research/Technical Blog Voice#Open with a result or a question the reader can test|the opening review]].
-- [ ] Technical claims, source links, code and caveats are reviewed.
+- [ ] Technical claims, source links, code and caveats are reviewed. Link the [[Templates/Peer Review|peer review]] and its decision.
 - [ ] Media, alt text and rights are reviewed.
 - [ ] [[Studio/Studio Handoff]] fields are ready. Keywords serialize as comma-separated text.
