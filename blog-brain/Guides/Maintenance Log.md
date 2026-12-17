@@ -175,3 +175,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Verified the existing cover preview in Chrome with keyboard input and checked W3C APG modal dialog guidance. Recorded focus entry, containment, Escape dismissal, and return to the opener.
 - Updated accessibility guidance and the Studio handoff while retaining the limits of the sample. Next round: review inline images separately if a suitable public example is available.
+
+## 2026-12-17 · Inline image verification coverage
+
+- Checked two existing published bodies in Chrome. Neither contained an inline image. Documented the limitation and retained the existing source evidence for Studio's inline image fallback.
+- Linked the separate checks for authored alt, rendered alt, and preview action name. Next round: apply the procedure only when a suitable existing image example is identified.

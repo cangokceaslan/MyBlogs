@@ -39,3 +39,9 @@ A separate Chrome pass at 320 × 750 CSS pixels reached the cover preview button
 ### Cover preview keyboard activation
 
 On the published sample in Chrome on 17 December 2026, Tab reached the cover button and Enter opened a dialog marked `aria-modal="true"`. Focus moved to the close button. Tab and Shift+Tab stayed on that button in the observed preview. Escape dismissed the dialog and returned focus to the opening button. These checks are consistent with the corresponding expectations in the [W3C APG modal dialog pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/). They cover the existing cover preview in Chrome. Inline images and copy-button activation were not tested.
+
+### Inline image coverage
+
+On 17 December 2026, two additional published articles were inspected in Chrome to find a body image. Both returned zero images inside the article body. They therefore provide no live evidence about the inline renderer. The initial MCP list request was cancelled after it stopped producing results. No upload or article modification was attempted. [Public sample A](https://www.cangokceaslan.com/yazi/nextjs-ile-wordpress-api-kullanarak-blog-sitesi-nasil-yapilir), [public sample B](https://www.cangokceaslan.com/yazi/nextjs-full-stack-uygulama-rehberi)
+
+When a suitable existing example is available, compare the authored alt text reported by a permitted read with the rendered image alt. Separately check the surrounding preview button's action name and keyboard behavior. An image with authored alt can verify preservation of that value. The empty-alt fallback requires an example with empty authored alt or a source-only finding. Link the exact checked example and state which cases it covers.

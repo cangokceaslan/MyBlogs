@@ -41,6 +41,6 @@ For a benchmark, keep the original data or its source, units, environment, and r
 | Editorial cover | The subject is recognizable at thumbnail size and important content survives cropping. Keep any unique technical explanation in the article body. |
 | Screenshot | The image shows the claimed state and version. Crop to the relevant UI. Inspect the export for identifiable or sensitive information. Put commands and messages the reader may need to copy in article text. |
 | Diagram or benchmark | Compare labels, arrow directions, units, and values against the evidence. Read the text equivalent on its own and check that it explains the same relationship or result. |
-| All assets | Confirm filename, file type, rights, and intended placement. Review narrow and wide layouts. For inline images, check the alt and any adjacent explanation in context. |
+| All assets | Confirm filename, file type, rights, and intended placement. Review narrow and wide layouts. For inline images, check the alt, any adjacent explanation, and the preview control’s action name in context. See [[Studio/Read-only Studio Verification#Inline image coverage|the inline verification procedure]]. |
 
 The inspected Studio article page derives the cover alt from the title. Reserve author-written equivalents for inline Markdown or the surrounding article text. See [[Studio/Studio Article Schema]] for the observed boundary.
