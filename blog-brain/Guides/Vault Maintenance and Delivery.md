@@ -9,6 +9,10 @@ Blog Brain is the durable editorial record for MyBlogs. Keep the working guides 
 3. Update the relevant guide and link the note from the [[Research/Research Index]]. Keep article work in `Articles/`, stable templates in `Templates/`, and Studio observations in `Studio/`. See the [[Studio/Studio Article Schema]] for the evidence boundaries and [[Guides/AgenticOS Integration]] for the local setup.
 4. Add an entry to [[Guides/Maintenance Log]] each round with the changed notes, verification, deferred work and next step. Keep Studio test metadata to field names, public paths and the minimum record identifiers needed for schema evidence.
 
+## Research in Google Chrome
+
+Use Google Chrome for web research and direct source verification. Include this requirement in every research chat brief. If Chrome access is unavailable, report the limitation and mark affected findings as awaiting Chrome verification. Record the source URL and observation date in the research note.
+
 ## Review and deliver
 
 At the end of completed research rounds, automatically commit the reviewed task-specific changes under `blog-brain/` and normally push to the repository's configured upstream. Review both tracked and new files, every staged path and the staged content. Exclude secrets, tickets, runtime configuration, unrelated edits, generated local workspace state, and unrelated media. Leave pre-existing staged work alone.

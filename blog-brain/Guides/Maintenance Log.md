@@ -12,3 +12,8 @@
 - Added a discovery register and linked it from the English research index, editorial workflow, and article brief.
 - Checked Google Trends normalization, Web Platform Baseline, the Next.js 16 announcement and the two documented revalidation models. Logged a possible follow-up to the existing Studio example with reader demand and reproduction explicitly open.
 - Next round: attach actual public reader questions to candidates and verify examples only after a candidate is selected for editorial work. Refresh Studio and AgenticOS evidence before using their contracts for an authorized operation.
+
+## 2026-12-17 · Chrome research preference
+
+- Verified access to the Next.js App Router revalidation guide in Google Chrome. Added the browser requirement to the shared maintenance guide for future research chats.
+- Next round: include the Chrome requirement in the research brief and record any access gaps with the source.
