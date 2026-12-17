@@ -105,3 +105,10 @@
 
 - Added a single handoff record to the article brief for the reviewed revision, intended Studio target, media state, open issues, and editor decision.
 - Linked the record from the editorial workflow and Studio handoff. Excluded local Obsidian settings from delivery. Next round: cross-check the record against bilingual review and public preview evidence when a relevant authorized article is available.
+
+## 2026-12-17 · English vault and local graph navigation
+
+- Translated nine original Turkish notes into English, retaining their source URLs, examples, evidence, and origins. Moved them into the existing English folders and updated linked notes and local workspace file references. Kept the registered vault root and existing English note paths.
+- Added local graph navigation instructions, hub aliases and tags, and links among article, research, editorial, Studio, and AgenticOS notes. Preserved Turkish examples and exact live labels where needed.
+- Opened the README local graph in Obsidian 1.15.1 and verified the English property labels and connected hubs. AgenticOS still showed Blog Brain in an existing workflow review scope. No execution or saved workflow edits were performed.
+- Next round: continue source research, including verified attribution records for visual assets, and check external AgenticOS references if new saved workflows are added.

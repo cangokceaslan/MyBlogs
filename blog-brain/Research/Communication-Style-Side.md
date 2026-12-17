@@ -18,9 +18,9 @@ The default article language is Turkish. Use English when the user explicitly re
 
 Example:
 
-> Uzun ve yoğun biçim: “Bu yöntemin, veri kaynağının güncellenme sıklığına ve kullanıcıların güncel veriyi görme gereksinimine bağlı olarak farklı sonuçlar üretebilmesi nedeniyle, önbellek süresini belirlemeden önce kullanım senaryosunu incelemek gerekir.”
+> Long, dense version: “Bu yöntemin, veri kaynağının güncellenme sıklığına ve kullanıcıların güncel veriyi görme gereksinimine bağlı olarak farklı sonuçlar üretebilmesi nedeniyle, önbellek süresini belirlemeden önce kullanım senaryosunu incelemek gerekir.”
 >
-> Daha açık biçim: “Önbellek süresini kullanım senaryosuna göre belirleyin. Veri sık değişiyorsa kısa bir süre seçin. Kullanıcıların hemen güncel veriyi görmesi gerekiyorsa önbelleği ayrıca geçersiz kılın.”
+> Clearer version: “Önbellek süresini kullanım senaryosuna göre belirleyin. Veri sık değişiyorsa kısa bir süre seçin. Kullanıcıların hemen güncel veriyi görmesi gerekiyorsa önbelleği ayrıca geçersiz kılın.”
 
 The local Google Technical Writing note recommends reading a draft aloud, checking the reader's perspective, exposing assumptions, and shortening long sentences. See [[Research/Blog Writing Research]] and [[Research/Technical Blog Voice]].
 
@@ -69,7 +69,7 @@ Read the opening, headings, transitions, and examples aloud in the target langua
 | Flow | Each paragraph follows from the previous one without filler or abrupt jumps. |
 | Technical truth | Shortening the prose has not removed a prerequisite, caveat, or important condition. |
 
-Apply this note with [[Research/Technical Blog Voice]], [[Research/Blog Writing Research]], and [[Guides/Editorial Workflow]]. The original Turkish research remains in [[Araştırma/Blog-Yazimi-Chat]] and [[Araştırma/Blog-Yazimi]].
+Apply this note with [[Research/Technical Blog Voice]], [[Research/Blog Writing Research]], and [[Guides/Editorial Workflow]]. The translated source notes are [[Research/Source Notes/Blog Writing Side Chat]] and [[Research/Source Notes/Blog Writing Initial Research]].
 
 ## Existing local source trail
 

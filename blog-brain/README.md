@@ -1,3 +1,10 @@
+---
+aliases:
+  - Blog Brain Home
+tags:
+  - vault/home
+---
+
 # Blog Brain
 
 This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspace in AgenticOS. Use it to discover topics, retain evidence, design visuals, and prepare Studio handoffs.
@@ -6,7 +13,7 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | --- | --- |
 | [[Guides/Editorial Workflow]] | Move a topic from discovery through editorial sign-off |
 | [[Guides/Language and Communication]] | Write clear sentences and make consistent Turkish terminology choices |
-| [[Research/Research Index]] | Find research in English and preserved Turkish originals |
+| [[Research/Research Index]] | Find research and its translated source trail |
 | [[Guides/Agentic Editorial System]] | Coordinate roles, evidence, and human decisions |
 | [[Guides/AgenticOS Integration]] | Understand the installed Workspace, Brain, and MCP boundary |
 | [[Studio/Studio Article Schema]] | Verify field types, relations, defaults, and constraints |
@@ -15,4 +22,6 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | [[Articles/Article Index]] · [[Templates/Article Brief]] · [[Templates/Visual Brief]] | Find article work and start reusable briefs |
 | [[Guides/Vault Maintenance and Delivery]] · [[Guides/Maintenance Log]] | Maintain and deliver vault changes |
 
-Vault documentation is in English. Articles default to Turkish (`tr`). Use English (`en`) when the user explicitly requests it. The original Turkish guides and research remain available through the English notes.
+Vault documentation is in English. Articles default to Turkish (`tr`). Use English (`en`) when the user explicitly requests it. The original evidence is available in English translations linked from the working notes.
+
+Use [[Guides/Obsidian Navigation]] to explore a topic in Local graph and trace a note back to its sources or next step.

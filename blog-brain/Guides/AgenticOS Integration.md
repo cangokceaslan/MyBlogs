@@ -1,3 +1,10 @@
+---
+aliases:
+  - AgenticOS Hub
+tags:
+  - operations/agenticos
+---
+
 # AgenticOS Integration
 
 **MyBlogs** is the Workspace. **Blog Brain** is its external read-only Second Brain at `MyBlogs/blog-brain`. The installed AgenticOS 0.2.0 displayed the Brain as **Ready**, showed the Workspace membership, and indexed the ten notes present during initial registration. The app's graph detects vault notes independently of a workflow. Workspace membership grants knowledge access. A writable output folder requires its own Source registration.
@@ -12,4 +19,6 @@ The scoped tool implementation checks the selected Brain and workflow scope befo
 
 For a future workflow, bind the Workspace and Brain explicitly, configure inputs for reader question, language, version, and optional article path, then review the expected result. Start with conversation output when execution is authorized. File output requires an explicitly selected writable Source. Keep credentials and runtime configuration outside the vault.
 
-Local evidence is listed in [[Rehber/AgenticOS Kurulumu|the original Turkish setup record]], including the AgenticOS user guide and execution inventory and override source files.
+Local evidence is listed in [[Guides/AgenticOS Setup Record|the setup record]], including the AgenticOS user guide and execution inventory and override source files.
+
+Use [[Research/Research Index]] for indexed evidence and [[Guides/Agentic Editorial System]] for editorial ownership. Use [[Studio/Read-only Studio Verification]] for Studio contract verification.

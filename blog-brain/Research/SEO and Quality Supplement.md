@@ -1,6 +1,6 @@
 # SEO and Quality Supplement
 
-English counterpart to [[Araştırma/SEO-Kalite]]. Source access recorded on 17 December 2026.
+Working summary of [[Research/Source Notes/SEO and Quality Initial Research]]. Source access recorded on 17 December 2026.
 
 - Deliver original value and enough detail for the reader to finish the task. Show expertise through reproducible work, actual versions, environment, expected results and limitations. Use clear sources and bylines where relevant.
 - Give text a readable structure and keep it current as technical behavior changes. Record the scope of real updates. Check relevant old articles and broken links.
@@ -10,10 +10,10 @@ English counterpart to [[Araştırma/SEO-Kalite]]. Source access recorded on 17 
 
 ## Original source links
 
-- [Yararlı, güvenilir ve insan odaklı içerik oluşturma](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-- [SEO Başlangıç Rehberi](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
-- [Google Search nasıl çalışır?](https://developers.google.com/search/docs/fundamentals/how-search-works)
-- [Tarama ve dizine alma SSS](https://developers.google.com/search/help/crawling-index-faq)
-- [Başlık bağlantılarını etkileme](https://developers.google.com/search/docs/appearance/title-link)
-- [Site görünümü SSS](https://developers.google.com/search/help/site-appearance-faq)
-- [Arama görünümüne genel bakış](https://developers.google.com/search/docs/appearance/)
+- [Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+- [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+- [How Google Search works](https://developers.google.com/search/docs/fundamentals/how-search-works)
+- [Crawling and indexing FAQ](https://developers.google.com/search/help/crawling-index-faq)
+- [Influencing title links](https://developers.google.com/search/docs/appearance/title-link)
+- [Site appearance FAQ](https://developers.google.com/search/help/site-appearance-faq)
+- [Search appearance overview](https://developers.google.com/search/docs/appearance/)

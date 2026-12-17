@@ -1,0 +1,14 @@
+---
+tags:
+  - editorial/workflow
+---
+
+# Editorial Workflow Quick Reference
+
+1. **Discovery.** Record the reader's question, prior knowledge, and the decision the article should enable. Find a distinct angle or concrete example. If similar articles may exist, search Studio by title and keywords using read-only tools.
+2. **Research.** List the claims that support the article. Keep the primary source, section, access date, version and evidence. Investigate conflicts. Record when an example has not been run locally.
+3. **Draft.** Copy the [[Templates/Basic Article Draft|basic draft template]]. State the result and scope early. Order headings around the reader's questions. Give versions and conditions for examples.
+4. **Review.** Read the body on its own. Compare claims with citations, check code and links, and finish the title and subtitle. Apply the writing and SEO criteria in the [[Research/Source Notes/Research Provenance Index|research trail]].
+5. **Studio-ready.** Compare body and fields with the [[Studio/Studio Article Schema|schema]]. Verify the category and cover record. Keep vault metadata outside the body. This marks editorial readiness for handoff.
+
+Stages are `idea` → `research` → `draft` → `review` → `studio-ready`. Return a claim to research when evidence is missing. Keep article work in [[Articles/Article Index|Articles]]. See [[Guides/Editorial Workflow]] for the full workflow.

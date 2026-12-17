@@ -1,6 +1,6 @@
 # Blog Writing Supplement
 
-English counterpart to [[Araştırma/Blog-Yazimi]].
+Working summary of [[Research/Source Notes/Blog Writing Initial Research]].
 
 1. Narrow the topic to a particular reader, problem, and result. Choose one question, and write its promise in a single sentence.
 2. Break that question into verifiable claims. Prefer primary documents, specifications, release notes, source code and direct observations. Add trusted secondary sources for context. Check author qualifications, evidence, date, bias, and links. Compare independent sources where a claim is consequential, and note conflicts or missing evidence.
@@ -12,8 +12,8 @@ English counterpart to [[Araştırma/Blog-Yazimi]].
 
 ## Original source links
 
-- [Google’ın insan-öncelikli içerik rehberi](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-- [Kaynakları değerlendirme genel rehberi](https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/general_guidelines.html)
-- [Birincil ve ikincil kaynaklara giriş](https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/where_to_begin.html)
-- [Web’de kullanıcılar nasıl okur?](https://www.nngroup.com/articles/how-users-read-on-the-web/)
-- [Google SEO başlangıç rehberi](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+- [Google people-first content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+- [General guidelines for evaluating sources](https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/general_guidelines.html)
+- [Introduction to primary and secondary sources](https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/where_to_begin.html)
+- [How users read on the web](https://www.nngroup.com/articles/how-users-read-on-the-web/)
+- [Google SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)

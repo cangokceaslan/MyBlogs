@@ -1,6 +1,6 @@
 # Blog Writing Research
 
-English counterpart to [[Araştırma/Blog-Yazimi-Chat]].
+Working summary of [[Research/Source Notes/Blog Writing Side Chat]].
 
 - **Discover:** Capture a real problem in the reader's words and the action or decision they need to make. Record role, initial knowledge and constraints. Test hypotheses about reader needs against questions, feedback or examples. Search vocabulary is one discovery signal.
 - **Research and scope:** Turn the need into a measurable reader outcome. Check official docs, primary material, source version and reproducible examples. Define scope and boundaries before drafting. Plan what the article contributes beyond existing material.

@@ -1,6 +1,6 @@
 # SEO and Content Quality
 
-English counterpart to [[Araştırma/SEO-Kalite-Chat]].
+Working summary of [[Research/Source Notes/SEO and Quality Side Chat]].
 
 - **Intent and value:** Identify the reader's question and expected outcome. Use their terminology naturally. Add first-hand experience, testing, analysis or a worked comparison. Include enough detail to complete the reader's task.
 - **Title and structure:** Keep titles distinct, clear, accurate and short enough to scan. Establish one clear page heading and organize subsections around questions or decisions. Check that the title and opening deliver the same promise.

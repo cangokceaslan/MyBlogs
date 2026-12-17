@@ -1,14 +1,21 @@
+---
+aliases:
+  - Research Hub
+tags:
+  - research/index
+---
+
 # Research Index
 
-Use these English notes for day-to-day editorial work. English counterparts link to the preserved Turkish originals and retain their source URLs. The two Side chat notes below synthesize local vault material. The communication note records that Chrome was unavailable for new source checks during that session.
+Use these English notes for day-to-day editorial work. Working summaries link to English translations of the original research and retain their source URLs. The two Side chat notes below synthesize local vault material. The communication note records that Chrome was unavailable for new source checks during that session.
 
-| Area | English | Preserved Turkish note |
+| Area | English | Translated source note |
 | --- | --- | --- |
-| Reader intent, scope, structure and editing | [[Research/Blog Writing Research]] | [[Araştırma/Blog-Yazimi-Chat]] |
-| Detailed discovery, evidence and maintenance practices | [[Research/Blog Writing Supplement]] | [[Araştırma/Blog-Yazimi]] |
-| Search intent, titles, links and accessible images | [[Research/SEO and Content Quality]] | [[Araştırma/SEO-Kalite-Chat]] |
+| Reader intent, scope, structure and editing | [[Research/Blog Writing Research]] | [[Research/Source Notes/Blog Writing Side Chat]] |
+| Detailed discovery, evidence and maintenance practices | [[Research/Blog Writing Supplement]] | [[Research/Source Notes/Blog Writing Initial Research]] |
+| Search intent, titles, links and accessible images | [[Research/SEO and Content Quality]] | [[Research/Source Notes/SEO and Quality Side Chat]] |
 | Studio title, subtitle, metadata, and search snippets | [[Research/Studio Search Metadata]] | |
-| Search infrastructure and editorial scoring | [[Research/SEO and Quality Supplement]] | [[Araştırma/SEO-Kalite]] |
+| Search infrastructure and editorial scoring | [[Research/SEO and Quality Supplement]] | [[Research/Source Notes/SEO and Quality Initial Research]] |
 | Chrome-checked writing, terminology, captions, and table headers | [[Research/Writing and Visual Source Checks]] | |
 | Sentence clarity and Turkish technical terminology | [[Research/Communication-Style-Side]] | |
 | Author voice, reader relationship, and technical flow | [[Research/Technical Blog Voice]] | |
@@ -17,4 +24,4 @@ Use these English notes for day-to-day editorial work. English counterparts link
 | Choosing and placing tables, diagrams, and images | [[Research/Visual-Storytelling-Side]] | |
 | Accessible images, diagrams and charts | [[Research/Accessible Visuals]] | |
 
-Apply findings in [[Guides/Editorial Workflow]], [[Guides/Language and Communication]], and [[Guides/Visual Production]]. The [[Araştırma/Kaynak Dizini|original Turkish index]] records where the earlier notes came from.
+Apply findings in [[Guides/Editorial Workflow]], [[Guides/Language and Communication]], and [[Guides/Visual Production]]. The [[Research/Source Notes/Research Provenance Index|research provenance index]] records where the earlier notes came from.

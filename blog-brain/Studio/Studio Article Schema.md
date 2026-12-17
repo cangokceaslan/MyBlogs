@@ -1,6 +1,13 @@
+---
+aliases:
+  - Studio Hub
+tags:
+  - studio/schema
+---
+
 # Studio Article Schema
 
-Verified on 17 December 2026 with read-only `list_articles`, `get_articles`, and `get_article_preview`, and local Studio source at `f009494`. The example is “Next.js ve React: SSR, CSR ve ISR Arasındaki Farklar ve Doğru Kullanım Alanları” (`684f10e232a5b78a64d442e8`). See [[Studio/Studio Yazı Şeması|the preserved Turkish verification note]] for the full evidence record and source paths.
+Verified on 17 December 2026 with read-only `list_articles`, `get_articles`, and `get_article_preview`, and local Studio source at `f009494`. The example is “Next.js ve React: SSR, CSR ve ISR Arasındaki Farklar ve Doğru Kullanım Alanları” (`684f10e232a5b78a64d442e8`). See [[Studio/Studio Schema Evidence Record|the translated verification evidence]] for the full evidence record and source paths.
 
 Repeat the field and relation checks using [[Studio/Read-only Studio Verification]].
 
@@ -35,3 +42,5 @@ These Mongo fields have no `required` flag, and the detail form has no HTML `req
 **Cover accessibility.** In the inspected source, the public article detail derives cover alt from the article title. The article card and YouTube fallback also compute their own title-based alt. The cover relation carries a file ID and the inspected field contracts expose no custom cover-alt property. Inline image alt belongs in Markdown. Source paths: `src/screens/Landing/Article/index.tsx`, `src/components/Landing/ArticleCard/index.tsx`, and `src/components/Landing/ArticleYoutubePlayer/index.tsx`. The live renderer was not tested in this review.
 
 **Inline rendering.** The inspected public article uses `ReactMarkdown` with `remark-gfm`. Its image renderer wraps inline images in a preview button and replaces empty alt text with title-derived fallback text. Avoid relying on empty Markdown alt to make an inline Studio image decorative. Fenced examples mapped to `CodeBlock` expose a copy button for the rendered block text. Clearly identify excerpts and keep runnable examples complete. Sources: `src/screens/Landing/Article/index.tsx` and `src/components/CodeBlock/index.tsx`. These behaviors were inspected in source. A live preview was outside this review.
+
+From the schema, open [[Studio/Studio Handoff]] to prepare a local package or [[Research/Studio Search Metadata]] to check how fields feed the public renderer.
