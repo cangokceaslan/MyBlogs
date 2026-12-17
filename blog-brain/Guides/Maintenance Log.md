@@ -135,3 +135,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Inspected the published schema sample's DOM in Chrome. Confirmed the table header elements, absent body-row headers and caption, and the absence of generated heading IDs in this sample.
 - Confirmed social image and alt metadata without image dimension tags. Updated the verification note, metadata research and handoff. Next round: use this evidence to choose content structures that remain clear across authorized previews.
+
+## 2026-12-17 · Evidence for diagrams and measurements
+
+- Checked visual focus and non-color cues in Chrome. Added an evidence table for consequential diagram elements and benchmark values to the visual brief and documented the caption and text-equivalent review.
+- Next round: assess whether copy-ready visual equivalents and article claims remain aligned during a future authorized review.

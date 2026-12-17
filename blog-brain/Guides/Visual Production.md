@@ -28,6 +28,12 @@ For a cover, record separately what survives the article-card crop and what need
 
 A cover is attached through an article's file relation. An inline image travels inside Markdown. The public article source uses the cover as video fallback when a YouTube ID resolves, and displays the cover directly when there is no resolved video. See [[Studio/Studio Article Schema]] and [[Studio/Studio Handoff]].
 
+## Verify a diagram or measured visual
+
+Write the outcome the reader should understand before drafting the visual. For a diagram, give each meaningful connector a verb and record what its direction or line style means. Map consequential nodes, arrows, and branches to a source section or an observed test. Mark a planned state or inference directly where the reader could otherwise mistake it for production behavior.
+
+For a benchmark, keep the original data or its source, units, environment, and relevant comparison conditions. Record transformations such as grouping or changing the scale. Keep one supported takeaway in the caption and enough detail in adjacent prose or a table for the reader to recover the result. Use text labels, symbols, or patterns alongside color. [Google Technical Writing: Illustrating](https://developers.google.com/tech-writing/two/illustrations), [W3C: Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
+
 ## Review before handoff
 
 | Check | What to verify |

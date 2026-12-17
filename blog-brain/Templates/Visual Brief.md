@@ -17,3 +17,13 @@ article_language: tr
 - Inline alt text, caption, and exact location of any equivalent prose or table
 - Claim or interface state to verify, narrow and wide review result, and any blocker
 - Studio file ID or CDN URL after authorized upload
+
+## Evidence for technical visuals
+
+Use this table for relationships or measurements that affect the reader's interpretation.
+
+| Visual element | Meaning, units, or condition | Source section or observation | Status |
+| --- | --- | --- | --- |
+| | | | Open |
+
+Check that the caption and text equivalent state the same supported result. See [[Guides/Visual Production#Verify a diagram or measured visual|technical visual review]].
