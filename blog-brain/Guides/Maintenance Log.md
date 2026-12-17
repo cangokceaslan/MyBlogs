@@ -150,3 +150,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Verified W3C language-of-page guidance and checked the published Turkish sample's HTML language, article-level override, Open Graph locale, and structured-data language in Chrome.
 - Linked the evidence to search metadata and the English-draft handoff. Next round: carry the distinction between editorial language and platform language into any authorized multilingual preview review.
+
+## 2026-12-17 · Article queue and review state
+
+- Verified Obsidian's path and property search syntax in Chrome. Documented the existing stage vocabulary with criteria and native queue filters, and linked the state decisions from the workflow and article brief.
+- Next round: apply the filters to an authorized article once one exists. The vault currently contains an article index and templates, so a nonempty queue was not tested.

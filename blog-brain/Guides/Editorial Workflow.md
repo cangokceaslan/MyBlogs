@@ -31,4 +31,4 @@ Capture dated signals in the [[Research/Discovery Register]]. Use [[Research/Tec
 
 For blog voice, give one concrete moment that explains why the author investigated, then show the observation and its implication. Apply the two review passes in [[Research/Technical Blog Voice]]. Invite feedback about a specific configuration, example, or observation when it would help readers or improve the article.
 
-Start at [[Articles/Article Index]] for article notes. Connect research through [[Research/Research Index]] and use [[Guides/Agentic Editorial System]] when more than one role works on a draft.
+Update the article property when the editor changes its stage. Use the [[Articles/Article Index#Article queue|Article Index queue]] to find work by stage. Connect research through [[Research/Research Index]] and use [[Guides/Agentic Editorial System]] when more than one role works on a draft.

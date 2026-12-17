@@ -12,6 +12,8 @@ cover_id: ""
 
 # Article Brief
 
+Set `status` using the [[Articles/Article Index#Article queue|article queue stages]]. Update it when the evidence or editor decision changes the next action.
+
 ## Reader and outcome
 
 - Reader, starting knowledge, question, and expected outcome
