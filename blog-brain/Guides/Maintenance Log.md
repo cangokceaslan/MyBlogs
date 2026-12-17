@@ -80,3 +80,8 @@
 
 - Verified Google code-sample guidance and W3C guidance on images of text in Chrome. Added checks for complete runnable blocks and copyable commands, errors, and output.
 - Inspected Studio's inline image fallback alt and code-block copy behavior. Updated the schema and visual guide. Next round: compare local renderer observations against an authorized read-only preview when available.
+
+## 2026-12-17 · Public rendering evidence
+
+- Checked the existing public schema sample in Chrome. Confirmed the rendered heading, derived cover text, code-copy controls, and comparison table in the accessibility tree.
+- Next round: retain source findings separately from observed public behavior. Verify semantic headers and relevant inline image behavior only when a suitable example is available.
