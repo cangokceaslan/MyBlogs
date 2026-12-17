@@ -5,7 +5,7 @@ Link the article brief and record the reviewed revision, review date, language, 
 ## Technical pass
 
 - For material claims, read the cited section and check the version or environment.
-- For each central code example, record prerequisites, expected output, observed output, and what was actually run. Mark an unrun example `not run`. Mark fragments and pseudocode explicitly.
+- For each central code example, record prerequisites, expected output, observed output, and what was actually run. Mark an unrun example `not run`. Label fragments and pseudocode immediately before the block. Separate runnable source from output, and check that a screenshot does not contain the only copy of commands or errors.
 - Point out important consequences a reader would need before applying an example. Include the exact location and the smallest change that would resolve the issue.
 
 ## Blog pass
