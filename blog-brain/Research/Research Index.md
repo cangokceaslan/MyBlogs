@@ -8,6 +8,7 @@ Use these English notes for day-to-day editorial work. Each counterpart links to
 | Detailed discovery, evidence and maintenance practices | [[Research/Blog Writing Supplement]] | [[Araştırma/Blog-Yazimi]] |
 | Search intent, titles, links and accessible images | [[Research/SEO and Content Quality]] | [[Araştırma/SEO-Kalite-Chat]] |
 | Search infrastructure and editorial scoring | [[Research/SEO and Quality Supplement]] | [[Araştırma/SEO-Kalite]] |
+| Author voice, reader relationship, and technical flow | [[Research/Technical Blog Voice]] | |
 | First-person technical blogging practices | [[Research/Technical Blogging Practices]] | |
 | Topic signals and candidate evidence | [[Research/Discovery Register]] | |
 | Accessible images, diagrams and charts | [[Research/Accessible Visuals]] | |
