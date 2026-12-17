@@ -49,3 +49,8 @@
 
 - Verified Google guidance on article dates and freshness in Chrome. Inspected Studio's source mapping for publication and modified metadata.
 - Added an article maintenance guide and revision record to the brief. Next round: review the read-only Studio/MCP verification process so future contract checks can be repeated and compared.
+
+## 2026-12-17 · Repeatable Studio verification
+
+- Repeated five read-only MCP calls for the existing schema sample. Confirmed list/detail/preview body behavior and verified the related category and cover record IDs against separate lookups.
+- Linked the evidence procedure from the schema and AgenticOS integration guide. Next round: review and index the Side chat's Turkish communication research once it is available. Leave Chrome to that chat until its research is complete.

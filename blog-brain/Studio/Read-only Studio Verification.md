@@ -1,0 +1,13 @@
+# Read-only Studio Verification
+
+Use this procedure when a Studio contract claim needs refreshing. The Studio tools are available in the Codex context that already exposes the server. See [[Guides/AgenticOS Integration]] for the separate AgenticOS execution boundary.
+
+1. Use `list_articles` with a known title fragment. Confirm the intended match and record only the identity and fields needed for comparison. If the query is ambiguous, resolve the record before continuing.
+2. Use `get_articles` and `get_article_preview` with the same ID. Compare field presence, primitive types, relation IDs, and body equality. Record types or lengths instead of copying private drafts or full article bodies.
+3. Use `get_article_categories` and `get_files` with the linked record IDs when relation evidence is needed. For a cover, compare ID, MIME, size type and upload state. A file metadata response is sufficient for this check.
+4. Inspect the local model, form, and MCP tool schema for defaults, constraints and required inputs. A read response establishes observed shape. Source inspection establishes the local implementation. Mark any differences, and keep deployed write behavior open when it has not been verified.
+5. Log the date, source revision, calls used, observations, and open items in the vault. Keep credentials, signed links, and upload tickets out of the evidence record.
+
+## Verified read sample
+
+On 17 December 2026, all five read calls above succeeded against the existing example in [[Studio/Studio Article Schema]]. Detail and preview returned the same 5,910-character Markdown body. List omitted the body. Category and cover IDs matched between detail and preview and the separate entity lookups. The preview expanded the category body and detail omitted it. The file metadata reported `image/png`, a string byte count, and uploaded status. Local Studio HEAD was `f009494`. No cover bytes were retrieved. The sample confirms observed shapes for this record. Null, omitted fields and production-specific write behavior still need separate evidence.

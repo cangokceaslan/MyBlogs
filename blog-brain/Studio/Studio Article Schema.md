@@ -2,6 +2,8 @@
 
 Verified on 17 December 2026 with read-only `list_articles`, `get_articles`, and `get_article_preview`, and local Studio source at `f009494`. The example is “Next.js ve React: SSR, CSR ve ISR Arasındaki Farklar ve Doğru Kullanım Alanları” (`684f10e232a5b78a64d442e8`). See [[Studio/Studio Yazı Şeması|the preserved Turkish verification note]] for the full evidence record and source paths.
 
+Repeat the field and relation checks using [[Studio/Read-only Studio Verification]].
+
 | Field | MongoDB type and default | MCP and observed behavior |
 | --- | --- | --- |
 | Title · `title` | String, null | Required to create over MCP. Trimmed 1–300 characters. Optional on update. |
