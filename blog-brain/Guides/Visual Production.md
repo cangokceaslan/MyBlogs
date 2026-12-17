@@ -24,6 +24,8 @@ Use [[Research/Accessible Visuals]] for source-backed design and export checks. 
 4. Write alt text for the image's purpose in context and match the article language. Use an empty alt for decorative images where the renderer supports it. For Studio inline images, the inspected renderer adds fallback alt and a preview button. Leave out purely decorative inline images when they add no reader value. Explain complex information in body text or a data table. Add a caption when readers need source, conditions, or interpretation. [W3C WAI Images Tutorial](https://www.w3.org/WAI/tutorials/images/)
 5. Record review status, export filename, MIME, dimensions, byte count, alt, and rights. After a separately authorized upload, record the completed file ID for the cover and CDN URL for inline images. Verify the live draft layout and mobile crop during that authorized review.
 
+Use [[Research/Blog Cover Art]] for the cover brief and prompt structure.
+
 For a cover, record separately what survives the article-card crop and what needs checking in a share preview. The same cover is shared across surfaces in the inspected source. See [[Research/Studio Search Metadata#Share preview image|the share metadata mapping]].
 
 A cover is attached through an article's file relation. An inline image travels inside Markdown. The public article source uses the cover as video fallback when a YouTube ID resolves, and displays the cover directly when there is no resolved video. See [[Studio/Studio Article Schema]] and [[Studio/Studio Handoff]].

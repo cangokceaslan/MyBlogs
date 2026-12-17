@@ -180,3 +180,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Checked two existing published bodies in Chrome. Neither contained an inline image. Documented the limitation and retained the existing source evidence for Studio's inline image fallback.
 - Linked the separate checks for authored alt, rendered alt, and preview action name. Next round: apply the procedure only when a suitable existing image example is identified.
+
+## 2026-12-17 · Cover art research and pause
+
+- Added a linked cover research note using previously verified sources and the inspected Studio cover mapping. Documented subject selection, prompt preparation, crop review, technical accuracy, accessibility, and provenance.
+- The Side chat was opened without a research prompt before the stop request. No delegated research, image generation, Studio update, or publication was started. Future work is paused at the user's request.
