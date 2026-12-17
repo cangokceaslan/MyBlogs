@@ -11,4 +11,4 @@ The article note is the working record. Copy [[Templates/Article Brief]] to `Art
 | Review | Check factual accuracy, language, links, headings, technical reproducibility, accessibility, and search intent. | Each blocking issue resolved or explicitly deferred by the editor |
 | Studio-ready | Map fields, separate cover and body images, and prepare the handoff. | Approved local package with unresolved issues visible |
 
-Use [[Research/Technical Blogging Practices]] to seed discovery and [[Research/Research Index]] for review criteria. Track future maintenance by recording affected versions and a review trigger. For the original process, see [[Rehber/Editoryal Akış|Turkish editorial workflow]].
+Capture dated signals in the [[Research/Discovery Register]]. Use [[Research/Technical Blogging Practices]] to seed discovery and [[Research/Research Index]] for review criteria. Track future maintenance by recording affected versions and a review trigger. For the original process, see [[Rehber/Editoryal Akış|Turkish editorial workflow]].

@@ -9,6 +9,7 @@ Use these English notes for day-to-day editorial work. Each counterpart links to
 | Search intent, titles, links and accessible images | [[Research/SEO and Content Quality]] | [[Araştırma/SEO-Kalite-Chat]] |
 | Search infrastructure and editorial scoring | [[Research/SEO and Quality Supplement]] | [[Araştırma/SEO-Kalite]] |
 | First-person technical blogging practices | [[Research/Technical Blogging Practices]] | |
+| Topic signals and candidate evidence | [[Research/Discovery Register]] | |
 | Accessible images, diagrams and charts | [[Research/Accessible Visuals]] | |
 
 Apply findings in [[Guides/Editorial Workflow]] and [[Guides/Visual Production]]. The [[Araştırma/Kaynak Dizini|original Turkish index]] records where the earlier notes came from.

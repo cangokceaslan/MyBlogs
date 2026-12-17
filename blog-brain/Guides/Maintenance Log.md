@@ -6,3 +6,9 @@
 - Verified Studio schema with read-only MCP plus local source. Added a local Studio handoff and separate cover and inline-image guidance.
 - Preserved Turkish research and verification notes. Added linked English counterparts, first-person technical blogging research, accessibility guidance, and reusable article and visual briefs.
 - Next round: collect reader questions and dated technical discovery signals in their own linked research notes. Recheck the schema and render behavior before any future authorized Studio handoff.
+
+## 2026-12-17 · Discovery intake
+
+- Added a discovery register and linked it from the English research index, editorial workflow, and article brief.
+- Checked Google Trends normalization, Web Platform Baseline, the Next.js 16 announcement and the two documented revalidation models. Logged a possible follow-up to the existing Studio example with reader demand and reproduction explicitly open.
+- Next round: attach actual public reader questions to candidates and verify examples only after a candidate is selected for editorial work. Refresh Studio and AgenticOS evidence before using their contracts for an authorized operation.

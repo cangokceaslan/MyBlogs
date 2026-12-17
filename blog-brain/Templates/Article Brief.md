@@ -16,7 +16,7 @@ cover_id: ""
 
 - Reader, starting knowledge, question, and expected outcome
 - Format, scope, target version, and distinctive contribution
-- Discovery signal, date, related articles, and overlap decision
+- Link to the [[Research/Discovery Register|discovery signal]], including date, related articles, and overlap decision
 
 ## Evidence
 
