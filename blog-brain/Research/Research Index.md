@@ -1,6 +1,6 @@
 # Research Index
 
-Use these English notes for day-to-day editorial work. Each counterpart links to its Turkish original and retains its source URLs.
+Use these English notes for day-to-day editorial work. English counterparts link to the preserved Turkish originals and retain their source URLs. The two Side chat notes below synthesize local vault material. The communication note records that Chrome was unavailable for new source checks during that session.
 
 | Area | English | Preserved Turkish note |
 | --- | --- | --- |
@@ -9,9 +9,11 @@ Use these English notes for day-to-day editorial work. Each counterpart links to
 | Search intent, titles, links and accessible images | [[Research/SEO and Content Quality]] | [[Araştırma/SEO-Kalite-Chat]] |
 | Studio title, subtitle, metadata, and search snippets | [[Research/Studio Search Metadata]] | |
 | Search infrastructure and editorial scoring | [[Research/SEO and Quality Supplement]] | [[Araştırma/SEO-Kalite]] |
+| Sentence clarity and Turkish technical terminology | [[Research/Communication-Style-Side]] | |
 | Author voice, reader relationship, and technical flow | [[Research/Technical Blog Voice]] | |
 | First-person technical blogging practices | [[Research/Technical Blogging Practices]] | |
 | Topic signals and candidate evidence | [[Research/Discovery Register]] | |
+| Choosing and placing tables, diagrams, and images | [[Research/Visual-Storytelling-Side]] | |
 | Accessible images, diagrams and charts | [[Research/Accessible Visuals]] | |
 
-Apply findings in [[Guides/Editorial Workflow]] and [[Guides/Visual Production]]. The [[Araştırma/Kaynak Dizini|original Turkish index]] records where the earlier notes came from.
+Apply findings in [[Guides/Editorial Workflow]], [[Guides/Language and Communication]], and [[Guides/Visual Production]]. The [[Araştırma/Kaynak Dizini|original Turkish index]] records where the earlier notes came from.

@@ -54,3 +54,14 @@
 
 - Repeated five read-only MCP calls for the existing schema sample. Confirmed list/detail/preview body behavior and verified the related category and cover record IDs against separate lookups.
 - Linked the evidence procedure from the schema and AgenticOS integration guide. Next round: review and index the Side chat's Turkish communication research once it is available. Leave Chrome to that chat until its research is complete.
+
+## 2026-12-17 · Language preferences
+
+- Added a shared English guide for clear sentences, specific verbs, Turkish terminology and reader-facing project updates. Linked it from the home page and editorial templates.
+- Next round: evaluate and index the Side chat's separate research note when it appears. The current guide records user preferences. Chrome was reserved for the research chat.
+
+## 2026-12-17 · Side chat findings integrated
+
+- Preserved both English Side chat notes and indexed their local evidence. Applied the communication guidance to terminology and sentence review, and applied the visual decision matrix to the production guide.
+- The communication note reports that Chrome automation was unavailable in its session. The visual note uses existing vault references. The main chat left Chrome untouched while the research chats were assigned browser access.
+- Next round: recheck any source links that need fresh confirmation once Chrome is released. Use the two guides in the next authorized editorial review.

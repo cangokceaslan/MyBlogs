@@ -5,6 +5,7 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | Start here | Use it for |
 | --- | --- |
 | [[Guides/Editorial Workflow]] | Move a topic from discovery through editorial sign-off |
+| [[Guides/Language and Communication]] | Write clear sentences and make consistent Turkish terminology choices |
 | [[Research/Research Index]] | Find research in English and preserved Turkish originals |
 | [[Guides/Agentic Editorial System]] | Coordinate roles, evidence, and human decisions |
 | [[Guides/AgenticOS Integration]] | Understand the installed Workspace, Brain, and MCP boundary |

@@ -8,6 +8,10 @@ A cover introduces the subject and may appear in listings, social previews, or a
 | Process or architecture diagram | Draft the entities, labels and arrow meanings from verified evidence. Render deliberately so names, directions and versions can be reviewed. | Each arrow and label matches the documentation or tested behavior. Include an equivalent explanation for complex diagrams. |
 | Screenshot or benchmark | Capture a real authorized state or render the verified measurement with units, environment and source. | Remove sensitive or personal data, check attribution and ensure text remains readable at intended size. |
 
+## Choose the form
+
+Use a table for comparable options or exact values. Give it meaningful header labels, units and relevant version or test conditions. Use a diagram for branching, sequence or relationships. Put simple linear steps in a numbered list when it takes less effort to follow. Choose a screenshot when recognizing a real interface state matters, and keep copyable commands or error text in the article. Introduce each visual beside the question it answers, then tell the reader what to notice. See [[Research/Visual-Storytelling-Side|the visual storytelling note]] for the decision matrix and evidence checks.
+
 ## Brief to approved asset
 
 Use [[Research/Accessible Visuals]] for source-backed design and export checks.

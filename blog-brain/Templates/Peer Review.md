@@ -12,7 +12,7 @@ Link the article brief and record the reviewed revision, review date, language, 
 
 - Read the opening without the brief. Write one sentence describing who the article helps and what it promises.
 - Identify where the example becomes useful and where the reader first needs context or has to reread. Keep specific author observations that explain the reasoning.
-- Flag wording that feels translated, generic, or unexpectedly formal for the intended language. Explain the effect on the reader.
+- Flag wording that feels translated, generic, or unexpectedly formal for the intended language. Check terminology and sentence clarity against [[Guides/Language and Communication]]. Explain the effect on the reader.
 
 ## Findings and decision
 
