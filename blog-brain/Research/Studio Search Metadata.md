@@ -14,3 +14,13 @@ Use this note when reviewing the discoverability of an approved article handoff.
 Google can derive its title link from visible headings and other page text, and it builds snippets primarily from page content. It may choose the meta description when it describes the page more accurately for a query. Google’s own announcement says that the keywords meta tag is ignored for web ranking. Its supported-meta-tag reference lists the tags it recognizes. Keep visible title, subtitle, and opening aligned, and review them as promises to a reader. Sources verified in Google Chrome on 17 December 2026. [Google Search snippets](https://developers.google.com/search/docs/appearance/snippet), [Google on meta keywords](https://developers.google.com/search/blog/2009/09/google-does-not-use-keywords-meta-tag), [Supported metadata](https://developers.google.com/search/docs/crawling-indexing/special-tags), [Title link guidance](https://developers.google.com/search/docs/appearance/title-link)
 
 Local evidence: `src/app/www/yazi/[path]/page.tsx`, `src/utils/Seo/index.ts`, and `src/screens/Landing/Article/index.tsx`. See [[Studio/Studio Article Schema]] and [[Studio/Studio Handoff]]. For publication and revision dates, see [[Guides/Article Maintenance]].
+
+## Share preview image
+
+Open Graph describes `og:image` as the representing image URL and `og:image:alt` as a description of what the image shows. Image width and height can be supplied as additional properties. Verified in Google Chrome on 17 December 2026. [The Open Graph protocol](https://ogp.me/#structured)
+
+The inspected article route gives the metadata helper the cover URL and a title-derived alt string. It supplies no image dimensions for this route. The shared helper uses that image for Open Graph and sets a large-image Twitter card when a cover is present. The article listing stylesheet has a 16:9 cover container with cover fitting in the inspected card style. This establishes local implementation at each surface. The crop chosen by an external client remains unverified.
+
+Keep the focal subject legible in the listing thumbnail, and review share previews separately when authorized. Keep essential technical meaning and any required credit in visible article text. Image metadata and platform crops cannot be relied on to display that credit. See [[Guides/Visual Production]] and [[Research/Visual Provenance and Attribution]].
+
+Additional source: `src/components/Landing/ArticleCard/index.module.scss`.

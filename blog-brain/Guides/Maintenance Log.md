@@ -117,3 +117,8 @@
 
 - Added indexed Creative Commons guidance based on Chrome verification. Connected asset identity, applicable terms, edits, and visible credit to the visual-production guide and brief.
 - Next round: verify how public metadata and preview crops affect image credit and alt-text checks before using an asset in an authorized handoff.
+
+## 2026-12-17 · Cover and share preview checks
+
+- Verified Open Graph image fields in Chrome and inspected Studio's local cover-to-metadata mapping and listing crop.
+- Linked the visual guide to distinct listing and share review checks. Next round: verify public markup or preview crops only when a suitable sample and read-only route are available.
