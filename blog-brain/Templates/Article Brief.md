@@ -42,6 +42,14 @@ Link a [[Templates/Visual Brief|visual brief]] for each needed asset. Record pla
 - [ ] Media, alt text and rights are reviewed.
 - [ ] [[Studio/Studio Handoff]] fields are ready. Keywords serialize as comma-separated text.
 
+## Handoff record
+
+- **Reviewed revision:** Link the reviewed draft or record its revision and date. Link the peer-review decision.
+- **Intended target:** New draft, or an existing article ID and public path verified by a read-only check. Record any open destination question.
+- **Media state:** Link approved visual briefs and distinguish proposed assets from completed Studio file IDs or CDN URLs if those already exist.
+- **Open issues:** Record missing proof, accessibility checks, or other exceptions and who owns the next action.
+- **Editorial decision:** Return to research, return to writing, or ready for local handoff. Record a later Studio authorization separately if the user grants one.
+
 ## Maintenance
 
 | Check date | Trigger and affected claim | Evidence or tested version | Editorial decision and next trigger |

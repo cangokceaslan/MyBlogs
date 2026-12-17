@@ -9,7 +9,7 @@ The article note is the working record. Copy [[Templates/Article Brief]] to `Art
 | Outline | Put the answer early. Choose a tutorial, task guide, reference, explanation, or comparison. Assign one job per section and identify visual needs. | Scope, sections, and evidence mapped to the reader's questions |
 | Draft and visuals | Explain decisions, include versioned examples, and record what was tested. Brief each useful image. | Standalone Markdown and reviewed visual plan |
 | Review | Check technical evidence first. Read the draft aloud for flow, then check links, SEO, and accessibility. | Each blocking issue resolved or explicitly deferred by the editor |
-| Studio-ready | Map fields, separate cover and body images, and prepare the handoff. | Approved local package with unresolved issues visible |
+| Studio-ready | Map fields, separate cover and body images, and prepare the handoff. | Reviewed revision, intended target, media state, and open issues in the [[Templates/Article Brief#Handoff record|handoff record]] |
 
 Capture dated signals in the [[Research/Discovery Register]]. Use [[Research/Technical Blogging Practices]] to seed discovery and [[Research/Research Index]] for review criteria. Use [[Guides/Article Maintenance]] to track affected versions, source checks, and corrections. For the original process, see [[Rehber/Editoryal Akış|Turkish editorial workflow]].
 

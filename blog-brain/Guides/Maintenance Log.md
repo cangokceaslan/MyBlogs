@@ -100,3 +100,8 @@
 
 - Verified Google Search Central and W3C link-purpose guidance in Chrome. Added actionable link checks to the indexed SEO note and Studio handoff.
 - Inspected the local article renderer's treatment of absolute and root-relative links. Next round: include link labels, destination versions, and navigation behavior in an authorized read-only review of a suitable example.
+
+## 2026-12-17 · Local handoff record
+
+- Added a single handoff record to the article brief for the reviewed revision, intended Studio target, media state, open issues, and editor decision.
+- Linked the record from the editorial workflow and Studio handoff. Excluded local Obsidian settings from delivery. Next round: cross-check the record against bilingual review and public preview evidence when a relevant authorized article is available.

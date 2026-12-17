@@ -1,6 +1,6 @@
 # Studio Handoff
 
-Prepare a local handoff only. Live draft work and publication are separately authorized operations.
+Prepare a local handoff in the [[Templates/Article Brief#Handoff record|article brief’s handoff record]]. Tie the decision to the reviewed revision and list any unresolved issues. Live draft work and publication are separately authorized operations.
 
 1. **Identify the destination.** Record a new-draft request or an existing article ID. Use read-only list, detail, or preview to confirm an existing target and inspect path collisions. Stop on ambiguity.
 2. **Map the fields.** Use [[Studio/Studio Article Schema]]. Copy title, subtitle, single category ID, path segment, comma-separated keywords, optional video URL and Markdown body. Move only the body from the article note into `content`. Exclude frontmatter, wikilinks, review notes, and local asset paths.
