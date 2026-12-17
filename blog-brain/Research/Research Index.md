@@ -7,6 +7,7 @@ Use these English notes for day-to-day editorial work. Each counterpart links to
 | Reader intent, scope, structure and editing | [[Research/Blog Writing Research]] | [[Araştırma/Blog-Yazimi-Chat]] |
 | Detailed discovery, evidence and maintenance practices | [[Research/Blog Writing Supplement]] | [[Araştırma/Blog-Yazimi]] |
 | Search intent, titles, links and accessible images | [[Research/SEO and Content Quality]] | [[Araştırma/SEO-Kalite-Chat]] |
+| Studio title, subtitle, metadata, and search snippets | [[Research/Studio Search Metadata]] | |
 | Search infrastructure and editorial scoring | [[Research/SEO and Quality Supplement]] | [[Araştırma/SEO-Kalite]] |
 | Author voice, reader relationship, and technical flow | [[Research/Technical Blog Voice]] | |
 | First-person technical blogging practices | [[Research/Technical Blogging Practices]] | |

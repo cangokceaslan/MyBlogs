@@ -29,3 +29,8 @@
 - Verified W3C guidance for complex images and Google Images guidance for filenames, surrounding text and useful alt in Chrome.
 - Added export checks to the visual guide and brief. Inspected how Studio's public article, listing card, and video fallback derive cover alt and documented a practical handoff for inline text equivalents.
 - Next round: compare first-person technical writing and illustration methods with the shared review criteria. Confirm actual page rendering during a future authorized preview.
+
+## 2026-12-17 · Search metadata review
+
+- Verified guidance for snippets and meta tags using Google Chrome. Mapped the inspected Studio path, title, subtitle, keywords and cover to their metadata uses and recorded the site-wide language limitation.
+- Indexed the mapping and added a Studio handoff reference. Next round: compare how technical bloggers carry a clear promise from headline into the opening and retain actionable examples in the editorial guide.

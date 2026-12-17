@@ -8,6 +8,8 @@ Prepare a local handoff only. Live draft work and publication are separately aut
 4. **Review the preview after any later authorized save.** Verify the same record ID, category, title, headings, code fences, notes on source versions, links, images, alt text, responsive crop and YouTube display. For an update, compare submitted fields and refreshed detail. Keep the result in the article note.
 5. **Publication is a separate decision.** Leave the draft state in the handoff record until the user authorizes publication. A preview result only confirms what was previewed.
 
+Before handing off, use [[Research/Studio Search Metadata]] to check the subtitle summary, canonical path, and the site-wide metadata language limitation for English copy.
+
 Prefer the Studio detail form for operator review. The source has a JSON import option that merges a parsed file into local form state before Save. Check the visible fields after import, especially the category and cover relation. For a future API/MCP handoff, supply only changed fields and use a verified ID. After an ambiguous response, read current state before repeating any write or upload. Signed addresses and upload tickets belong only to the authorized transfer session.
 
 Source for inline image behavior: Studio `src/components/MarkdownEditor/index.tsx`. Upload and metadata evidence is in the schema note.
