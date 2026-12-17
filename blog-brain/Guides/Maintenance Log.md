@@ -70,3 +70,8 @@
 
 - Inspected the local scoped tool implementation and execution inventory. Documented the difference between metadata search and bounded note reads, plus the ready-Brain and scope checks.
 - Next round: when Chrome is available again, recheck the external source links in the Side chat notes that still need fresh confirmation.
+
+## 2026-12-17 · Direct source checks after Side chat research
+
+- Verified Google Technical Writing on short sentences, terminology, and illustration captions, and W3C WAI on accessible table headers in Chrome. Indexed the findings separately from the preserved local Side chat notes.
+- Linked the article index from the home page and checked reachability of every Markdown note. Next round: use these checks to review an authorized draft or continue sourcing practical examples of visual explanation. Live Studio table semantics remain untested.

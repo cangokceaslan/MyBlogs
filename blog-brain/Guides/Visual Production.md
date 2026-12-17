@@ -14,7 +14,7 @@ Use a table for comparable options or exact values. Give it meaningful header la
 
 ## Brief to approved asset
 
-Use [[Research/Accessible Visuals]] for source-backed design and export checks.
+Use [[Research/Accessible Visuals]] for source-backed design and export checks. Write the caption or takeaway before producing the visual. For a table, identify its subject and use clear headers. See [[Research/Writing and Visual Source Checks]] for directly verified sources.
 
 1. Record the reader question, placement, key subject, visual reference or evidence, intended crop, and what should be absent. Keep prompts, source links, ownership or license, attribution, and tool/version in the brief when applicable.
 2. For a future generated illustration, describe the subject, composition, viewpoint, palette, and crop in the prompt. Reserve legible technical labels for a controlled editing step. Review output for inconsistent UI, invented technical details, marks and unintended text.

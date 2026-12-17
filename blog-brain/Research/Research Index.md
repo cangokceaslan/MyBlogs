@@ -9,6 +9,7 @@ Use these English notes for day-to-day editorial work. English counterparts link
 | Search intent, titles, links and accessible images | [[Research/SEO and Content Quality]] | [[Araştırma/SEO-Kalite-Chat]] |
 | Studio title, subtitle, metadata, and search snippets | [[Research/Studio Search Metadata]] | |
 | Search infrastructure and editorial scoring | [[Research/SEO and Quality Supplement]] | [[Araştırma/SEO-Kalite]] |
+| Chrome-checked writing, terminology, captions, and table headers | [[Research/Writing and Visual Source Checks]] | |
 | Sentence clarity and Turkish technical terminology | [[Research/Communication-Style-Side]] | |
 | Author voice, reader relationship, and technical flow | [[Research/Technical Blog Voice]] | |
 | First-person technical blogging practices | [[Research/Technical Blogging Practices]] | |
