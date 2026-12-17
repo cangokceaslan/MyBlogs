@@ -1,5 +1,7 @@
 # Maintenance Log
 
+See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/Obsidian Navigation]] for the link structure.
+
 ## 2026-12-17 · Foundation and English editorial system
 
 - Registered Blog Brain as the read-only Second Brain in the MyBlogs Workspace. Verified the initial ten notes in AgenticOS Graph.
@@ -122,3 +124,9 @@
 
 - Verified Open Graph image fields in Chrome and inspected Studio's local cover-to-metadata mapping and listing crop.
 - Linked the visual guide to distinct listing and share review checks. Next round: verify public markup or preview crops only when a suitable sample and read-only route are available.
+
+## 2026-12-17 · Topic relationships and graph audit
+
+- Added links across writing evidence, SEO review, visual explanation, and article maintenance. Linked related stages from the editorial workflow. Kept existing paths, source notes, and AgenticOS references.
+- Validated 40 notes and 172 directed relationships, with zero unresolved targets or heading fragments. The full vault forms one component. Removing home, research index, provenance index, and navigation guide leaves one 36-note component, where the maintenance log is the only leaf. Before this pass the same filtered graph had a separate two-note SEO research branch. Confirmed the connected global graph in Obsidian 1.15.1 with orphans shown. Added a handoff check for public heading anchors based on MDN verified in Chrome and the inspected Studio renderer.
+- Next round: spot-check topic branches as new notes are added and record any live rendering limits independently of vault link validity.

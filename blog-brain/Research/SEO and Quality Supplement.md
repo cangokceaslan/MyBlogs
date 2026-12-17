@@ -1,6 +1,6 @@
 # SEO and Quality Supplement
 
-Working summary of [[Research/Source Notes/SEO and Quality Initial Research]]. Source access recorded on 17 December 2026.
+Working summary of [[Research/Source Notes/SEO and Quality Initial Research]]. Source access recorded on 17 December 2026. Use the [[Research/SEO and Content Quality|content quality review]] for draft decisions and [[Research/Studio Search Metadata|Studio metadata mapping]] for the title, summary, and canonical URL.
 
 - Deliver original value and enough detail for the reader to finish the task. Show expertise through reproducible work, actual versions, environment, expected results and limitations. Use clear sources and bylines where relevant.
 - Give text a readable structure and keep it current as technical behavior changes. Record the scope of real updates. Check relevant old articles and broken links.

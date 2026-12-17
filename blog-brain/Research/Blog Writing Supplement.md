@@ -1,6 +1,6 @@
 # Blog Writing Supplement
 
-Working summary of [[Research/Source Notes/Blog Writing Initial Research]].
+Working summary of [[Research/Source Notes/Blog Writing Initial Research]]. Use the article-level evidence table in [[Templates/Article Brief]] and the revision triggers in [[Guides/Article Maintenance]] when applying this research.
 
 1. Narrow the topic to a particular reader, problem, and result. Choose one question, and write its promise in a single sentence.
 2. Break that question into verifiable claims. Prefer primary documents, specifications, release notes, source code and direct observations. Add trusted secondary sources for context. Check author qualifications, evidence, date, bias, and links. Compare independent sources where a claim is consequential, and note conflicts or missing evidence.

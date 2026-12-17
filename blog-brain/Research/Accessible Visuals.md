@@ -6,6 +6,8 @@ Reviewed on 17 December 2026. Apply these checks before approving a [[Templates/
 - Design charts and diagrams so distinctions survive loss of hue. Check series labels and meaningful differences at the expected display size. [Lisa Charlotte Muth on how readers see chart colors](https://www.datawrapper.de/blog/colorblindness-part1)
 - Check both narrow and wide previews before approving the export. Display size and pixel density affect legibility. Record any alternate crop as an editorial choice in the brief. [web.dev image sizing](https://web.dev/learn/images/descriptive)
 
+Use [[Research/Visual-Storytelling-Side|the visual form decision guide]] to choose among a diagram, a comparison table and explanatory prose.
+
 ## Text equivalents and image search
 
 Verified in Google Chrome on 17 December 2026.

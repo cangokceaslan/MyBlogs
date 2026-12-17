@@ -18,6 +18,8 @@ English translation of the initial research on technical-blog quality and search
 
 ## Publication checks
 
+Use [[Research/SEO and Content Quality]] for link and editorial checks, and [[Guides/Article Maintenance]] for truthful update dates.
+
 - [ ] One sentence defines the reader and problem.
 - [ ] The draft identifies its original measurement, code example, comparison, debugging finding, or experience.
 - [ ] Versions, assumptions, environment, and limits are stated.

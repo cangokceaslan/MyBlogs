@@ -20,6 +20,8 @@ In his interactive guide, Josh W. Comeau shows a working result before explainin
 
 Read the headline, subtitle, and first few paragraphs together. A reviewer should be able to name the question, the payoff, and what the first example demonstrates without reading the rest of the draft. Keep the first-person detail that explains a choice or observation. Move unrelated background out of the opening.
 
+Pair a technical example with [[Research/Visual-Storytelling-Side|the visual storytelling decision guide]] when a reader needs to compare outputs or trace a mechanism. Keep the observation and its scope visible in text.
+
 ## Two review passes
 
 1. **Technical pass:** Match findings to evidence and confirm versions, prerequisites, example output, caveats, and the boundary between observation and inference.
