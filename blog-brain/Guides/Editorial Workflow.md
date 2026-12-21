@@ -23,7 +23,7 @@ Use the editorial-stage links below to move between related decisions.
 | Decision | Related guidance |
 | --- | --- |
 | Reader promise and evidence | [[Research/Blog Writing Research]] · [[Research/Blog Writing Supplement]] |
-| Voice and accessible explanation | [[Guides/Language and Communication]] · [[Guides/Visual Production]] |
+| Voice and accessible explanation | [[Guides/Language and Communication]] · [[Guides/Article Image System]] · [[Guides/Visual Production]] |
 | Accuracy and discovery review | [[Templates/Peer Review]] · [[Research/SEO and Content Quality]] |
 | Revisions and maintenance | [[Guides/Article Maintenance]] · [[Research/SEO and Quality Supplement]] |
 

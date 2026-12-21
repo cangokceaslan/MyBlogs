@@ -18,7 +18,7 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | [[Guides/AgenticOS Integration]] | Understand the installed Workspace, Brain, and MCP boundary |
 | [[Studio/Studio Article Schema]] | Verify field types, relations, defaults, and constraints |
 | [[Studio/Studio Handoff]] | Prepare the fields, media, and preview review |
-| [[Guides/Visual Production]] | Brief, generate, verify, and package editorial visuals |
+| [[Guides/Article Image System]] · [[Guides/Visual Production]] | Apply repeatable article-cover art direction, generate, verify, and package editorial visuals |
 | [[Articles/Article Index]] · [[Templates/Article Brief]] · [[Templates/Visual Brief]] | Find article work and start reusable briefs |
 | [[Guides/Vault Maintenance and Delivery]] · [[Guides/Maintenance Log]] | Maintain and deliver vault changes |
 

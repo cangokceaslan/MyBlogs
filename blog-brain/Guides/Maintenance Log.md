@@ -185,3 +185,9 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Added a linked cover research note using previously verified sources and the inspected Studio cover mapping. Documented subject selection, prompt preparation, crop review, technical accuracy, accessibility, and provenance.
 - The Side chat was opened without a research prompt before the stop request. No delegated research, image generation, Studio update, or publication was started. Future work is paused at the user's request.
+
+## 2026-12-21 · Article image production system
+
+- Added a linked MyBlogs article image system with editorial art direction, image-job selection, a generation prompt, 16:9 cover defaults, versioned files, candidate review, and Studio replacement handoff.
+- Linked the guide from the vault home, editorial and visual guides, handoff, and reusable visual brief. The cover ratio was checked against the Studio card source; export dimensions and file budgets are editorial defaults.
+- No image was generated or Studio article changed during this documentation task.

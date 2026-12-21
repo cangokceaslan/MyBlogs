@@ -1,6 +1,6 @@
 # Visual Production
 
-A cover introduces the subject and may appear in listings, social previews, or as a video fallback. A body visual teaches a concept or shows evidence. Start with [[Templates/Visual Brief]] when an image has a specific job.
+A cover introduces the subject and may appear in listings, social previews, or as a video fallback. A body visual teaches a concept or shows evidence. Start with [[Guides/Article Image System]] for the shared MyBlogs visual direction, prompt and export standards, then complete [[Templates/Visual Brief]] when an image has a specific job.
 
 | Visual | Production approach | Review |
 | --- | --- | --- |

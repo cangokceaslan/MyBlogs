@@ -6,11 +6,15 @@ article_language: tr
 
 # Visual Brief
 
+Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt structure, candidate selection and review.
+
 - Article and placement
 - Reader question and intended takeaway
 - Evidence or permitted references
 - Subject, composition, safe crop, labels, and exclusions
 - Production method, prompt and iteration history
+- Candidate comparison and selected visual rationale
+- Article path or Studio ID, prior cover ID for replacements, and versioned export name
 - Asset origin, source page, creator or tool, and material changes
 - Permission or license and version, applicable conditions, visible credit wording and placement, and reviewer. See [[Research/Visual Provenance and Attribution]].
 - Export filename, MIME, dimensions, and byte count
