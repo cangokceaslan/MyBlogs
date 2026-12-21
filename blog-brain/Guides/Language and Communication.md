@@ -1,6 +1,6 @@
 # Language and Communication
 
-The vault's working notes are in English. Blog drafts default to Turkish (`tr`). Use English (`en`) when the user asks for an English article. This guide records editorial preferences for blog copy, visual explanations, and communication about the work.
+The vault's working notes are in English. Resolve the output language from the user’s prompt for every task. An explicit output-language request takes precedence. Write all reader-facing content, including articles, titles, summaries, cover copy, diagram labels, captions and responses, in that language. Record its language code in the brief. Keep internal vault documentation in English and preserve exact product names, code symbols and quoted evidence. This guide records editorial preferences for blog copy, visual explanations, and communication about the work.
 
 ## Clear sentences
 
@@ -28,7 +28,7 @@ For example, “Önbellek geçersiz kılma işleminin gerçekleştirilmesinin ar
 | Interface labels and error output | Show the literal label or output from the observed version or locale, and explain what it means in the article language. Avoid translating text the reader must locate verbatim. |
 | Terms with competing translations | Record the chosen form and the reason in the article brief if the choice affects a central claim. Use the same term in body copy, figures, and captions. |
 
-The Turkish-first policy is a Blog Brain editorial decision. Microsoft lists a Turkish localization guide as a product-language reference. Google Developer Documentation supports a conversational tone and distinct code styling. The source pages and the Turkish guide listing were checked in Chrome on 17 December 2026. [Microsoft localization style guides](https://learn.microsoft.com/en-us/globalization/reference/microsoft-style-guides), [Google voice and tone](https://developers.google.com/style/tone), [Google code in text](https://developers.google.com/style/code-in-text)
+The prompt-language policy is a Blog Brain editorial decision. Microsoft lists a Turkish localization guide as a product-language reference. Google Developer Documentation supports a conversational tone and distinct code styling. The source pages and the Turkish guide listing were checked in Chrome on 17 December 2026. [Microsoft localization style guides](https://learn.microsoft.com/en-us/globalization/reference/microsoft-style-guides), [Google voice and tone](https://developers.google.com/style/tone), [Google code in text](https://developers.google.com/style/code-in-text)
 
 ## Working with the reader
 

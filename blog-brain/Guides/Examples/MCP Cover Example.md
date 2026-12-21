@@ -6,7 +6,7 @@ status: awaiting-feedback
 
 # MCP Cover Example
 
-First typography calibration sample for [[Guides/Article Image System]]. This is a hypothetical technical blog topic for visual feedback.
+Versioned typography and schematic calibration samples for [[Guides/Article Image System]]. This is a hypothetical technical blog topic for visual feedback.
 
 ![[mcp-cover-v01.jpg]]
 
@@ -20,7 +20,7 @@ First typography calibration sample for [[Guides/Article Image System]]. This is
 | Export | mcp-cover-v01.jpg · JPEG · 1920 × 1080 px · 392481 bytes |
 | Material changes | Resampled near-16:9 generated master to the exact cover dimensions and exported as JPEG |
 | Review | Text spelling and export size checked. Text and objects sit close to the edges; review tighter crops and typography on the next iteration. |
-| Publication | Calibration sample, awaiting user feedback |
+| Publication | Superseded calibration sample |
 
 ## Generation brief
 
@@ -29,4 +29,19 @@ Create a professional Turkish technical blog cover with the exact title and subt
 ## Feedback history
 
 - 2026-12-21: User specified exact 1920 × 1080 cover dimensions and requested title or summary text on the image.
-- Pending: feedback on this sample's subject, typography, palette, layout and density.
+- User requested prompt-language output, stronger text hierarchy, an accurate schematic and visual cohesion.
+
+
+## Version 02
+
+![[mcp-cover-v02.jpg]]
+
+A text-dominant cover with a simple three-node access-path schematic. Exported as JPEG, 1920 × 1080 px. User rejected this example without specifying further details.
+
+## Version 03
+
+![[mcp-cover-v03.jpg]]
+
+An editorial composition with an oversized title and a layered technical schematic. The conceptual access path is Codex → AgenticOS MCP → Blog Brain, based on [[Guides/AgenticOS Integration]]. The arrows indicate the conceptual direction of knowledge access, rather than an exact network trace. Generator: Codex built-in image generation. Export: JPEG, 1920 × 1080 px, resampled from a near-16:9 master.
+
+Awaiting user feedback on this revision.

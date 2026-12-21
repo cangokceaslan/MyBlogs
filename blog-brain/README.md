@@ -22,6 +22,6 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | [[Articles/Article Index]] · [[Templates/Article Brief]] · [[Templates/Visual Brief]] | Find article work and start reusable briefs |
 | [[Guides/Vault Maintenance and Delivery]] · [[Guides/Maintenance Log]] | Maintain and deliver vault changes |
 
-Vault documentation is in English. Articles default to Turkish (`tr`). Use English (`en`) when the user explicitly requests it. The original evidence is available in English translations linked from the working notes.
+Vault documentation is in English. User-facing outputs, including articles, summaries, responses and image text, follow the language of the user’s prompt unless the user explicitly specifies a different output language. Record the resolved language in the article and visual briefs. The original evidence is available in English translations linked from the working notes.
 
 Use [[Guides/Obsidian Navigation]] to explore a topic in Local graph and trace a note back to its sources or next step.

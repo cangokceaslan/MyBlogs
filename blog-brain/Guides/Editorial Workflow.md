@@ -7,7 +7,7 @@ tags:
 
 # Editorial Workflow
 
-The article note is the working record. Copy [[Templates/Article Brief]] to `Articles/` when an article is authorized. Keep scope, sources, decisions, visual briefs, and Studio handoff linked from that note. The default article language is Turkish. Set `article_language: en` when requested.
+The article note is the working record. Copy [[Templates/Article Brief]] to `Articles/` when an article is authorized. Keep scope, sources, decisions, visual briefs, and Studio handoff linked from that note. Resolve the article language from the user’s prompt or explicit output-language request and set `article_language` accordingly. Apply [[Guides/Language and Communication]] to reader-facing content and cover copy.
 
 | Stage | Work | Exit evidence |
 | --- | --- | --- |

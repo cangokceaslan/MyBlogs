@@ -1,7 +1,7 @@
 ---
 status: proposed
 placement: cover
-article_language: tr
+article_language: ""
 ---
 
 # Visual Brief
@@ -10,7 +10,9 @@ Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt st
 
 - Article and placement
 - Reader question and intended takeaway
+- Resolved output language from the user’s prompt or explicit instruction
 - Evidence or permitted references
+- Schematic plan (actual entities, exact labels, each connection and its meaning, evidence reference)
 - Subject, composition, safe crop, labels, and exclusions
 - Cover copy (exact title or concise summary in the article language), optional subtitle, typography, contrast and text placement
 - Production method, prompt and iteration history

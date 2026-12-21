@@ -196,3 +196,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Updated the required cover export to exactly 1920 × 1080 px and added an article-language title or concise summary, with optional subtitle, typography and readability checks.
 - Generated and retained [[Guides/Examples/MCP Cover Example]] as a versioned calibration sample awaiting user feedback.
+
+## 2026-12-21 · Typography and schematic feedback
+
+- Set the output language from the user prompt while retaining English vault documentation. Updated the article and visual templates and editorial guidance.
+- Added [[Guides/Cover Typography and Technical Schematics]], requiring dominant typography, evidence-grounded schematics and polished cohesive cover design. Recorded the rejected second sample and the third candidate in [[Guides/Examples/MCP Cover Example]].

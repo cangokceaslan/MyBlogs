@@ -4,7 +4,7 @@ A cover introduces the subject and may appear in listings, social previews, or a
 
 | Visual | Production approach | Review |
 | --- | --- | --- |
-| Editorial cover | Stage a clear single subject. Use the required 1920 × 1080 px cover size, an article-specific title or concise summary, safe text placement, palette and visual hierarchy. Use a future approved illustration or image-generation tool for conceptual art. | Legible at thumbnail size, accurate subject, useful mobile/social crop, appropriate provenance |
+| Editorial cover | Stage a clear single subject. Use the required 1920 × 1080 px cover size, headline-first typography in the resolved output language, and a cohesive evidence-grounded schematic. Follow [[Guides/Cover Typography and Technical Schematics]]. Use a future approved illustration or image-generation tool for conceptual art. | Legible at thumbnail size, accurate subject, useful mobile/social crop, appropriate provenance |
 | Process or architecture diagram | Draft the entities, labels and arrow meanings from verified evidence. Render deliberately so names, directions and versions can be reviewed. | Each arrow and label matches the documentation or tested behavior. Include an equivalent explanation for complex diagrams. |
 | Screenshot or benchmark | Capture a real authorized state or render the verified measurement with units, environment and source. | Remove sensitive or personal data, check attribution and ensure text remains readable at intended size. |
 

@@ -20,9 +20,9 @@ Record the article's topic and central takeaway in one sentence. Choose an edito
 
 | Article type | Primary cover subject | Useful inline visual |
 | --- | --- | --- |
-| Tutorial or implementation | The thing being built, connected, repaired or deployed | A tested screenshot or step diagram |
+| Tutorial or implementation | A schematic of the actual implementation or deployment steps | A tested screenshot or step diagram |
 | Architecture or system design | Two or three components and an identifiable relationship | An evidence-based architecture or sequence diagram |
-| Concept or explanation | One concrete metaphor tied to the technical mechanism | A simplified explanatory diagram |
+| Concept or explanation | A grounded conceptual schematic of the technical mechanism | A simplified explanatory diagram |
 | Comparison or performance | The meaningful contrast or constraint | A table or chart with verified values |
 | Case study | The product, outcome or actual decision being discussed | A verified before/after state or result |
 
@@ -32,14 +32,14 @@ Use one decisive subject per cover. If the article has several unrelated section
 
 Build a consistent family of technical editorial images while allowing each topic its own subject.
 
-- Use a restrained, purpose-built editorial composition with clean shapes, readable silhouettes, subtle material texture and intentional lighting. Favor tactile objects, dimensional technical illustrations or carefully composed realistic scenes where the topic benefits from them.
+- Use a typography-led editorial composition with a polished, coherent technical schematic. The headline is the dominant element. Use purposeful vector-like shapes, precise spacing, restrained depth and a consistent visual language. Physical objects must be directly relevant to the article.
 - Choose a dominant background, a supporting neutral and one meaningful accent. Choose the palette from the article's subject and mood. Keep saturation, contrast and depth controlled across the collection.
-- Stage one identifiable subject in the center or slightly off center, with breathing room around its edges. Reserve the foreground and strongest contrast for the primary action or relationship.
-- Incorporate a recognizable device, physical object, software concept or geometric form when it conveys the mechanism accurately. Avoid recurring stock AI faces, generic circuitry, random code and repeated unrelated icons.
-- Every blog cover must include a short article-specific title or summary in the article language. Use the title as the primary text and an optional concise subtitle when it clarifies the takeaway. Keep the same essential information in the article HTML. Use a verified screenshot for genuine interface evidence, and diagrams built from evidence for exact architecture.
+- Give the headline the strongest contrast and largest visual weight. Place a supporting technical schematic in the remaining space and integrate it with the text using a shared grid, alignment, palette and geometry.
+- Represent real entities, mechanisms and relationships from the article using a concise schematic. Avoid invented hardware, fictional interfaces, generic AI motifs, random code, arbitrary icons and unsupported connections. Avoid sparse slide-like boxes with arrows as the complete cover design.
+- Every blog cover must include a short article-specific title or summary in the user’s resolved output language. Use the title as the primary text and an optional concise subtitle when it clarifies the takeaway. Keep the same essential information in the article HTML. Use a verified screenshot for genuine interface evidence, and diagrams built from evidence for exact architecture.
 - Review the current article collection before replacing a cover. Preserve the recognizable visual identity, avoid duplicate compositions, and record any deliberate exception to the default direction.
 
-These are editorial defaults. The article's subject and verified evidence determine the exact imagery.
+Apply [[Guides/Cover Typography and Technical Schematics]] as the detailed design and verification rule set. The article’s subject and verified evidence determine the exact imagery.
 
 ## 3. Compose for the real surfaces
 
@@ -75,7 +75,7 @@ Copy [[Templates/Visual Brief]] and populate the following fields with article-s
 
 ### Reusable image-generation prompt
 
-Fill in the placeholders from the article and brief. The prompt may use English for precise visual instructions. Specify the exact cover copy in the article language, including Turkish characters. Use a clear typeface, strong contrast, deliberate hierarchy and ample text-safe space. Review spelling and mobile legibility before export. Technical labels, when needed, should be added deliberately in a controlled editing step.
+Fill in the placeholders from the article and brief. Internal image-generation instructions may be in English. All visible cover copy and schematic labels must use the resolved user output language, with correct spelling and characters. Use a clear typeface, strong contrast, deliberate hierarchy and ample text-safe space. Review spelling and mobile legibility before export. Technical labels, when needed, should be added deliberately in a controlled editing step.
 
 ```text
 Create an original editorial illustration for a technical blog article.
@@ -84,8 +84,9 @@ Article topic: [specific topic]
 Reader takeaway: [one sentence grounded in the article]
 Image assignment: [cover or inline explanation]
 Subject: [one specific central object or meaningful relationship]
-Scene and composition: [action, viewpoint, scale, framing, foreground/background]
-Visual direction: [medium and material, restrained palette, one accent, natural lighting]
+Scene and composition: [dominant title area, supporting schematic, grid, scale, spacing]
+Schematic: [verified nodes, exact labels, arrow directions and meanings, source evidence]
+Visual direction: [coherent graphic style, restrained palette, meaningful accent, typography and schematic integration]
 Cover copy: [exact short title or summary, optional subtitle in the article language]
 Typography: [legible font, high contrast, hierarchy, text position and safe margins]
 Crop: exactly 1920 × 1080 px for a cover; keep the subject and copy within the middle 80% of the frame.
@@ -95,7 +96,7 @@ fabricated software interfaces, unintended logos or watermarks, decorative clutt
 Output: a clean, polished image with a strong thumbnail-safe silhouette.
 ```
 
-For an exact diagram, build the diagram from the sourced technical relationships rather than relying on an image generator to invent labels or data. For example, an article about connecting an MCP client to a server might use an editorial cover depicting a purposeful connection between two physical forms. Its inline sequence diagram should show the verified request, authentication and tool-discovery stages using accurate, readable labels.
+Construct every schematic from sourced technical relationships. Review every label, connector and direction against the evidence. Use a controlled diagram layout when generation cannot preserve these facts. Keep detailed implementation sequences in an inline evidence-based diagram.
 
 ## 5. Generate, compare and refine
 
@@ -112,9 +113,9 @@ Do not represent generation, upload or approval as complete until the resulting 
 | Criterion | Acceptance check |
 | --- | --- |
 | Relevance | A reader can identify how the visual relates to the article's main idea. |
-| Composition | A single focal subject, controlled contrast and deliberate hierarchy. |
+| Composition | Headline has the strongest hierarchy and the schematic is visually cohesive with the title. |
 | Consistency | Fits the editorial collection without copying another cover's composition. |
-| Technical integrity | No invented UI, labels, claims, measurements or unsupported relationships. |
+| Technical integrity | Every schematic entity, direction and relationship is grounded in the article or verified evidence. |
 | Crop and legibility | Subject and cover copy remain recognizable in the card, narrow viewport and share crop. |
 | Cover copy | Includes a relevant title or concise summary, correct language and spelling, clear hierarchy and contrast. |
 | Accessibility | Inline alt describes the purpose in article language; technical meaning also appears in article text. |
@@ -133,7 +134,7 @@ See [[Studio/Studio Handoff]], [[Studio/Studio Article Schema]], [[Research/Blog
 
 ## Calibration examples
 
-Use [[Guides/Examples/MCP Cover Example]] as the first pending-feedback sample. Record user feedback against its version before changing the shared production defaults; keep example assets and decisions linked.
+Use [[Guides/Examples/MCP Cover Example]] to compare versioned samples and user feedback. Record user feedback against its version before changing the shared production defaults; keep example assets and decisions linked.
 
 ## Output checklist
 
@@ -142,6 +143,7 @@ Use [[Guides/Examples/MCP Cover Example]] as the first pending-feedback sample. 
 - [ ] Selected export visually reviewed
 - [ ] Exact 1920 × 1080 cover dimensions, format, bytes, name and version recorded
 - [ ] Cover title or summary language, spelling, hierarchy and legibility reviewed
+- [ ] Technical schematic accuracy, design quality and visual integration verified
 - [ ] Alt text, caption or equivalent prose reviewed where applicable
 - [ ] Provenance and allowed destination recorded
 - [ ] Studio file ID and preview evidence recorded after authorized handoff

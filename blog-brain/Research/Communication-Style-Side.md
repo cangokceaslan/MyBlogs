@@ -6,7 +6,7 @@ This note is based only on the existing local Blog Brain notes. No new source wa
 
 Technical accuracy and a blog-like voice can work together. The explanation should feel like a knowledgeable person helping a reader understand a real problem. Keep the author's experience when it explains why a question matters, how an observation changed the understanding, or why one implementation choice was made. Remove personal detail that does not help the reader.
 
-The default article language is Turkish. Use English when the user explicitly requests it. Keep technical terms in English when Turkish has no established or useful equivalent. When a Turkish term exists and is clear to the intended reader, prefer it and introduce the English term once in parentheses when the distinction matters.
+The original research assumed a Turkish-first policy. The current output-language policy is defined in [[Guides/Language and Communication]] and follows the user’s prompt. Keep technical terms in English when Turkish has no established or useful equivalent. When a Turkish term exists and is clear to the intended reader, prefer it and introduce the English term once in parentheses when the distinction matters.
 
 ## Short, explanatory sentences
 

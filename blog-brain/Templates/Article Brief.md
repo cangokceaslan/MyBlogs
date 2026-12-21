@@ -1,6 +1,6 @@
 ---
 status: idea
-article_language: tr
+article_language: ""
 title: ""
 subtitle: ""
 category_id: ""
