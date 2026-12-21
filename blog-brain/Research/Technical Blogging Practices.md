@@ -1,6 +1,6 @@
 # Technical Blogging Practices
 
-First-person sources checked on 17 December 2026. The vault practices below are editorial applications of these writers' published experience.
+First-person sources checked on 17 December 2026. The vault practices below are editorial applications of these writers' published experience. See [[Research/Technical Blog Editorial Benchmarks]] for the later inspection of trendsetter article structures, author workflows and publishing approaches.
 
 | Writer and practice | Apply in Blog Brain |
 | --- | --- |

@@ -8,6 +8,8 @@ tags:
 
 A technical article should give the reader a result they can reproduce when the article promises a runnable example. Prepare the proof along with the article, not after publication.
 
+Use [[Guides/Engineering Evidence and Examples]] for claim-specific requirements, including benchmarks, incident reports, migrations, comparisons and architecture decisions.
+
 ## Build and validate
 
 1. Identify the article's central claim and smallest useful working example. Record platform, version, required packages, configuration, permissions and any relevant browser or runtime support.

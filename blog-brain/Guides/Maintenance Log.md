@@ -239,3 +239,9 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Researched Vercel design.md, Vercel Ship visual iteration and the Vercel, Linear and Stripe editorial surfaces directly in Chrome, plus supporting Adobe, NN/G and Google technical illustration guidance; retained findings in [[Research/Editorial Design Benchmarks]].
 - Added [[Guides/Editorial Art Direction]], source-grounded editorial hero selection, separate aesthetic quality gate and fixed comparison scenarios. Recorded user rejection of the B-tree and blue-green examples and retained all three topics and technical refinement variants in [[Guides/Examples/Three Topic Cover Calibration]]. The revised aesthetic strategy remains to be evaluated on future covers.
+
+## 2026-12-21 · Trendsetter-informed technical writing system
+
+- Compared current Blog Brain rules with Vercel, Stripe, Cloudflare, Josh Comeau, Linear, Julia Evans and GitHub article structures in Chrome. Inspected published author workflows and writing guidance through web research, including Vercel design.md, Josh Comeau's MDX workflow, Simon Willison's TIL/blog model, Linear changelogs, Diátaxis, Google Technical Writing and NN/g. Recorded observations, limits and gaps in [[Research/Technical Blog Editorial Benchmarks]].
+- Added [[Guides/Article Structure and Narrative]], [[Guides/Technical Writing Craft]], [[Guides/Engineering Evidence and Examples]] and [[Templates/Article Quality Review]]. Integrated the rules into the existing workflow, article and peer-review templates, voice guidance, technical validation, Studio handoff and navigation.
+- The writing system is updated. Validate it using a future actual article and reviewed comparison; no new live article, website change, performance result or Studio write is part of this research round.

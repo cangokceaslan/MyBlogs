@@ -21,7 +21,9 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | [[Guides/Article Image System]] · [[Guides/Visual Design System]] · [[Guides/Visual Production]] | Research, compose, generate and verify editorial visuals using the approved design direction |
 | [[Guides/Visual Reference Library]] · [[Guides/Technology Icons and Brand Assets]] · [[Templates/Cover Quality Review]] | Approved reference examples, authentic assets, quality scoring and actual surface preview |
 | [[Guides/Editorial Art Direction]] · [[Research/Editorial Design Benchmarks]] | Trendsetter-informed visual concepts and independent aesthetic review |
-| [[Guides/Author Voice and Writing Quality]] · [[Guides/Technical Example Validation]] | Author-specific writing and reproducible technical examples |
+| [[Guides/Author Voice and Writing Quality]] · [[Guides/Technical Writing Craft]] | Author-specific voice, title, opening, headings, paragraphs, examples and localization |
+| [[Guides/Article Structure and Narrative]] · [[Guides/Engineering Evidence and Examples]] · [[Guides/Technical Example Validation]] | Reader-intent recipes, engineering narrative, benchmark evidence and reproducible technical examples |
+| [[Research/Technical Blog Editorial Benchmarks]] · [[Templates/Article Quality Review]] | Trendsetter article structures and publishing methods, repeatable editorial acceptance |
 | [[Guides/Content Relationships]] · [[Articles/Published Article Register]] | Verified published articles, related content and learning sequences |
 | [[Guides/Article Maintenance]] · [[Guides/Editorial Performance and Learning]] · [[Guides/Editorial Memory]] | Freshness, reader evidence, performance reviews and durable lessons |
 | [[Articles/Article Index]] · [[Templates/Article Brief]] · [[Templates/Visual Brief]] | Find article work and start reusable briefs |

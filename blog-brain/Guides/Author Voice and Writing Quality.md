@@ -6,7 +6,7 @@ tags:
 
 # Author Voice and Writing Quality
 
-Keep the knowledge base in English. Write reader-facing articles, titles, summaries, captions, and responses in the language of the user's prompt unless explicitly overridden. Apply [[Guides/Language and Communication]].
+Keep the knowledge base in English. Write reader-facing articles, titles, summaries, captions, and responses in the language of the user's prompt unless explicitly overridden. Apply [[Guides/Language and Communication]] and [[Guides/Technical Writing Craft]] for title, paragraphs, headings, local language, and readable structure.
 
 ## Observed author profile
 
@@ -18,7 +18,7 @@ The following public articles were inspected on 2026-12-21 using web retrieval. 
 | [Node.js and Sharp image processing](https://www.cangokceaslan.com/yazi/nodejs-ve-sharp-goruntu-isleme) | Concrete image operations, examples and effect of each operation | Avoid repeated definitions and unnecessarily long API inventories. Verify each API and version before recommending it. |
 | [Next.js and WordPress API blog tutorial](https://www.cangokceaslan.com/yazi/nextjs-ile-wordpress-api-kullanarak-blog-sitesi-nasil-yapilir) | Outcome-led question, numbered implementation steps, actual commands and code, direct explanation of results | State Router, framework and dependency versions. Verify tradeoffs and avoid promising SEO, security or performance outcomes without evidence. |
 
-The author is a technical educator addressing readers directly. Prefer practical examples, plain explanations, progressive difficulty and an outcome the reader can reproduce. Preserve recognizable technical terminology when Turkish translations would obscure it. Choose a consistent level of formality suited to the article and reader. Use first person for genuine author experiences or observed work only.
+The author is a technical educator addressing readers directly. Prefer practical examples, plain explanations, progressive difficulty and an outcome the reader can reproduce. Choose a specific narrative recipe from [[Guides/Article Structure and Narrative]] before drafting. Preserve recognizable technical terminology when Turkish translations would obscure it. Choose a consistent level of formality suited to the article and reader. Use first person for genuine author experiences or observed work only.
 
 ## Anti-AI-slop writing rules
 

@@ -1,0 +1,55 @@
+---
+tags:
+  - editorial/writing
+  - editorial/workflow
+---
+
+# Article Structure and Narrative
+
+Start from one reader job, one central question, a distinctive contribution and a verifiable result. Use [[Research/Technical Blog Editorial Benchmarks]] to choose the narrative approach. Preserve the author's practical teaching voice in [[Guides/Author Voice and Writing Quality]]. This is an adaptable editorial system, not a universal sequence of headings.
+
+## Choose a primary reader intent
+
+| Article type | Reader wants | Opening and suggested progression | Exit check |
+| --- | --- | --- | --- |
+| Tutorial | Learn a skill by completing an exercise | Show the result or target → prerequisites and tested version → small reproducible steps → verify result → explain key behavior and one useful variation | Reader can reproduce the stated outcome. |
+| How-to / task guide | Complete a real task | State situation and answer → necessary setup → executable steps and decision branches → expected result → failure recovery or limits | Reader can apply the steps to the stated situation. |
+| Concept / deep dive | Understand why something works | Concrete behavior or question → minimal mental model → mechanism → example that changes one input → boundary/edge case → implications | Reader can explain or predict the behavior. |
+| Engineering investigation | Understand how a bug, bottleneck or unexpected result was diagnosed | Scope and outcome → symptom and evidence → hypotheses → experiments and discarded paths where verified → root cause → fix, validation and remaining limits | Reader sees the reasoning and can transfer the diagnostic method. |
+| Architecture / migration | Choose or safely change a system | Context and decision criteria → before/current model → considered options and trade-offs → target model → staged change with invariants/verification → constraints, rollback or follow-up | Reader can explain when to use the approach and how to assess it. |
+| Comparison / benchmark | Make a choice under known conditions | State decision and use case → define comparable options and test conditions → show results with units → explain differences → recommendation per scenario and caveats | Reader can understand the basis for the recommendation and its limitations. |
+| Release / version change | Know what changed and whether action is needed | Exact version/date/release status → most relevant change for the reader → compact before/after code or behavior → compatibility, removed/deprecated APIs and migration action if relevant | Reader knows what applies to their version and what to do. |
+| Troubleshooting / incident | Restore or understand a failure | Recognizable symptom and affected scope → diagnostic checks or observed timeline → verified cause or open possibilities → resolution and verification → prevention/follow-up | Reader can identify the conditions and test the outcome. |
+| Product / engineering opinion | Decide how to approach a trade-off | Explicit position and reader situation → facts and direct experience → reasoning, alternatives and counter-case → practical decision or experiment | Reader can understand the author's rationale and decide for their own constraints. |
+| Reference / short learning note | Find a precise fact or useful observation | Scope and answer → small verified example or structured information → source and relevant limitation | Reader retrieves the needed fact without filler. |
+
+Do not invent a scenario, failure, research method, data, author experience or benchmark merely to fit a recipe. If an investigation was actually conducted only through documentation, present it as a source-based explanation. For a narrow insight, choose a short article or research note rather than padding.
+
+## Opening and promise
+
+A useful opening answers what the reader gets and why it matters in their own situation. Start with a compact credible result, a concrete problem, a specific behavioral question, or an observed surprise. Technical terms belong in the opening when the reader needs them; lengthy background follows the main promise.
+
+Choose headline, subtitle (Studio summary) and opening together. The headline carries the identifying technology, concrete outcome or question. The subtitle adds scope or value. The opening supplies the context and first useful finding. Avoid repeating the same sentence in all three.
+
+For a longer article that benefits from a skim-first orientation, use a concise summary containing the key insight and scope, optionally a small number of takeaways. A short and direct opening already serves this purpose for simpler posts. Avoid generic filler such as a formulaic introductory paragraph, redundant TL;DR, mechanical overview list and automatic conclusion all in one article.
+
+## Outline and narrative flow
+
+1. List the questions the intended reader must answer to achieve the outcome. Put the first useful answer or example near the start.
+2. Choose the section order from the reader's knowledge dependencies. Each H2 answers one meaningful reader question; use H3 for genuine subdivisions. Avoid identical H2 titles across unrelated articles.
+3. Introduce a concept with its behavior, then the term, then the mechanism as needed. Use an example to make the difference tangible before listing all options. Add a deliberately selected failure or boundary case where the reader could otherwise make the wrong choice.
+4. Where an explanation becomes difficult to follow, identify the smallest source-grounded illustration, comparison table or code/output pair that clarifies it. Follow [[Guides/Article Image System]] and [[Guides/Engineering Evidence and Examples]].
+5. Connect sections through real dependencies: the previous result raises the next question, or a limitation motivates the next experiment. Remove repetitive summaries and generic transitions.
+6. Finish with the practical answer, decision, verification or consequence. Include a specific useful next step or related article if appropriate. A full conclusion section is optional.
+
+## Small editorial example
+
+Topic: CSS Scroll Snap. For a concept article, the reader wants to understand why a carousel aligns one card after scrolling.
+
+Possible Turkish title: “CSS Scroll Snap ile kayan kartları nasıl hizalarsın?”
+
+Opening approach (illustrative, not tested output): “Yatay kayan bir kart listesinde kaydırmayı bıraktığında bir kart yarım görünüyorsa, kaydırma alanına snap noktaları tanımlayabilirsin. CSS Scroll Snap ile her kaydırmanın belirli bir hizaya oturmasını sağlayan küçük bir örnek üzerinden başlayalım.”
+
+Possible sequence: sample behavior → scroll container property → child alignment → center vs start comparison → overflow and accessibility considerations → use case. Use a verified demo or code and output. Do not begin with the history of CSS, list every scroll property, or claim unsupported behavior.
+
+Record the selected recipe, one-sentence reader promise, original contribution, opening approach, and outline questions in [[Templates/Article Brief]].

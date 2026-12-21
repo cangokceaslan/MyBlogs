@@ -1,6 +1,6 @@
 # Technical Blog Voice
 
-Sources verified in Google Chrome on 17 December 2026. These practices complement [[Research/Technical Blogging Practices]].
+Sources verified in Google Chrome on 17 December 2026. These practices complement [[Research/Technical Blogging Practices]]. For an expanded trendsetter benchmark and actionable rules see [[Research/Technical Blog Editorial Benchmarks]], [[Guides/Article Structure and Narrative]] and [[Guides/Technical Writing Craft]].
 
 | Practice | Apply in a draft |
 | --- | --- |

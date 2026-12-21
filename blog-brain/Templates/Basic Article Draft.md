@@ -21,7 +21,9 @@ For a full article brief, use [[Templates/Article Brief]].
 - Reader and starting knowledge
 - Reader question and the answer the article will provide
 - Scope, version, and runtime conditions
-- Original contribution and example; apply [[Guides/Author Voice and Writing Quality]]
+- Original contribution and example; apply [[Guides/Author Voice and Writing Quality]] and [[Guides/Technical Writing Craft]]
+- Selected reader-intent recipe and opening from [[Guides/Article Structure and Narrative]]
+- Outline questions, first useful result, applicable boundary and ending decision
 
 ## Evidence
 
@@ -44,4 +46,5 @@ Opening and main result.
 - [ ] Title, subtitle, slug, and category ID, if present, were checked.
 - [ ] Keywords are ready to serialize as comma-separated text.
 - [ ] Video and cover were checked when used.
+- [ ] [[Templates/Article Quality Review]] completed.
 - [ ] Only the Studio body is selected for handoff. The editorial summary, evidence table, YAML, and checklist remain in the vault.

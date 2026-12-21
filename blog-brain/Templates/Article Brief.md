@@ -17,15 +17,24 @@ Set `status` using the [[Articles/Article Index#Article queue|article queue stag
 ## Reader and outcome
 
 - Reader, starting knowledge, question, and expected outcome
-- Format, scope, target version, and distinctive contribution
+- Primary reader intent, [[Guides/Article Structure and Narrative|article recipe]], scope, target version and one-sentence original contribution
+- Specific result or decision the reader will be able to reproduce, understand or make
 - Terminology choices if they affect understanding, and the UI language if examples quote interface labels. See [[Guides/Language and Communication#Language pass for a technical article|the language pass]].
 - Link to the [[Research/Discovery Register|discovery signal]], including date, related articles, and overlap decision
 - Prerequisite, related article and follow-up links with their reader purpose; see [[Guides/Content Relationships]]
-- Author voice and original contribution, following [[Guides/Author Voice and Writing Quality]]
+- Author voice and original contribution, following [[Guides/Author Voice and Writing Quality]] and [[Guides/Technical Writing Craft]]
+
+## Narrative plan
+
+- Working title and subtitle, both tied to the article promise
+- Opening approach (actual result, concrete problem, meaningful question or observed surprise)
+- Section questions in the order needed to learn or act; first useful example and evidence for each material claim
+- Relevant counter-case, compatibility boundary or trade-off and expected ending decision or verification
+- If useful, a concise early summary and a verified table of contents only where supported
 
 ## Evidence
 
-Use [[Research/Blog Writing Research#Carry evidence into the draft|the evidence guidance]] to distinguish a source statement, a direct observation, and an inference.
+Use [[Research/Blog Writing Research#Carry evidence into the draft|the evidence guidance]] and [[Guides/Engineering Evidence and Examples]] to distinguish documented behavior, direct observation, inference and open questions. Record baseline/method/units, migration constraints or incident timeline when the article type requires them.
 
 | Claim | Basis and source location | Version, date or environment | Observation or caveat | Status |
 | --- | --- | --- | --- | --- |
@@ -50,9 +59,10 @@ Link a [[Templates/Visual Brief|visual brief]] for each needed asset. Record pla
 ## Editorial review
 
 - [ ] Reader goal, language and scope are confirmed. Apply [[Guides/Language and Communication]] to sentences, terminology and captions.
-- [ ] Headline, subtitle, opening and first example make the same promise. Use [[Research/Technical Blog Voice#Open with a result or a question the reader can test|the opening review]].
+- [ ] Headline, subtitle, opening and first example make the same promise. The selected narrative recipe serves the reader and the original contribution is visible. Use [[Research/Technical Blog Voice#Open with a result or a question the reader can test|the opening review]].
 - [ ] Technical claims, source links, code and caveats are reviewed. Link the [[Templates/Peer Review|peer review]] and its decision.
-- [ ] Author voice and anti-AI-slop writing review passed. Central example validation and reader-facing conditions recorded.
+- [ ] Author voice, paragraph craft and anti-AI-slop writing review passed. Central examples and reader-facing conditions recorded.
+- [ ] [[Templates/Article Quality Review]] completed with a skim check, technical evidence and the reader-result test.
 - [ ] Media, alt text and rights are reviewed; cover quality score and actual preview evidence are linked.
 - [ ] [[Studio/Studio Handoff]] fields are ready. Keywords serialize as comma-separated text.
 
