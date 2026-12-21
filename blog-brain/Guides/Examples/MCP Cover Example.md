@@ -79,3 +79,9 @@ User feedback: version 05 remains unsatisfactory; investigate actual article-spe
 | [[Guides/AgenticOS Integration]] | Brain scope and note retrieval tools | Local implementation evidence for the knowledge-access relationship. |
 
 These sources ground the hypothetical MCP/Blog Brain sample. The user-provided reference determines foreground title hierarchy and editorial composition.
+
+## Version 06
+
+![[mcp-cover-v06.jpg]]
+
+Generated after inspecting the MCP architecture documentation, Obsidian graph documentation and the real AgenticOS Blog Brain dashboard. The image uses a conceptual redraw of the observed graph and source-grounded component and note labels. It is an editorial illustration, not screenshot evidence or an exact node map. The specific labels and request path are grounded in the research board above. Export: JPEG, exactly 1920 × 1080 px. The headline sits close to the bottom boundary; this is a calibration candidate pending feedback and further safe-crop review, not a publication-ready asset.
