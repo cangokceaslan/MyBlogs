@@ -61,7 +61,7 @@ Link a [[Templates/Visual Brief|visual brief]] for each needed asset. Record pla
 - [ ] Reader goal, language and scope are confirmed. Apply [[Guides/Language and Communication]] to sentences, terminology and captions.
 - [ ] Headline, subtitle, opening and first example make the same promise. The selected narrative recipe serves the reader and the original contribution is visible. Use [[Research/Technical Blog Voice#Open with a result or a question the reader can test|the opening review]].
 - [ ] Technical claims, source links, code and caveats are reviewed. Link the [[Templates/Peer Review|peer review]] and its decision.
-- [ ] Author voice, paragraph craft and anti-AI-slop writing review passed. Central examples and reader-facing conditions recorded.
+- [ ] Author voice, paragraph craft and anti-AI-slop writing review passed. [[Guides/Concise Communication and Grammar]] applied to sentence construction and localization. Central examples and reader-facing conditions recorded.
 - [ ] [[Templates/Article Quality Review]] completed with a skim check, technical evidence and the reader-result test.
 - [ ] Media, alt text and rights are reviewed; cover quality score and actual preview evidence are linked.
 - [ ] [[Studio/Studio Handoff]] fields are ready. Keywords serialize as comma-separated text.

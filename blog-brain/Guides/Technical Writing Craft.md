@@ -6,7 +6,7 @@ tags:
 
 # Technical Writing Craft
 
-Apply this guide alongside [[Guides/Author Voice and Writing Quality]], [[Guides/Language and Communication]] and [[Guides/Article Structure and Narrative]]. Keep vault guidance in English and published copy in the user's resolved output language. Use the source author's practical technical educator tone, not another writer's exact voice.
+Apply this guide alongside [[Guides/Author Voice and Writing Quality]], [[Guides/Language and Communication]], [[Guides/Concise Communication and Grammar]] and [[Guides/Article Structure and Narrative]]. Keep vault guidance in English and published copy in the user's resolved output language. Use the source author's practical technical educator tone, not another writer's exact voice.
 
 ## Title, subtitle and visible structure
 
@@ -18,7 +18,7 @@ Apply this guide alongside [[Guides/Author Voice and Writing Quality]], [[Guides
 ## Paragraphs and sentence-level craft
 
 - Give each paragraph one main idea or logical unit. Start with a meaningful claim, action, result, observation or relevant question. Follow it with the explanation, evidence, example or condition that makes it useful.
-- Prefer active verbs, specific subjects and concrete actions. Split sentences when they contain multiple unrelated decisions, nested caveats or too many technical terms. Vary sentence length naturally; avoid turning prose into disconnected fragments.
+- Prefer active verbs, specific subjects and concrete actions. Split sentences when they contain multiple unrelated decisions, nested caveats or too many technical terms. Review unnecessary connectors, nominalized phrases and long participle chains to preserve one main thought per sentence. Perform the localized spelling and punctuation check in [[Guides/Concise Communication and Grammar]]. Vary sentence length naturally; avoid turning prose into disconnected fragments.
 - Give enough context for a new term to make sense. Expand an unfamiliar acronym at first use, then use the same term consistently. Preserve exact API names, commands, filenames, flags, error strings and product casing in code formatting.
 - State what changed, why it matters, and how the reader can verify or use it. Qualify claims where version, environment or configuration affects the outcome. When a comparison matters, name the alternatives and condition for choosing each.
 - Use one consistent form of address within an article, appropriate to the audience. In Turkish, maintain natural fluent developer language, appropriate apostrophes and diacritics, and consistent second-person singular or polite plural. Do not translate terms literally if the normal technical name is clearer.

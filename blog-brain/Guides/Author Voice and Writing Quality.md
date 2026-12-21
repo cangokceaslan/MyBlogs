@@ -6,7 +6,7 @@ tags:
 
 # Author Voice and Writing Quality
 
-Keep the knowledge base in English. Write reader-facing articles, titles, summaries, captions, and responses in the language of the user's prompt unless explicitly overridden. Apply [[Guides/Language and Communication]] and [[Guides/Technical Writing Craft]] for title, paragraphs, headings, local language, and readable structure.
+Keep the knowledge base in English. Write reader-facing articles, titles, summaries, captions, and responses in the language of the user's prompt unless explicitly overridden. Apply [[Guides/Language and Communication]], [[Guides/Concise Communication and Grammar]] and [[Guides/Technical Writing Craft]] for direct output, concise sentences, localized grammar, titles, paragraphs and readable structure.
 
 ## Observed author profile
 
@@ -25,7 +25,7 @@ The author is a technical educator addressing readers directly. Prefer practical
 - Open with a concrete reader goal, problem, result or tested surprising behavior. Remove generic introductions such as broad claims about the importance of technology or rapid change.
 - Make each section answer one reader question. Avoid repetitive headings, introductions that restate the subtitle, and conclusions that repeat the entire article.
 - Explain what the code or design choice actually does, including relevant conditions and constraints. Replace empty adjectives and universal claims with demonstrated outcomes, precise facts or qualified reasoning.
-- Remove inflated promotional language, formulaic list introductions, unnecessary emoji, generic encouragement, interchangeable transitions and mechanically repetitive sentence patterns.
+- Remove inflated promotional language, formulaic list introductions, unnecessary emoji, generic encouragement, redundant conjunctions and postpositions, interchangeable transitions and mechanically repetitive sentence patterns. Keep genuine conditions and causal relationships.
 - Use the actual reader's domain and level of knowledge. Explain each unfamiliar term once. Keep code, API names and error output exact. Avoid awkward literal translation.
 - Add an original contribution, such as a reproducible example, real observation, worked comparison, migration caveat, or decision trade-off. Do not manufacture first-hand experiences or quotations.
 - Put useful examples early. Use the most concise format that teaches the concept, including an image or table when it clarifies an actual relationship. Follow [[Guides/Technical Example Validation]] and [[Guides/Article Image System]].

@@ -46,5 +46,6 @@ Opening and main result.
 - [ ] Title, subtitle, slug, and category ID, if present, were checked.
 - [ ] Keywords are ready to serialize as comma-separated text.
 - [ ] Video and cover were checked when used.
+- [ ] [[Guides/Concise Communication and Grammar|Concise sentence and localized grammar pass]] completed.
 - [ ] [[Templates/Article Quality Review]] completed.
 - [ ] Only the Studio body is selected for handoff. The editorial summary, evidence table, YAML, and checklist remain in the vault.

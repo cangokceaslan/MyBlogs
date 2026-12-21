@@ -35,3 +35,7 @@ Apply findings in [[Guides/Editorial Workflow]], [[Guides/Language and Communica
 ## Technical blog editorial benchmark
 
 - [[Research/Technical Blog Editorial Benchmarks]] — Vercel, Stripe, Cloudflare, GitHub, Linear, Josh Comeau, Julia Evans and Simon Willison examples and documented publishing/writing approaches, with gap analysis. Apply [[Guides/Article Structure and Narrative]], [[Guides/Technical Writing Craft]], [[Guides/Engineering Evidence and Examples]] and [[Templates/Article Quality Review]].
+
+## Concise communication and grammar research
+
+- [[Research/Language and Communication Quality Research]] — TDK spelling and punctuation, Google short-sentence guidance, plain-language principles and identified gaps. Apply [[Guides/Concise Communication and Grammar]].

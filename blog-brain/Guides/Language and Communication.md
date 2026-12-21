@@ -2,12 +2,12 @@
 
 The vault's working notes are in English. Resolve the output language from the user’s prompt for every task. An explicit output-language request takes precedence. Write all reader-facing content, including articles, titles, summaries, cover copy, diagram labels, captions and responses, in that language. Record its language code in the brief. Keep internal vault documentation in English and preserve exact product names, code symbols and quoted evidence. This guide records editorial preferences for blog copy, visual explanations, and communication about the work.
 
-Apply [[Guides/Author Voice and Writing Quality]] for the observed author profile and anti-AI-slop writing review.
+Apply [[Guides/Concise Communication and Grammar]] for sentence-level clarity, conjunction/postposition reduction, localized spelling and concise output structure. Use [[Guides/Author Voice and Writing Quality]] for the observed author profile and anti-AI-slop writing review.
 
 ## Clear sentences
 
 - Start with the action, finding, or question the reader needs. Give each sentence one main job. Split a sentence when a condition, action, and result compete for attention.
-- Prefer specific verbs. Say what was changed, measured, or observed. Name the conditions when they affect the outcome.
+- Prefer specific verbs. Say what was changed, measured, or observed. Name the conditions when they affect the outcome. Review nested clauses and redundant conjunction/postposition phrases. Split independent thoughts while retaining meaning and natural language flow.
 - Use ordinary language that a technical reader would use in conversation. Keep author observations that explain a choice or reveal a surprise. Read the opening and transitions aloud in the target language.
 - Put conditions before the instruction they affect. Give the next action or consequence immediately after the explanation.
 
@@ -34,6 +34,6 @@ The prompt-language policy is a Blog Brain editorial decision. Microsoft lists a
 
 ## Working with the reader
 
-Address the reader directly where they have a choice to make or an action to take. Use first person for observations the author made. In project updates, state the result, its evidence, and any decision or unresolved point that affects the next step. Give technical detail where it helps the reader verify or act.
+Address the reader directly where they have a choice to make or an action to take. Use first person for observations the author made. In project updates, state the result first, its evidence, and any decision or unresolved point that affects the next step. Choose the shortest complete answer, using [[Guides/Concise Communication and Grammar#4. Communication output structure]]. Give technical detail where it helps the reader verify or act.
 
 When shortening a passage, confirm that versions, conditions, and limitations still apply to the same claim. See [[Research/Writing and Visual Source Checks|the directly verified guidance]] and [[Research/Communication-Style-Side|the communication research note]] for the Side chat’s review questions and existing source trail. Apply these checks with [[Research/Technical Blog Voice]] and record substantial terminology or clarity issues in [[Templates/Peer Review]].

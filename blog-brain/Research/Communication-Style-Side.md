@@ -1,6 +1,6 @@
 # Communication Style for Technical Blog Writing
 
-This note is based only on the existing local Blog Brain notes. No new source was verified in this session because Chrome automation was unavailable. The source links below are retained from the existing notes and should be rechecked in Chrome before they are treated as newly confirmed guidance.
+This note is based only on the existing local Blog Brain notes. Updated operational guidance and a source-verified grammar review are now in [[Guides/Concise Communication and Grammar]] and [[Research/Language and Communication Quality Research]]. No new source was verified in this session because Chrome automation was unavailable. The source links below are retained from the existing notes and should be rechecked in Chrome before they are treated as newly confirmed guidance.
 
 ## Editorial goals
 
