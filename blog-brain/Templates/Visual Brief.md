@@ -17,6 +17,7 @@ Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt st
 - Cover copy (exact title or concise summary in the article language), optional subtitle, typography, contrast and text placement
 - Production method, prompt and iteration history
 - Candidate comparison and selected visual rationale
+- [[Guides/Cover Visual Quality Rules#Quality gate before handoff|Visual quality gate]] pass/fail at full resolution and 320 × 180, identified artifacts and corrections
 - Article path or Studio ID, prior cover ID for replacements, and versioned export name
 - Asset origin, source page, creator or tool, and material changes
 - Permission or license and version, applicable conditions, visible credit wording and placement, and reviewer. See [[Research/Visual Provenance and Attribution]].

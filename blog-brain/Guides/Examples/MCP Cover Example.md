@@ -54,3 +54,7 @@ Awaiting user feedback on this revision.
 The user supplied `maxresdefault.jpg` as the desired visual reference. Its dark dashboard-style framing, luminous warm-orange network texture and huge two-line central headline define the new reference-driven direction. The new cover uses original wording and a conceptual access schematic, Codex → AgenticOS MCP → Blog Brain, based on [[Guides/AgenticOS Integration]]. Background panels are stylized abstractions, with no numerical metrics or actual UI claims. Generator: Codex built-in image generation with the supplied reference image. Export: JPEG, 1920 × 1080 px, resampled from the generated near-16:9 master. Awaiting feedback.
 
 See [[Guides/Cover Typography and Technical Schematics#Reference-driven art direction]].
+
+### Version 04 feedback
+
+The user reported that the result still looked AI-generated and requested rules to prevent AI-sloppy characteristics. The explicit feedback is about overall perceived visual quality. Review identified excessive glowing orange networks, generic stylized UI bars and synthetic panel styling as candidate issues. Added [[Guides/Cover Visual Quality Rules]] as the mandatory quality gate. Version 04 remains unapproved.

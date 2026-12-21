@@ -39,7 +39,7 @@ Build a consistent family of technical editorial images while allowing each topi
 - Every blog cover must include a short article-specific title or summary in the user’s resolved output language. Use the title as the primary text and an optional concise subtitle when it clarifies the takeaway. Keep the same essential information in the article HTML. Use a verified screenshot for genuine interface evidence, and diagrams built from evidence for exact architecture.
 - Review the current article collection before replacing a cover. Preserve the recognizable visual identity, avoid duplicate compositions, and record any deliberate exception to the default direction.
 
-Apply [[Guides/Cover Typography and Technical Schematics]] as the detailed design and verification rule set. The article’s subject and verified evidence determine the exact imagery.
+Apply [[Guides/Cover Typography and Technical Schematics]] and [[Guides/Cover Visual Quality Rules]] as the detailed design and mandatory artifact review rule sets. The article’s subject and verified evidence determine the exact imagery.
 
 ## 3. Compose for the real surfaces
 
@@ -92,7 +92,9 @@ Typography: [legible font, high contrast, hierarchy, text position and safe marg
 Crop: exactly 1920 × 1080 px for a cover; keep the subject and copy within the middle 80% of the frame.
 Technical accuracy: [verified elements or relationships that must be represented]
 Exclude: unrequested or illegible text, unrelated icons, generic AI motifs, inaccurate charts,
-fabricated software interfaces, unintended logos or watermarks, decorative clutter.
+fabricated interfaces, placeholder UI bars, pseudo-code, random networks, particles,
+excessive neon glow, glossy 3D, unintended logos or watermarks, and decorative clutter.
+Quality standard: [apply the artifact exclusions and controlled composition workflow in Cover Visual Quality Rules].
 Output: a clean, polished image with a strong thumbnail-safe silhouette.
 ```
 
@@ -115,6 +117,7 @@ Do not represent generation, upload or approval as complete until the resulting 
 | Relevance | A reader can identify how the visual relates to the article's main idea. |
 | Composition | Headline has the strongest hierarchy and the schematic is visually cohesive with the title. |
 | Consistency | Fits the editorial collection without copying another cover's composition. |
+| Visual quality | Passes [[Guides/Cover Visual Quality Rules#Quality gate before handoff]] at full size and thumbnail. |
 | Technical integrity | Every schematic entity, direction and relationship is grounded in the article or verified evidence. |
 | Crop and legibility | Subject and cover copy remain recognizable in the card, narrow viewport and share crop. |
 | Cover copy | Includes a relevant title or concise summary, correct language and spelling, clear hierarchy and contrast. |
@@ -144,6 +147,7 @@ Use [[Guides/Examples/MCP Cover Example]] to compare versioned samples and user 
 - [ ] Exact 1920 × 1080 cover dimensions, format, bytes, name and version recorded
 - [ ] Cover title or summary language, spelling, hierarchy and legibility reviewed
 - [ ] Technical schematic accuracy, design quality and visual integration verified
+- [ ] Anti-AI-slop quality gate passed at full size and 320 × 180 thumbnail
 - [ ] Alt text, caption or equivalent prose reviewed where applicable
 - [ ] Provenance and allowed destination recorded
 - [ ] Studio file ID and preview evidence recorded after authorized handoff

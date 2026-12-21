@@ -6,7 +6,7 @@ tags:
 
 # Cover Typography and Technical Schematics
 
-Apply these rules with [[Guides/Article Image System]] and [[Guides/Language and Communication]].
+Apply these rules with [[Guides/Article Image System]], [[Guides/Language and Communication]] and the mandatory [[Guides/Cover Visual Quality Rules]].
 
 ## Output language
 
@@ -18,7 +18,7 @@ Keep the Obsidian knowledge base in English. Resolve reader-facing language from
 - Make the short headline or takeaway the primary focal point. Give it the greatest type size, weight and contrast. Use a concise subtitle only when it adds useful context.
 - Default to a layered composition with a huge centered headline over a technically grounded background. Use one or two stacked lines, a heavy condensed sans serif, and strong white/accent contrast. Aim for a headline occupying roughly 60–80% of the width and 40–55% of the height, adapting it to the actual language and title. Use a dark graphite or near-black canvas and a warm orange or coral accent as the preferred starting palette.
 - Use consistent type, alignment, strokes, spacing, shape language and a restrained palette. Integrate the schematic with the background through panel boundaries, precise connectors and layered technical detail. Keep background contrast low beneath headline text and reserve the brightest white and accent color for the headline.
-- Design for high-impact technical editorial thumbnail quality with rich, purposeful background detail, intentional visual depth and clear hierarchy. Use real, authorized screenshots where interface detail is relevant. Conceptual panels may use abstract geometric lines and recognizable symbols without pretending to show a real screen. A generic stock illustration, fabricated device or plain slide-style flowchart is insufficient.
+- Design for high-impact technical editorial thumbnail quality with rich, purposeful background detail, intentional visual depth and clear hierarchy. Use real, authorized screenshots where interface detail is relevant. Conceptual panels should use meaningful labels and recognizable symbols with precise layout. Avoid placeholder bars, invented windows and fake interface details. A generic stock illustration, fabricated device or plain slide-style flowchart is insufficient.
 - Check the full cover and a small card preview for safe margins, contrast, line breaks, localized characters and clear hierarchy.
 
 ## Reference-driven art direction
@@ -27,7 +27,7 @@ The user supplied `maxresdefault.jpg` as the preferred visual reference. Its vis
 
 - Create an original article-specific headline, diagram and background. Reuse only the reference's visual principles.
 - Use actual screenshots and verified data for UI evidence, numerical panels or charts. Otherwise, use schematic components with meaningful labels and stylized abstract elements. Never reproduce the reference's statistics, UI claims, branding or headline as factual content for another article.
-- Keep atmospheric network texture visually distinct from evidence-bearing connectors. Use network texture only when it suits the article; for a different subject use relevant technical patterns, diagrams or screenshot crops.
+- Use network structure only when it depicts meaningful article-specific relationships or a verified graph. Avoid decorative node clouds, particles and glowing lines. Use relevant technical patterns, diagrams or actual screenshot crops for other subjects.
 - Allow title overlap over nonessential background detail. Preserve all essential schematic labels and connections outside the text block.
 - Prioritize thumbnail readability without flattening the visual into a presentation slide. Use a restrained soft shadow or dark contrast layer behind large foreground text when needed.
 

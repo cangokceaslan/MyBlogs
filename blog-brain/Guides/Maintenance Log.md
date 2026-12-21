@@ -206,3 +206,7 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Recorded the user-provided visual reference as a dark technical background, structured panels, warm orange accents and very large central stacked typography. Updated the design guide and generation prompt while retaining grounded schematics, exact export size and prompt-language output.
 - Added the fourth generated calibration candidate to [[Guides/Examples/MCP Cover Example]].
+
+## 2026-12-21 · Anti-AI-slop cover review
+
+- Recorded feedback that the fourth sample still looked AI-generated. Added [[Guides/Cover Visual Quality Rules]] with concrete artifact exclusions, controlled layout and typesetting guidance, source-grounded visual elements and a full-size/thumbnail quality gate. Linked the rules from the production guides, prompt and visual brief.
