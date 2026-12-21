@@ -27,7 +27,8 @@ Use the user's visual reference for hierarchy, composition and contrast. Choose 
 | Identical decorative cards, arbitrary rounded rectangles, generic icons or repetitive symmetry | Use a deliberate visual hierarchy, grid and spacing. Choose shapes according to the actual content and vary layout when the topic warrants it. |
 | Overcrowding, sparse headline-only posters, empty decoration, accidental overlap, awkward margins or excessive ornaments | Balance a dense, meaningful technical background with an oversized foreground title. Use the reference’s layered composition, rather than replacing the background with empty space, grid lines or a basic flowchart. |
 | Scrambled text, inconsistent font weights, wobbly letters, distorted symbols or uneven baselines | Typeset the exact localized copy with consistent font metrics, spacing and alignment. Verify every Turkish or other language-specific character. |
-| Misaligned columns, inconsistent corner radii, varied stroke weight, disconnected arrows or implausible shadows | Snap related elements to a coherent design grid and use consistent visual tokens; check connector endpoints and technical meaning. |
+| Excessive text, multiple feature lists, repeated copy and dense explanatory panels | Preserve one dominant headline, an optional concise subtitle and a few essential labels. Move explanatory content to the article and let relevant visual material communicate the subject. |
+| Misaligned columns, uneven margins, irregular gutters, mismatched baselines, tilted text, inconsistent panel padding, varied strokes or disconnected arrows | Snap related elements to a coherent design grid, establish shared alignment anchors and consistent spacing, and check connector endpoints. See [[Guides/Cover Typography and Technical Schematics#Text density and alignment]]. |
 
 Avoid applying a single fashionable visual trope to the entire collection. The article title and relevant technical detail should make each cover recognizable.
 
@@ -47,6 +48,8 @@ Review the full-resolution export and a 320 × 180 thumbnail. Compare background
 - [ ] The cover reads like a deliberately designed technical publication at both scales and retains the reference’s rich, layered technical composition.
 - [ ] The title is dominant, while the background remains an interesting, coherent visual composition in its own right. A headline-only poster or bare grid fails.
 - [ ] Exact title, localized characters, line breaks, baseline, spacing and contrast are correct.
+- [ ] Text density is controlled; a brief headline dominates, optional supporting copy adds meaning, and no unnecessary explanatory blocks or duplicate labels compete with it.
+- [ ] Outer margins, column edges, baselines, panel padding, gutters, and spacing follow one deliberate grid. Important elements have adequate breathing room and no accidental overlap or clipping.
 - [ ] Every recognizable technical element is verified and relevant; charts and UI come from actual evidence.
 - [ ] No meaningless placeholder UI, fabricated information, pseudo-text, decorative AI motifs or uncontrolled glow; purposeful depth, accent lighting and detail are preserved.
 - [ ] Shapes, icons, strokes, spacing, connectors and lighting are coherent.

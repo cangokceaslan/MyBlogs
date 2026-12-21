@@ -15,7 +15,8 @@ Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt st
 - [[Guides/Article Visual Research|Pre-generation visual research]] completed and source board populated
 - Schematic plan (actual entities, exact labels, each connection and its meaning, evidence reference)
 - Subject, composition, safe crop, labels, and exclusions
-- Cover copy (exact title or concise summary in the article language), optional subtitle, typography, contrast and text placement
+- Cover copy (exact title or concise summary in the article language), optional subtitle, essential schematic labels, typography, contrast, and justification for secondary copy
+- Layout grid, outer margins, alignment anchors, gutters, spacing and thumbnail text-density review
 - Production method, prompt and iteration history
 - Candidate comparison and selected visual rationale
 - [[Guides/Cover Visual Quality Rules#Quality gate before handoff|Visual quality gate]] pass/fail at full resolution and 320 × 180, identified artifacts and corrections

@@ -21,6 +21,18 @@ Keep the Obsidian knowledge base in English. Resolve reader-facing language from
 - Design for high-impact technical editorial thumbnail quality with rich, purposeful background detail, intentional visual depth and clear hierarchy. Use real, authorized screenshots where interface detail is relevant. Use actual article-relevant screenshot crops and source-grounded technical visuals as the primary background layers. Conceptual panels should use meaningful labels and recognizable symbols with precise layout. Avoid placeholder bars, invented windows and fake interface details. The technical background must remain visually rich, not a minimal decorative grid or sparse flowchart. A generic stock illustration, fabricated device or plain slide-style flowchart is insufficient.
 - Check the full cover and a small card preview for safe margins, contrast, line breaks, localized characters and clear hierarchy.
 
+## Text density and alignment
+
+Apply these composition rules to every MyBlogs cover, irrespective of topic or subject matter.
+
+- Use a prominent short headline or takeaway as the main text. Add a short subtitle only if it contributes essential context. Keep explanations, release-note summaries, timelines with prose, lengthy code blocks and feature lists in the article body.
+- Treat a handful of concise technical labels as the normal upper limit for supporting copy. Keep only labels necessary to understand the featured mechanism. A supporting visual must communicate through its own shapes, relationships, screenshot crop or subject matter, without relying on paragraphs of text.
+- Crop relevant real screenshots to the useful visual area. Keep their dense incidental text visually subordinate. Avoid adding duplicate labels, repeated titles or multiple text-heavy panels just to fill the background. Use meaningful visual detail to preserve the reference's richness.
+- Establish one layout grid before composing the cover. Use consistent outer margins, columns, gutters, vertical rhythm and alignment anchors. Center the main headline block optically and keep intentional, balanced space around it.
+- Align neighboring technical elements, related headings and labels on shared edges or baselines. Keep line spacing, panel padding, icon alignment and connector endpoints consistent. Avoid independently rotated panels, skewed text, uneven gaps, collision between labels and the headline, or elements appearing accidentally cropped.
+- Preserve a clear separation between focal headline and supporting material. At 1920 × 1080, keep important typography and schematic labels comfortably within the established safe area. Only nonessential background detail may bleed to the canvas edges.
+- Inspect at 320 × 180 and 1920 × 1080. The headline should read at a glance, the remaining visual should stay coherent, and no label should be awkwardly clipped, overlapped, or misaligned. Correct the layout and typesetting with controlled composition if the generation result is uneven.
+
 ## Reference-driven art direction
 
 The user supplied `maxresdefault.jpg` as the preferred visual reference. Its visual attributes are a near-black technical dashboard backdrop, structured left and right panels, a central warm orange network texture, and an oversized two-line centered headline with white and warm orange typography. Adopt this hierarchy, layered framing and contrast for the MyBlogs cover family. Adapt the palette and background to the actual article when a different subject calls for it.

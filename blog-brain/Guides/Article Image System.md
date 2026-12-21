@@ -89,7 +89,8 @@ Research materials: [inspected topic-specific screenshots, diagrams, product ass
 Schematic: [verified nodes, exact labels, arrow directions and meanings, source evidence]
 Visual direction: [dark technical panels, white and warm orange headline, coherent graphic style, article-specific palette and grounded schematic]
 Cover copy: [exact short title or summary, optional subtitle in the article language]
-Typography: [legible font, high contrast, hierarchy, text position and safe margins]
+Typography: [one dominant concise headline, optional short subtitle, only essential schematic labels, legible font, strong contrast, shared alignment grid and safe margins]
+Layout: [consistent outer margins, column widths, gutters, panel padding, shared baselines and separation between copy and visual elements; avoid text-heavy panels, skewed text and unintended overlap]
 Crop: exactly 1920 × 1080 px for a cover; keep the subject and copy within the middle 80% of the frame.
 Technical accuracy: [verified elements or relationships that must be represented]
 Exclude: unrequested or illegible text, unrelated icons, generic AI motifs, inaccurate charts,
@@ -149,6 +150,7 @@ Use [[Guides/Examples/MCP Cover Example]] to compare versioned samples and user 
 - [ ] Selected export visually reviewed
 - [ ] Exact 1920 × 1080 cover dimensions, format, bytes, name and version recorded
 - [ ] Cover title or summary language, spelling, hierarchy and legibility reviewed
+- [ ] Text density and optical alignment checked against [[Guides/Cover Typography and Technical Schematics#Text density and alignment]]
 - [ ] Technical schematic accuracy, design quality and visual integration verified
 - [ ] Anti-AI-slop quality gate passed at full size and 320 × 180 thumbnail
 - [ ] Alt text, caption or equivalent prose reviewed where applicable

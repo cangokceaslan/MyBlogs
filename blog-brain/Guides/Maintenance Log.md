@@ -219,3 +219,7 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Added [[Guides/Article Visual Research]] as a required stage before any generation or composition. Updated the production guide, prompt, visual brief and quality gate to require inspected topic-specific visual material and its role.
 - Recorded inspected MCP architecture, Obsidian graph documentation and the actual AgenticOS Blog Brain dashboard as research for the calibration example.
+
+## 2026-12-21 · General text density and alignment rules
+
+- Added cover-wide requirements to limit secondary text, preserve visual storytelling, align type and schematic elements to a shared grid, and verify margins, gutters, baselines and spacing at full size and thumbnail. Integrated these rules into the production prompt, quality gate and visual brief.
