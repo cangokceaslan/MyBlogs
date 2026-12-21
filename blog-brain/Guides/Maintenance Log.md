@@ -229,3 +229,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 - Recorded user approval of the View Transitions cover style and retained the aligned 1920 × 1080 example as the primary reference. Added a reusable visual design system, independent layer recipe, topic-specific composition recipes, visual reference library, cover scorecard and actual publication-surface preview review.
 - Added the observed author voice profile and anti-AI-slop writing rules from three public articles, technical example validation, relationship mapping, a seed published article register, freshness priorities, performance review template and editorial memory.
 - Wired every system into the existing article/visual workflows, brief and review templates, Studio handoff and vault navigation. Public source facts were retrieved via web research; no separate Chrome inspection this round. No data metrics or Studio record IDs were fabricated. Live article, preview and analytics operations remain separately scoped.
+
+## 2026-12-21 · Visual variety and authentic technology assets
+
+- Recorded Redis feedback and clarified the approved reference provides consistent headline typography and editorial quality, with topic-specific colors and modest variations in composition, positions and shapes. Compare recent covers for undesirable repetition.
+- Added [[Guides/Technology Icons and Brand Assets]], source/permission verification and controlled placement rules for actual official artwork and established semantic icons. Updated briefs and quality gates.

@@ -19,7 +19,7 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | [[Studio/Studio Article Schema]] | Verify field types, relations, defaults, and constraints |
 | [[Studio/Studio Handoff]] | Prepare the fields, media, and preview review |
 | [[Guides/Article Image System]] · [[Guides/Visual Design System]] · [[Guides/Visual Production]] | Research, compose, generate and verify editorial visuals using the approved design direction |
-| [[Guides/Visual Reference Library]] · [[Templates/Cover Quality Review]] | Approved reference examples, quality scoring and actual surface preview |
+| [[Guides/Visual Reference Library]] · [[Guides/Technology Icons and Brand Assets]] · [[Templates/Cover Quality Review]] | Approved reference examples, authentic assets, quality scoring and actual surface preview |
 | [[Guides/Author Voice and Writing Quality]] · [[Guides/Technical Example Validation]] | Author-specific writing and reproducible technical examples |
 | [[Guides/Content Relationships]] · [[Articles/Published Article Register]] | Verified published articles, related content and learning sequences |
 | [[Guides/Article Maintenance]] · [[Guides/Editorial Performance and Learning]] · [[Guides/Editorial Memory]] | Freshness, reader evidence, performance reviews and durable lessons |

@@ -6,7 +6,7 @@ tags:
 
 # Visual Design System
 
-Use this shared system for the visual identity of MyBlogs. The user approved the visual direction of [[Guides/Examples/View Transitions Cover Example]] on 2026-12-21. It is the primary visual reference. The earlier user-supplied dark, oversized-title thumbnail remains a supplementary art-direction reference. Follow [[Guides/Article Visual Research]] before choosing materials and [[Guides/Cover Visual Quality Rules]] for final review.
+Use this shared system for the visual identity of MyBlogs. The user approved the visual direction of [[Guides/Examples/View Transitions Cover Example]] on 2026-12-21. It is an approved quality and editorial-art-direction reference, not a mandatory color palette or layout. The earlier user-supplied dark, oversized-title thumbnail remains a supplementary art-direction reference. Follow [[Guides/Article Visual Research]] before choosing materials and [[Guides/Cover Visual Quality Rules]] for final review.
 
 ## Design tokens and layout
 
@@ -15,11 +15,11 @@ Use this shared system for the visual identity of MyBlogs. The user approved the
 | Canvas | 1920 × 1080 px, 16:9 |
 | Safe area | Start with 8% outer margins (154 px horizontally, 86 px vertically); increase where crop or copy requires it. Nonessential background can bleed. |
 | Grid | 12 columns, 24 px base gutter, with a shared top/bottom alignment and consistent spacing increments of 8 px |
-| Headline | Heavy condensed sans serif, preferably a real typeset face such as Barlow Condensed ExtraBold or Archivo Black when available. One or two lines; choose font size optically for the available width. |
+| Headline | Keep the approved heavy condensed sans-serif typography consistent across the collection. Use one verified face such as Barlow Condensed ExtraBold or Archivo Black when available, and preserve the chosen family, weight and condensed character between covers. Adjust size, line breaks and placement modestly to the copy; avoid arbitrary font changes. |
 | Supporting typography | Readable sans serif such as Inter or Source Sans 3; one secondary size and a small label size only where needed. Technical tokens use a legible mono face. |
-| Default ground | Graphite or near-black (#101113 to #1D1B1A), with restrained texture or meaningful photographic detail |
-| Primary text | Warm white (#F7F5F2) |
-| Accent | Coral (#F16B52) for the approved direction; choose one topic-relevant alternative (for example violet for CSS or green for Node.js) when it improves recognition. |
+| Ground | Select dark, light, neutral, or topic-relevant color according to the material. Use restrained texture, authentic image crops or meaningful detail. |
+| Primary text | Select an appropriately contrasting light or dark ink for the chosen background. |
+| Accent | Select one or two compatible topic-specific colors from source materials or brand guidance. Coral, violet, blue, teal, green, amber, monochrome and other suitable palettes are available. Preserve official brand asset colors. |
 | Lines and panels | Consistent restrained strokes, restrained corner treatment, contrast separated from the headline, precise anchors and endpoints |
 | Readability | Headline remains immediately readable at 320 × 180; supporting labels are secondary and essential to the visual story. |
 
@@ -36,12 +36,24 @@ Tokens are starting points for building consistent covers. Adapt to the topic an
 | Architecture and system design | Grounded components, dependencies and decision constraints | Layered cause-and-effect or architecture diagram with labels outside the title block. |
 | Release and comparison | Actual before/after behavior or one changed feature | Use one representative mechanism; place detailed changelogs, version lists and comparison tables in the article. |
 
-Choose the recipe from the takeaway and inspected materials. Vary arrangement, subject imagery and accent without losing the approved strong typography, coherent alignment, real technical meaning and intentional visual depth.
+Choose the recipe from the takeaway and inspected materials. Preserve editorial quality, coherent alignment, readable dominant headline, real technical meaning and intentional visual depth across the family.
+
+## Vary art direction deliberately
+
+- Choose a topic-specific palette from real researched materials or the article's visual concept. A dark background and coral headline are options, never a default forced on every topic. Light paper, muted neutral, cool technical tones, vivid brand accents or monochrome can all work.
+- Choose the composition that best communicates the subject: asymmetric text-and-image split, headline above a wide visual, central focal illustration with type on one side, full-bleed screenshot crop with a clear text region, storyboard, layered architecture, or centered poster. Allow subtle, intentional changes to headline position, panel location, shape, scale and framing. Keep the strong typographic identity, overall visual hierarchy, shared grid and safe margins recognizable.
+- Before generation, compare the planned layout, palette, framing and subject with the recent covers. When topics differ, avoid repeating the same silhouette, background scene, color pairing, headline treatment and panel arrangement unless the user requests a deliberate series.
+- Use approved samples as quality references. Specify which qualities carry forward (for example typography scale, visual alignment and restrained detail). Exclude the reference’s literal props, backdrop, colors and exact same composition unless relevant to the new article; retain consistent headline typography. The previous generated cover is not a mandatory image-generator reference.
+- Record the selected palette, composition, medium, technical asset sources and rationale in [[Templates/Visual Brief]]. Generate meaningfully different compositions for alternatives; each candidate should still serve the same takeaway.
+
+## Real technology assets
+
+Use [[Guides/Technology Icons and Brand Assets]] for actual product logos, database symbols and architecture icons. Place verified original assets as independent layers with consistent sizing and alignment. Avoid generated replicas, improvised pseudo-logos or physical object renditions of software symbols.
 
 ## Layered production recipe
 
 1. Prepare the source board in [[Templates/Visual Brief]] and choose the article's one visual takeaway.
-2. Choose an approved reference and a composition recipe. Set up the safe area and alignment anchors on the 1920 × 1080 canvas.
+2. Choose an approved quality reference and a topic-specific composition, palette and icon approach. Compare recent covers for unwanted repetition. Set up the safe area and alignment anchors on the 1920 × 1080 canvas.
 3. Assemble independent layers in order: background atmosphere, actual material or original subject illustration, evidence-based schematic, headline and optional essential labels, and contrast/readability adjustment.
 4. Prefer image generation for the illustration or photographic layer. Use actual captures or controlled drawing/layout for exact code, diagrams, screenshots and typography. If a generator produces the whole composition, inspect each layer; rebuild the defective layer rather than reprompting everything when feasible.
 5. Save versioned exports and record editable source or layer description when available. Keep the article, source board, candidate decisions and preview record connected.

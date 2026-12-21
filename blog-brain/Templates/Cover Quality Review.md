@@ -23,6 +23,8 @@ Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Re
 
 - [ ] Topic-specific visual research inspected and material permissions recorded.
 - [ ] All important visible labels, claims, relationships and code are accurate; localized copy is correct.
+- [ ] Technology logos and semantic icons match verified original assets or appropriate text labels; no generated replicas.
+- [ ] Topic-specific palette and composition vary from recent covers unless intentionally part of a series; headline typeface and weight remain consistent.
 - [ ] Exact 1920 × 1080 cover export, intended MIME and filename verified.
 - [ ] No material synthetic artifact, invented evidence, important overlap or accidental crop.
 - [ ] Full-size and 320 × 180 thumbnail checked; relevant mobile and sharing previews checked or explicitly pending.

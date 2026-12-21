@@ -33,8 +33,8 @@ Use one decisive subject per cover. If the article has several unrelated section
 Build a consistent family of technical editorial images while allowing each topic its own subject.
 
 - Follow the approved visual direction in [[Guides/Examples/View Transitions Cover Example]] and choose the best topic recipe in [[Guides/Visual Design System]]. Use a typography-led editorial composition with a polished, coherent technical schematic. The headline is the dominant element. Use purposeful vector-like shapes, precise spacing, restrained depth and a consistent visual language. Physical objects must be directly relevant to the article.
-- Use a dark technical backdrop, white headline and warm orange or coral accent as the default visual direction. Adapt the palette to the article where appropriate. Keep saturation, contrast and depth controlled across the collection.
-- Give the centered, oversized stacked headline the strongest contrast and largest visual weight. Integrate a coherent supporting schematic, actual relevant screenshots or evidence-based technical panels behind and around it. Preserve the user reference’s layered detail and visual richness. Keep essential labels and connectors visible. Follow the user-reference art direction in [[Guides/Cover Typography and Technical Schematics#Reference-driven art direction]].
+- Choose a topic-specific palette and background from inspected visual materials. Dark, light, neutral and colorful editorial compositions are all valid. Keep saturation, contrast and depth controlled across the collection.
+- Give the headline the strongest contrast and largest visual weight. Keep the established bold condensed font consistent, while allowing modest variation in title placement, shapes, composition and framing. Integrate a coherent supporting schematic, actual relevant screenshots or evidence-based technical panels around it. Preserve the user reference’s layered detail and visual richness. Keep essential labels and connectors visible. Follow the user-reference art direction in [[Guides/Cover Typography and Technical Schematics#Reference-driven art direction]].
 - Represent real entities, mechanisms and relationships from the article using a concise schematic. Avoid invented hardware, fictional interfaces, generic AI motifs, random code, arbitrary icons and unsupported connections. Avoid sparse slide-like boxes with arrows as the complete cover design.
 - Every blog cover must include a short article-specific title or summary in the user’s resolved output language. Use the title as the primary text and an optional concise subtitle when it clarifies the takeaway. Keep the same essential information in the article HTML. Use a verified screenshot for genuine interface evidence, and diagrams built from evidence for exact architecture.
 - Review the current article collection before replacing a cover. Preserve the recognizable visual identity, avoid duplicate compositions, and record any deliberate exception to the default direction.
@@ -84,17 +84,18 @@ Article topic: [specific topic]
 Reader takeaway: [one sentence grounded in the article]
 Image assignment: [cover or inline explanation]
 Subject: [one specific central object or meaningful relationship]
-Scene and composition: [oversized centered foreground headline, layered technical background, visible schematic, grid and safe margins]
+Scene and composition: [topic-specific layout, modest variation in title placement, panel shape and framing, visible schematic, grid and safe margins; compare recent covers]
 Research materials: [inspected topic-specific screenshots, diagrams, product assets and source links; exact references to use and their roles]
 Schematic: [verified nodes, exact labels, arrow directions and meanings, source evidence]
-Visual direction: [dark technical panels, white and warm orange headline, coherent graphic style, article-specific palette and grounded schematic]
+Visual direction: [topic-specific palette and background, consistent approved condensed headline type, deliberate layout variation and grounded schematic; avoid copying literal props from the reference]
+Technology assets: [official verified logos/icons/screenshots or licensed semantic symbols, source URLs and permitted use; compose exact assets in separate layers rather than generating replicas]
 Cover copy: [exact short title or summary, optional subtitle in the article language]
 Typography: [one dominant concise headline, optional short subtitle, only essential schematic labels, legible font, strong contrast, shared alignment grid and safe margins]
 Layout: [consistent outer margins, column widths, gutters, panel padding, shared baselines and separation between copy and visual elements; avoid text-heavy panels, skewed text and unintended overlap]
 Crop: exactly 1920 × 1080 px for a cover; keep the subject and copy within the middle 80% of the frame.
 Technical accuracy: [verified elements or relationships that must be represented]
 Exclude: unrequested or illegible text, unrelated icons, generic AI motifs, inaccurate charts,
-fabricated interfaces, placeholder UI bars, pseudo-code, unrelated networks and particles,
+fabricated interfaces, placeholder UI bars, pseudo-code, generated logo lookalikes, improvised technology icons, unrelated networks and particles,
 excessive neon bloom, synthetic plastic-like 3D, unintended logos or watermarks, decorative clutter,
 and overly sparse text-only posters. Retain authentic, purposeful technical detail and depth.
 Quality standard: [apply the artifact exclusions and controlled composition workflow in Cover Visual Quality Rules].

@@ -14,7 +14,7 @@ The user described version 04 of [[Guides/Examples/MCP Cover Example]] as still 
 
 Begin with the actual article and the completed [[Guides/Article Visual Research|visual research board]]. Select real relevant material before writing the prompt or laying out the cover. Then choose a short headline. Lay out the headline, schematic and background as distinct design layers on a 1920 × 1080 canvas. Prefer controlled typesetting with a real heavy condensed sans serif for the headline and a readable sans serif for labels. Prefer actual authorized screenshots, source-derived diagrams and hand-arranged geometric elements for the background. Use image generation selectively for imagery that benefits from it. If generated typography or technical geometry is inconsistent, assemble those elements with a controlled layout and verify the final raster export.
 
-Use the user's visual reference for hierarchy, composition and contrast. Choose rich, article-specific background detail from the actual subject and evidence. Compose several relevant layers using real screenshots, accurately rendered technical visuals and meaningful supporting textures. The background should feel like a purposeful editorial montage with sufficient visual depth even when the headline is hidden. A dark graphite ground, white headline and warm accent can establish continuity while each cover has a distinctive subject, layout and technical detail.
+Use the user's visual reference for hierarchy, composition and contrast. Choose rich, article-specific background detail from the actual subject and evidence. Compose several relevant layers using real screenshots, accurately rendered technical visuals and meaningful supporting textures. The background should feel like a purposeful editorial montage with sufficient visual depth even when the headline is hidden. Use the topic’s own visual materials and choose appropriate colors, light or dark background and varied panel positioning and shapes. Maintain the approved bold condensed headline typography, coherent editorial hierarchy and alignment. Repetition of colors, props and layout is a defect when unrelated to the topic.
 
 ## Reject these visual artifacts
 
@@ -30,7 +30,7 @@ Use the user's visual reference for hierarchy, composition and contrast. Choose 
 | Excessive text, multiple feature lists, repeated copy and dense explanatory panels | Preserve one dominant headline, an optional concise subtitle and a few essential labels. Move explanatory content to the article and let relevant visual material communicate the subject. |
 | Misaligned columns, uneven margins, irregular gutters, mismatched baselines, tilted text, inconsistent panel padding, varied strokes or disconnected arrows | Snap related elements to a coherent design grid, establish shared alignment anchors and consistent spacing, and check connector endpoints. See [[Guides/Cover Typography and Technical Schematics#Text density and alignment]]. |
 
-Avoid applying a single fashionable visual trope to the entire collection. The article title and relevant technical detail should make each cover recognizable.
+Avoid applying a single fashionable visual trope, palette, background scene or panel composition to the entire collection. Compare recent covers and record meaningful variation while keeping the typeface consistent. Apply [[Guides/Technology Icons and Brand Assets]] to every named technology and generic architectural symbol. The article title and relevant technical detail should make each cover recognizable.
 
 ## Generation and composition instructions
 
@@ -50,7 +50,8 @@ Use [[Templates/Cover Quality Review]] to score the actual version and document 
 - [ ] Exact title, localized characters, line breaks, baseline, spacing and contrast are correct.
 - [ ] Text density is controlled; a brief headline dominates, optional supporting copy adds meaning, and no unnecessary explanatory blocks or duplicate labels compete with it.
 - [ ] Outer margins, column edges, baselines, panel padding, gutters, and spacing follow one deliberate grid. Important elements have adequate breathing room and no accidental overlap or clipping.
-- [ ] Every recognizable technical element is verified and relevant; charts and UI come from actual evidence.
+- [ ] Every recognizable technical element is verified and relevant; charts and UI come from actual evidence. Named technology marks and generic symbols use appropriate verified source assets rather than generated imitations.
+- [ ] Palette and composition suit the article and do not unnecessarily repeat recent covers; headline typeface and visual identity remain consistent.
 - [ ] No meaningless placeholder UI, fabricated information, pseudo-text, decorative AI motifs or uncontrolled glow; purposeful depth, accent lighting and detail are preserved.
 - [ ] Shapes, icons, strokes, spacing, connectors and lighting are coherent.
 - [ ] The background supports the cover rather than competing with the headline.

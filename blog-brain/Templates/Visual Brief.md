@@ -17,7 +17,8 @@ Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt st
 - Subject, composition, safe crop, labels, and exclusions
 - Cover copy (exact title or concise summary in the article language), optional subtitle, essential schematic labels, typography, contrast, and justification for secondary copy
 - Layout grid, outer margins, alignment anchors, gutters, spacing and thumbnail text-density review
-- Approved style reference and topic recipe from [[Guides/Visual Design System]]
+- Approved quality reference and topic recipe from [[Guides/Visual Design System]], chosen palette and modest layout/shape/placement variation from recent covers; consistent headline typeface
+- [[Guides/Technology Icons and Brand Assets|Technology asset source board]]: official or licensed icon/mark, exact URL, permission, placement and source comparison
 - Production method, prompt and iteration history
 - Layer manifest (background, sourced subject, schematic, headline/labels, contrast treatment), editable source or exact layer placement where available
 - Candidate comparison and selected visual rationale

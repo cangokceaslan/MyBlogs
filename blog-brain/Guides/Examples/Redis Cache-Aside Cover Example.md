@@ -36,3 +36,7 @@ Backend calibration example following the approved [[Guides/Examples/View Transi
 | Full-size finish and storytelling | 2 | Consistent shapes, clear focal hierarchy. |
 
 12/14. Preview candidate pending user feedback; actual article surfaces and publication permissions remain pending an article-specific handoff.
+
+## User feedback
+
+The user reported repeated colors and composition and unrealistic Redis/database icons. This version needs revision. The user clarified that layout, element position and shape can vary slightly, while the font should stay consistent. Use topic-specific palettes, controlled layout variation and real assets under [[Guides/Technology Icons and Brand Assets]].

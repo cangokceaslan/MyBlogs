@@ -22,6 +22,7 @@ For each significant feedback or editorial decision, record date, article/asset 
 | 2026-12-21 | [[Guides/Examples/Node.js 26 Cover Example]] feedback | Reduce secondary text and apply a shared alignment grid to every cover. |
 | 2026-12-21 | User approved the style of [[Guides/Examples/View Transitions Cover Example]] | Use as the primary visual direction: confident type, grounded subject photography, aligned compact schema, restrained warm depth. |
 | 2026-12-21 | User selected all 13 improvement proposals | Apply visual design system, layered production, reference library, topic recipes, quality score and surface previews; strengthen voice, example validation, relationships, freshness, performance review and editorial memory. |
+| 2026-12-21 | Feedback on [[Guides/Examples/Redis Cache-Aside Cover Example]] | Vary colors, composition, position and shapes modestly based on the topic. Keep the approved condensed font consistent. Use authentic technology marks and appropriate verified generic icons instead of generated software symbols. |
 
 ## Learn without overgeneralizing
 
