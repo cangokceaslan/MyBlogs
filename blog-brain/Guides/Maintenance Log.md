@@ -191,3 +191,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 - Added a linked MyBlogs article image system with editorial art direction, image-job selection, a generation prompt, 16:9 cover defaults, versioned files, candidate review, and Studio replacement handoff.
 - Linked the guide from the vault home, editorial and visual guides, handoff, and reusable visual brief. The cover ratio was checked against the Studio card source; export dimensions and file budgets are editorial defaults.
 - No image was generated or Studio article changed during this documentation task.
+
+## 2026-12-21 · Cover typography calibration
+
+- Updated the required cover export to exactly 1920 × 1080 px and added an article-language title or concise summary, with optional subtitle, typography and readability checks.
+- Generated and retained [[Guides/Examples/MCP Cover Example]] as a versioned calibration sample awaiting user feedback.

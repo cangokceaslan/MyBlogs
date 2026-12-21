@@ -12,12 +12,13 @@ Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt st
 - Reader question and intended takeaway
 - Evidence or permitted references
 - Subject, composition, safe crop, labels, and exclusions
+- Cover copy (exact title or concise summary in the article language), optional subtitle, typography, contrast and text placement
 - Production method, prompt and iteration history
 - Candidate comparison and selected visual rationale
 - Article path or Studio ID, prior cover ID for replacements, and versioned export name
 - Asset origin, source page, creator or tool, and material changes
 - Permission or license and version, applicable conditions, visible credit wording and placement, and reviewer. See [[Research/Visual Provenance and Attribution]].
-- Export filename, MIME, dimensions, and byte count
+- Export filename, MIME, dimensions (exactly 1920 × 1080 px for covers), and byte count
 - Inline alt text, caption, and exact location of any equivalent prose or table
 - Claim or interface state to verify, narrow and wide review result, and any blocker
 - Studio file ID or CDN URL after authorized upload

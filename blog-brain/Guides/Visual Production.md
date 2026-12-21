@@ -4,7 +4,7 @@ A cover introduces the subject and may appear in listings, social previews, or a
 
 | Visual | Production approach | Review |
 | --- | --- | --- |
-| Editorial cover | Stage a clear single subject. Define intended crop and safe space, palette and visual hierarchy. Use a future approved illustration or image-generation tool for conceptual art. | Legible at thumbnail size, accurate subject, useful mobile/social crop, appropriate provenance |
+| Editorial cover | Stage a clear single subject. Use the required 1920 × 1080 px cover size, an article-specific title or concise summary, safe text placement, palette and visual hierarchy. Use a future approved illustration or image-generation tool for conceptual art. | Legible at thumbnail size, accurate subject, useful mobile/social crop, appropriate provenance |
 | Process or architecture diagram | Draft the entities, labels and arrow meanings from verified evidence. Render deliberately so names, directions and versions can be reviewed. | Each arrow and label matches the documentation or tested behavior. Include an equivalent explanation for complex diagrams. |
 | Screenshot or benchmark | Capture a real authorized state or render the verified measurement with units, environment and source. | Remove sensitive or personal data, check attribution and ensure text remains readable at intended size. |
 
@@ -19,8 +19,8 @@ For a narrow layout, write the key comparison in prose so readers can understand
 Use [[Research/Accessible Visuals]] for source-backed design and export checks. Write the caption or takeaway before producing the visual. For a table, identify its subject and use clear headers. See [[Research/Writing and Visual Source Checks]] for directly verified sources.
 
 1. Record the reader question, placement, key subject, visual reference or evidence, intended crop, and what should be absent. Keep prompts, source links, ownership or license, attribution, and tool/version in the brief when applicable. Use [[Research/Visual Provenance and Attribution]] to record the exact asset terms and where the credit will appear.
-2. For a future generated illustration, describe the subject, composition, viewpoint, palette, and crop in the prompt. Reserve legible technical labels for a controlled editing step. Review output for inconsistent UI, invented technical details, marks and unintended text.
-3. Prepare a raster export. PNG suits sharp labels and diagrams. JPEG or WebP can suit photographs and illustrations. Any proposed aspect ratio and file budget are editorial choices. The Studio source confirms eligible MIME types, with no mandatory dimensions established by this inspection.
+2. For a generated illustration, describe the subject, composition, viewpoint, palette, and crop in the prompt. Specify exact cover copy in the article language and review its spelling and contrast. Reserve legible technical labels for a controlled editing step. Review output for inconsistent UI, invented technical details, marks and unintended text.
+3. Prepare a raster export. PNG suits sharp labels and diagrams. JPEG or WebP can suit photographs and illustrations. MyBlogs covers must export at 1920 × 1080 px. Inline image sizes and file budgets follow the brief. The Studio source confirms eligible MIME types, with no mandatory dimensions established by this inspection.
 4. Write alt text for the image's purpose in context and match the article language. Use an empty alt for decorative images where the renderer supports it. For Studio inline images, the inspected renderer adds fallback alt and a preview button. Leave out purely decorative inline images when they add no reader value. Explain complex information in body text or a data table. Add a caption when readers need source, conditions, or interpretation. [W3C WAI Images Tutorial](https://www.w3.org/WAI/tutorials/images/)
 5. Record review status, export filename, MIME, dimensions, byte count, alt, and rights. After a separately authorized upload, record the completed file ID for the cover and CDN URL for inline images. Verify the live draft layout and mobile crop during that authorized review.
 
@@ -40,7 +40,7 @@ For a benchmark, keep the original data or its source, units, environment, and r
 
 | Check | What to verify |
 | --- | --- |
-| Editorial cover | The subject is recognizable at thumbnail size and important content survives cropping. Keep any unique technical explanation in the article body. |
+| Editorial cover | The subject and title or summary are recognizable at thumbnail size and important content survives cropping. Keep any unique technical explanation in the article body. |
 | Screenshot | The image shows the claimed state and version. Crop to the relevant UI. Inspect the export for identifiable or sensitive information. Put commands and messages the reader may need to copy in article text. |
 | Diagram or benchmark | Compare labels, arrow directions, units, and values against the evidence. Read the text equivalent on its own and check that it explains the same relationship or result. |
 | All assets | Confirm filename, file type, rights, and intended placement. Review narrow and wide layouts. For inline images, check the alt, any adjacent explanation, and the preview control’s action name in context. See [[Studio/Read-only Studio Verification#Inline image coverage|the inline verification procedure]]. |
