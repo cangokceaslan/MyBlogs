@@ -16,6 +16,8 @@ For a narrow layout, write the key comparison in prose so readers can understand
 
 ## Brief to approved asset
 
+Complete [[Guides/Article Visual Research]] before writing the generation prompt or composing any visual candidate.
+
 Use [[Research/Accessible Visuals]] for source-backed design and export checks. Write the caption or takeaway before producing the visual. For a table, identify its subject and use clear headers. See [[Research/Writing and Visual Source Checks]] for directly verified sources.
 
 1. Record the reader question, placement, key subject, visual reference or evidence, intended crop, and what should be absent. Keep prompts, source links, ownership or license, attribution, and tool/version in the brief when applicable. Use [[Research/Visual Provenance and Attribution]] to record the exact asset terms and where the credit will appear.

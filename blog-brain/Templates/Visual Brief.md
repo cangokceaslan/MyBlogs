@@ -12,6 +12,7 @@ Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt st
 - Reader question and intended takeaway
 - Resolved output language from the user’s prompt or explicit instruction
 - Evidence or permitted references
+- [[Guides/Article Visual Research|Pre-generation visual research]] completed and source board populated
 - Schematic plan (actual entities, exact labels, each connection and its meaning, evidence reference)
 - Subject, composition, safe crop, labels, and exclusions
 - Cover copy (exact title or concise summary in the article language), optional subtitle, typography, contrast and text placement
@@ -25,6 +26,14 @@ Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt st
 - Inline alt text, caption, and exact location of any equivalent prose or table
 - Claim or interface state to verify, narrow and wide review result, and any blocker
 - Studio file ID or CDN URL after authorized upload
+
+## Visual research board
+
+| Inspected material and source link/path | Relevant visual detail and version | Role (evidence, asset, or style reference) | Intended use and permission |
+| --- | --- | --- | --- |
+| | | | |
+
+Complete this board before generation. Record why the selected materials fit the specific article.
 
 ## Evidence for technical visuals
 

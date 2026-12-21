@@ -65,3 +65,17 @@ The user reported that the result still looked AI-generated and requested rules 
 ![[mcp-cover-v05.jpg]]
 
 Generated after version 04's AI-like appearance feedback. Removed random glowing networks and fake panels, retaining exact tool and note names and the headline. Export: JPEG, 1920 × 1080 px. The user rejected this version and said the direction had deteriorated considerably. Editorial review identified an overcorrection toward a sparse poster, visible layout grid and loss of the reference's rich technical background. This sample is rejected. Restore meaningful visual richness through real article-relevant screenshots and accurate technical visual layers; retain the anti-artifact rules without treating all depth and lighting as undesirable.
+
+
+## Research before the next iteration
+
+User feedback: version 05 remains unsatisfactory; investigate actual article-specific materials before generating another candidate.
+
+| Inspected material | Visual relevance | Use |
+| --- | --- | --- |
+| [MCP architecture overview](https://modelcontextprotocol.io/docs/learn/architecture), checked 2026-12-21 | Host/client/server roles and connection relationships | Ground the protocol schematic in the primary documentation. |
+| [Obsidian Graph view documentation](https://obsidian.md/help/plugins/graph), checked 2026-12-21 | Notes appear as nodes and internal links as edges | Establish the meaning of the knowledge graph. |
+| Local AgenticOS Dashboard, MyBlogs / Blog Brain graph, observed 2026-12-21 | Dark UI, central cyan knowledge graph, workflow relationships and real surrounding navigation | Use the observed concept and visual structure as topic-relevant material. Omit conversation details and changing metrics. |
+| [[Guides/AgenticOS Integration]] | Brain scope and note retrieval tools | Local implementation evidence for the knowledge-access relationship. |
+
+These sources ground the hypothetical MCP/Blog Brain sample. The user-provided reference determines foreground title hierarchy and editorial composition.

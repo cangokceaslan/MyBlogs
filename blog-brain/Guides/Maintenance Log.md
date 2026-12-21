@@ -214,3 +214,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 ## 2026-12-21 · Corrected visual calibration
 
 - Recorded rejection of version 05. Revised the quality rules to preserve the user reference’s layered technical detail, visual depth and strong headline while excluding synthetic filler and excessive effects. Added a specific rejection criterion for sparse headline-only covers and bare flowcharts.
+
+## 2026-12-21 · Research-first visual production
+
+- Added [[Guides/Article Visual Research]] as a required stage before any generation or composition. Updated the production guide, prompt, visual brief and quality gate to require inspected topic-specific visual material and its role.
+- Recorded inspected MCP architecture, Obsidian graph documentation and the actual AgenticOS Blog Brain dashboard as research for the calibration example.

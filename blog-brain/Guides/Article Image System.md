@@ -12,7 +12,7 @@ aliases:
 Use this production system for every new article cover, existing-cover replacement, and useful inline image in MyBlogs. It establishes repeatable art direction and a verifiable handoff for the **Blog Yazısı ve Görsel Hazırlama** and **Makale Görseli Değiştirme** workflows.
 
 > [!important] Before creating an image
-> Read the article's current title, subtitle, body and target reader. An image brief must express an actual idea from the article. For an existing article, confirm its Studio record and current cover through a read-only lookup. Keep content changes, media replacement and publication as separately reviewed actions.
+> Read the article's current title, subtitle, body and target reader. An image brief must express an actual idea from the article. Complete [[Guides/Article Visual Research]] and record inspected topic-specific visual materials before any generation or composition. For an existing article, confirm its Studio record and current cover through a read-only lookup. Keep content changes, media replacement and publication as separately reviewed actions.
 
 ## 1. Identify the image's job
 
@@ -70,7 +70,7 @@ Copy [[Templates/Visual Brief]] and populate the following fields with article-s
 | Art direction | Medium, material texture, dominant palette, accent and lighting |
 | Cover copy | Exact article-language title or concise summary, optional subtitle, typography, contrast and text placement |
 | Accuracy | Technical details that must be correct and details to exclude |
-| References | Authorized examples, factual sources, restrictions and attribution |
+| References | Reviewed visual research board with inspected topic-specific materials, source locations, roles, fit, restrictions and attribution |
 | Output | Intended format, dimensions, file name, alt text or caption |
 
 ### Reusable image-generation prompt
@@ -85,6 +85,7 @@ Reader takeaway: [one sentence grounded in the article]
 Image assignment: [cover or inline explanation]
 Subject: [one specific central object or meaningful relationship]
 Scene and composition: [oversized centered foreground headline, layered technical background, visible schematic, grid and safe margins]
+Research materials: [inspected topic-specific screenshots, diagrams, product assets and source links; exact references to use and their roles]
 Schematic: [verified nodes, exact labels, arrow directions and meanings, source evidence]
 Visual direction: [dark technical panels, white and warm orange headline, coherent graphic style, article-specific palette and grounded schematic]
 Cover copy: [exact short title or summary, optional subtitle in the article language]
@@ -103,7 +104,7 @@ Construct every schematic from sourced technical relationships. Review every lab
 
 ## 5. Generate, compare and refine
 
-1. Start with one brief and two or three distinct compositions if generation is authorized and a suitable tool is available. Record prompts and tool/version in the brief.
+1. Complete the visual research board and generation-ready brief. Start with one brief and two or three distinct compositions based on the selected materials if generation is authorized and a suitable tool is available. Record prompts and tool/version in the brief.
 2. Inspect each output at full size and as a small thumbnail. Select the candidate whose subject is clearest and whose relationship best conveys the article's takeaway.
 3. Refine one issue per iteration (for example composition, crop, palette, perspective or a demonstrably incorrect element). Preserve the successful art direction and record the revision.
 4. Export the chosen asset in the agreed shape and format. Check that the exported file matches the brief and has no compression artifacts that obscure the subject or labels.
@@ -143,6 +144,7 @@ Use [[Guides/Examples/MCP Cover Example]] to compare versioned samples and user 
 ## Output checklist
 
 - [ ] Article and image assignment verified
+- [ ] Topic-specific visual research completed, selected materials inspected and source/permission/role recorded before generation
 - [ ] Visual brief, prompt and candidate decision recorded
 - [ ] Selected export visually reviewed
 - [ ] Exact 1920 × 1080 cover dimensions, format, bytes, name and version recorded

@@ -12,7 +12,7 @@ The user described version 04 of [[Guides/Examples/MCP Cover Example]] as still 
 
 ## Production method
 
-Begin with the actual article and a short headline. Lay out the headline, schematic and background as distinct design layers on a 1920 × 1080 canvas. Prefer controlled typesetting with a real heavy condensed sans serif for the headline and a readable sans serif for labels. Prefer actual authorized screenshots, source-derived diagrams and hand-arranged geometric elements for the background. Use image generation selectively for imagery that benefits from it. If generated typography or technical geometry is inconsistent, assemble those elements with a controlled layout and verify the final raster export.
+Begin with the actual article and the completed [[Guides/Article Visual Research|visual research board]]. Select real relevant material before writing the prompt or laying out the cover. Then choose a short headline. Lay out the headline, schematic and background as distinct design layers on a 1920 × 1080 canvas. Prefer controlled typesetting with a real heavy condensed sans serif for the headline and a readable sans serif for labels. Prefer actual authorized screenshots, source-derived diagrams and hand-arranged geometric elements for the background. Use image generation selectively for imagery that benefits from it. If generated typography or technical geometry is inconsistent, assemble those elements with a controlled layout and verify the final raster export.
 
 Use the user's visual reference for hierarchy, composition and contrast. Choose rich, article-specific background detail from the actual subject and evidence. Compose several relevant layers using real screenshots, accurately rendered technical visuals and meaningful supporting textures. The background should feel like a purposeful editorial montage with sufficient visual depth even when the headline is hidden. A dark graphite ground, white headline and warm accent can establish continuity while each cover has a distinctive subject, layout and technical detail.
 
@@ -43,6 +43,7 @@ Design the headline to remain immediately legible at card size. Preserve the art
 
 Review the full-resolution export and a 320 × 180 thumbnail. Compare background richness and the overall hierarchy to the user reference, not merely the absence of visual artifacts. Compare with the article, the user's preferred reference, and existing approved covers. Record pass or fail and material corrections in the visual brief.
 
+- [ ] Research board contains inspected topic-specific materials and the composition uses their actual visual details.
 - [ ] The cover reads like a deliberately designed technical publication at both scales and retains the reference’s rich, layered technical composition.
 - [ ] The title is dominant, while the background remains an interesting, coherent visual composition in its own right. A headline-only poster or bare grid fails.
 - [ ] Exact title, localized characters, line breaks, baseline, spacing and contrast are correct.
