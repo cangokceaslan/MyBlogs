@@ -210,3 +210,7 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 ## 2026-12-21 · Anti-AI-slop cover review
 
 - Recorded feedback that the fourth sample still looked AI-generated. Added [[Guides/Cover Visual Quality Rules]] with concrete artifact exclusions, controlled layout and typesetting guidance, source-grounded visual elements and a full-size/thumbnail quality gate. Linked the rules from the production guides, prompt and visual brief.
+
+## 2026-12-21 · Corrected visual calibration
+
+- Recorded rejection of version 05. Revised the quality rules to preserve the user reference’s layered technical detail, visual depth and strong headline while excluding synthetic filler and excessive effects. Added a specific rejection criterion for sparse headline-only covers and bare flowcharts.

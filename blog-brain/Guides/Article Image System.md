@@ -34,7 +34,7 @@ Build a consistent family of technical editorial images while allowing each topi
 
 - Use a typography-led editorial composition with a polished, coherent technical schematic. The headline is the dominant element. Use purposeful vector-like shapes, precise spacing, restrained depth and a consistent visual language. Physical objects must be directly relevant to the article.
 - Use a dark technical backdrop, white headline and warm orange or coral accent as the default visual direction. Adapt the palette to the article where appropriate. Keep saturation, contrast and depth controlled across the collection.
-- Give the centered, oversized stacked headline the strongest contrast and largest visual weight. Integrate a coherent supporting schematic and relevant technical panels behind and around it. Keep essential labels and connectors visible. Follow the user-reference art direction in [[Guides/Cover Typography and Technical Schematics#Reference-driven art direction]].
+- Give the centered, oversized stacked headline the strongest contrast and largest visual weight. Integrate a coherent supporting schematic, actual relevant screenshots or evidence-based technical panels behind and around it. Preserve the user reference’s layered detail and visual richness. Keep essential labels and connectors visible. Follow the user-reference art direction in [[Guides/Cover Typography and Technical Schematics#Reference-driven art direction]].
 - Represent real entities, mechanisms and relationships from the article using a concise schematic. Avoid invented hardware, fictional interfaces, generic AI motifs, random code, arbitrary icons and unsupported connections. Avoid sparse slide-like boxes with arrows as the complete cover design.
 - Every blog cover must include a short article-specific title or summary in the user’s resolved output language. Use the title as the primary text and an optional concise subtitle when it clarifies the takeaway. Keep the same essential information in the article HTML. Use a verified screenshot for genuine interface evidence, and diagrams built from evidence for exact architecture.
 - Review the current article collection before replacing a cover. Preserve the recognizable visual identity, avoid duplicate compositions, and record any deliberate exception to the default direction.
@@ -92,8 +92,9 @@ Typography: [legible font, high contrast, hierarchy, text position and safe marg
 Crop: exactly 1920 × 1080 px for a cover; keep the subject and copy within the middle 80% of the frame.
 Technical accuracy: [verified elements or relationships that must be represented]
 Exclude: unrequested or illegible text, unrelated icons, generic AI motifs, inaccurate charts,
-fabricated interfaces, placeholder UI bars, pseudo-code, random networks, particles,
-excessive neon glow, glossy 3D, unintended logos or watermarks, and decorative clutter.
+fabricated interfaces, placeholder UI bars, pseudo-code, unrelated networks and particles,
+excessive neon bloom, synthetic plastic-like 3D, unintended logos or watermarks, decorative clutter,
+and overly sparse text-only posters. Retain authentic, purposeful technical detail and depth.
 Quality standard: [apply the artifact exclusions and controlled composition workflow in Cover Visual Quality Rules].
 Output: a clean, polished image with a strong thumbnail-safe silhouette.
 ```

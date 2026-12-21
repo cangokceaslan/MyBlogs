@@ -58,3 +58,10 @@ See [[Guides/Cover Typography and Technical Schematics#Reference-driven art dire
 ### Version 04 feedback
 
 The user reported that the result still looked AI-generated and requested rules to prevent AI-sloppy characteristics. The explicit feedback is about overall perceived visual quality. Review identified excessive glowing orange networks, generic stylized UI bars and synthetic panel styling as candidate issues. Added [[Guides/Cover Visual Quality Rules]] as the mandatory quality gate. Version 04 remains unapproved.
+
+
+## Version 05
+
+![[mcp-cover-v05.jpg]]
+
+Generated after version 04's AI-like appearance feedback. Removed random glowing networks and fake panels, retaining exact tool and note names and the headline. Export: JPEG, 1920 × 1080 px. The user rejected this version and said the direction had deteriorated considerably. Editorial review identified an overcorrection toward a sparse poster, visible layout grid and loss of the reference's rich technical background. This sample is rejected. Restore meaningful visual richness through real article-relevant screenshots and accurate technical visual layers; retain the anti-artifact rules without treating all depth and lighting as undesirable.

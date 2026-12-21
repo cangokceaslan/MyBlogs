@@ -18,7 +18,7 @@ Keep the Obsidian knowledge base in English. Resolve reader-facing language from
 - Make the short headline or takeaway the primary focal point. Give it the greatest type size, weight and contrast. Use a concise subtitle only when it adds useful context.
 - Default to a layered composition with a huge centered headline over a technically grounded background. Use one or two stacked lines, a heavy condensed sans serif, and strong white/accent contrast. Aim for a headline occupying roughly 60–80% of the width and 40–55% of the height, adapting it to the actual language and title. Use a dark graphite or near-black canvas and a warm orange or coral accent as the preferred starting palette.
 - Use consistent type, alignment, strokes, spacing, shape language and a restrained palette. Integrate the schematic with the background through panel boundaries, precise connectors and layered technical detail. Keep background contrast low beneath headline text and reserve the brightest white and accent color for the headline.
-- Design for high-impact technical editorial thumbnail quality with rich, purposeful background detail, intentional visual depth and clear hierarchy. Use real, authorized screenshots where interface detail is relevant. Conceptual panels should use meaningful labels and recognizable symbols with precise layout. Avoid placeholder bars, invented windows and fake interface details. A generic stock illustration, fabricated device or plain slide-style flowchart is insufficient.
+- Design for high-impact technical editorial thumbnail quality with rich, purposeful background detail, intentional visual depth and clear hierarchy. Use real, authorized screenshots where interface detail is relevant. Use actual article-relevant screenshot crops and source-grounded technical visuals as the primary background layers. Conceptual panels should use meaningful labels and recognizable symbols with precise layout. Avoid placeholder bars, invented windows and fake interface details. The technical background must remain visually rich, not a minimal decorative grid or sparse flowchart. A generic stock illustration, fabricated device or plain slide-style flowchart is insufficient.
 - Check the full cover and a small card preview for safe margins, contrast, line breaks, localized characters and clear hierarchy.
 
 ## Reference-driven art direction
@@ -27,9 +27,9 @@ The user supplied `maxresdefault.jpg` as the preferred visual reference. Its vis
 
 - Create an original article-specific headline, diagram and background. Reuse only the reference's visual principles.
 - Use actual screenshots and verified data for UI evidence, numerical panels or charts. Otherwise, use schematic components with meaningful labels and stylized abstract elements. Never reproduce the reference's statistics, UI claims, branding or headline as factual content for another article.
-- Use network structure only when it depicts meaningful article-specific relationships or a verified graph. Avoid decorative node clouds, particles and glowing lines. Use relevant technical patterns, diagrams or actual screenshot crops for other subjects.
+- Use network structure when it depicts meaningful article-specific relationships or a verified graph. Restrained glow or texture may support the reference style when grounded in the actual subject. Use relevant technical patterns, diagrams or actual screenshot crops for other subjects. Avoid arbitrary network decoration, but preserve purposeful visual complexity and layered depth.
 - Allow title overlap over nonessential background detail. Preserve all essential schematic labels and connections outside the text block.
-- Prioritize thumbnail readability without flattening the visual into a presentation slide. Use a restrained soft shadow or dark contrast layer behind large foreground text when needed.
+- Prioritize thumbnail readability without flattening the visual into a presentation slide, bare grid or headline-only poster. Use a restrained soft shadow or dark contrast layer behind large foreground text when needed.
 
 ## Evidence-based schematic
 
