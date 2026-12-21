@@ -45,3 +45,12 @@ A text-dominant cover with a simple three-node access-path schematic. Exported a
 An editorial composition with an oversized title and a layered technical schematic. The conceptual access path is Codex → AgenticOS MCP → Blog Brain, based on [[Guides/AgenticOS Integration]]. The arrows indicate the conceptual direction of knowledge access, rather than an exact network trace. Generator: Codex built-in image generation. Export: JPEG, 1920 × 1080 px, resampled from a near-16:9 master.
 
 Awaiting user feedback on this revision.
+
+
+## Version 04
+
+![[mcp-cover-v04.jpg]]
+
+The user supplied `maxresdefault.jpg` as the desired visual reference. Its dark dashboard-style framing, luminous warm-orange network texture and huge two-line central headline define the new reference-driven direction. The new cover uses original wording and a conceptual access schematic, Codex → AgenticOS MCP → Blog Brain, based on [[Guides/AgenticOS Integration]]. Background panels are stylized abstractions, with no numerical metrics or actual UI claims. Generator: Codex built-in image generation with the supplied reference image. Export: JPEG, 1920 × 1080 px, resampled from the generated near-16:9 master. Awaiting feedback.
+
+See [[Guides/Cover Typography and Technical Schematics#Reference-driven art direction]].

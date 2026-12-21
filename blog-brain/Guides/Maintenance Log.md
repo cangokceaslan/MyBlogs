@@ -201,3 +201,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Set the output language from the user prompt while retaining English vault documentation. Updated the article and visual templates and editorial guidance.
 - Added [[Guides/Cover Typography and Technical Schematics]], requiring dominant typography, evidence-grounded schematics and polished cohesive cover design. Recorded the rejected second sample and the third candidate in [[Guides/Examples/MCP Cover Example]].
+
+## 2026-12-21 · Reference-driven cover direction
+
+- Recorded the user-provided visual reference as a dark technical background, structured panels, warm orange accents and very large central stacked typography. Updated the design guide and generation prompt while retaining grounded schematics, exact export size and prompt-language output.
+- Added the fourth generated calibration candidate to [[Guides/Examples/MCP Cover Example]].
