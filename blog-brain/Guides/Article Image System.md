@@ -32,10 +32,10 @@ Use one decisive subject per cover. If the article has several unrelated section
 
 Build a consistent family of technical editorial images while allowing each topic its own subject.
 
-- Follow the approved visual direction in [[Guides/Examples/View Transitions Cover Example]] and choose the best topic recipe in [[Guides/Visual Design System]]. Use a typography-led editorial composition with a polished, coherent technical schematic. The headline is the dominant element. Use purposeful vector-like shapes, precise spacing, restrained depth and a consistent visual language. Physical objects must be directly relevant to the article.
+- Follow the approved visual direction in [[Guides/Examples/View Transitions Cover Example]] and choose the best topic recipe in [[Guides/Visual Design System]]. Use a typography-led editorial composition with a compelling article-specific focal subject and a polished concise technical schematic when helpful. Apply [[Guides/Editorial Art Direction]] before writing the generation prompt. The headline is the dominant element. Use purposeful vector-like shapes, precise spacing, restrained depth and a consistent visual language. Physical objects must be directly relevant to the article.
 - Choose a topic-specific palette and background from inspected visual materials. Dark, light, neutral and colorful editorial compositions are all valid. Keep saturation, contrast and depth controlled across the collection.
 - Give the headline the strongest contrast and largest visual weight. Keep the established bold condensed font consistent, while allowing modest variation in title placement, shapes, composition and framing. Integrate a coherent supporting schematic, actual relevant screenshots or evidence-based technical panels around it. Preserve the user reference’s layered detail and visual richness. Keep essential labels and connectors visible. Follow the user-reference art direction in [[Guides/Cover Typography and Technical Schematics#Reference-driven art direction]].
-- Represent real entities, mechanisms and relationships from the article using a concise schematic. Avoid invented hardware, fictional interfaces, generic AI motifs, random code, arbitrary icons and unsupported connections. Avoid sparse slide-like boxes with arrows as the complete cover design.
+- Represent real entities, mechanisms and relationships from the article with an evidence-grounded editorial subject or concise visual schematic. Avoid invented hardware, fictional interfaces, generic AI motifs, random code, arbitrary icons and unsupported connections. Avoid sparse slide-like boxes with arrows as the complete cover design.
 - Every blog cover must include a short article-specific title or summary in the user’s resolved output language. Use the title as the primary text and an optional concise subtitle when it clarifies the takeaway. Keep the same essential information in the article HTML. Use a verified screenshot for genuine interface evidence, and diagrams built from evidence for exact architecture.
 - Review the current article collection before replacing a cover. Preserve the recognizable visual identity, avoid duplicate compositions, and record any deliberate exception to the default direction.
 
@@ -86,7 +86,8 @@ Image assignment: [cover or inline explanation]
 Subject: [one specific central object or meaningful relationship]
 Scene and composition: [topic-specific layout, modest variation in title placement, panel shape and framing, visible schematic, grid and safe margins; compare recent covers]
 Research materials: [inspected topic-specific screenshots, diagrams, product assets and source links; exact references to use and their roles]
-Schematic: [verified nodes, exact labels, arrow directions and meanings, source evidence]
+Editorial concept: [one visually compelling hero subject and how the title integrates; why it appeals even without text]
+Schematic if useful: [minimal cover relationship, verified nodes and connectors; move detailed explanatory diagrams into the article]
 Visual direction: [topic-specific palette and background, consistent approved condensed headline type, deliberate layout variation and grounded schematic; avoid copying literal props from the reference]
 Technology assets: [official verified logos/icons/screenshots or licensed semantic symbols, source URLs and permitted use; compose exact assets in separate layers rather than generating replicas]
 Cover copy: [exact short title or summary, optional subtitle in the article language]
@@ -107,8 +108,8 @@ Construct every schematic from sourced technical relationships. Review every lab
 ## 5. Generate, compare and refine
 
 1. Complete the visual research board and generation-ready brief. Choose the topic recipe, layout tokens, approved reference and independent design layers from [[Guides/Visual Design System]]. Start with one brief and two or three distinct compositions based on the selected materials if generation is authorized and a suitable tool is available. Record prompts and tool/version in the brief.
-2. Inspect each output at full size and as a small thumbnail. Score the actual candidate and record surface checks in [[Templates/Cover Quality Review]]. Select the candidate whose subject is clearest and whose relationship best conveys the article's takeaway.
-3. Refine one issue per iteration (for example composition, crop, palette, perspective or a demonstrably incorrect element). Preserve the successful art direction and record the revision.
+2. Inspect each output at full size and as a small thumbnail. Score the actual candidate and record surface checks in [[Templates/Cover Quality Review]]. Select the candidate with a distinctive, appealing editorial composition and a clear grounded takeaway. Technical correctness and layout mechanics alone do not establish aesthetic acceptance.
+3. Resolve a failed art direction by changing the concept or actual material first; refine one issue per iteration (for example composition, crop, palette, perspective or a demonstrably incorrect element). Preserve the successful art direction and record the revision.
 4. Export the chosen asset in the agreed shape and format. Check that the exported file matches the brief and has no compression artifacts that obscure the subject or labels.
 5. Keep the image, brief and article linked. Record provenance and rights using [[Research/Visual Provenance and Attribution]]. Use a configured writable Source for generated files and retain the vault as editorial knowledge.
 
@@ -152,7 +153,7 @@ Use [[Guides/Visual Reference Library]] to compare approved and rejected version
 - [ ] Exact 1920 × 1080 cover dimensions, format, bytes, name and version recorded
 - [ ] Cover title or summary language, spelling, hierarchy and legibility reviewed
 - [ ] Text density and optical alignment checked against [[Guides/Cover Typography and Technical Schematics#Text density and alignment]]
-- [ ] Technical schematic accuracy, design quality and visual integration verified
+- [ ] Technical accuracy, design quality and visual integration verified; independent aesthetic gate passed
 - [ ] Anti-AI-slop quality gate passed at full size and 320 × 180 thumbnail
 - [ ] Alt text, caption or equivalent prose reviewed where applicable
 - [ ] Provenance and allowed destination recorded

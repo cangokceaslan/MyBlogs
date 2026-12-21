@@ -14,6 +14,7 @@ Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt st
 - Evidence or permitted references
 - [[Guides/Article Visual Research|Pre-generation visual research]] completed and source board populated
 - Schematic plan (actual entities, exact labels, each connection and its meaning, evidence reference)
+- [[Guides/Editorial Art Direction|Editorial concept]]: visual takeaway, standalone hero subject and aesthetic rationale, source materials, intentional focal hierarchy, and whether detailed technical diagrams belong in the body
 - Subject, composition, safe crop, labels, and exclusions
 - Cover copy (exact title or concise summary in the article language), optional subtitle, essential schematic labels, typography, contrast, and justification for secondary copy
 - Layout grid, outer margins, alignment anchors, gutters, spacing and thumbnail text-density review

@@ -7,7 +7,7 @@ tags:
 
 Link the [[Templates/Visual Brief]], reviewed export version, approved reference and intended article. Apply [[Guides/Visual Design System]] and [[Guides/Cover Visual Quality Rules]].
 
-Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Record an actual observation for each score. Initial editorial threshold: at least 12 of 14 points, no zero, and every hard gate passed. The human editor approves the specific version. Calibrate this threshold on more approved samples.
+Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Record an actual observation for each score. Updated editorial threshold: at least 14 of 16 points, no zero, aesthetic quality scored 2, and applicable hard gates passed. Earlier approved example scores remain recorded under the earlier rubric. Mechanical scores cannot compensate for insufficient aesthetic quality. The human editor approves the specific version. Calibrate this threshold on more approved samples.
 
 | Dimension | Score | Observation / correction |
 | --- | --- | --- |
@@ -18,6 +18,7 @@ Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Re
 | Authentic detail and artifact control | | |
 | Thumbnail legibility and contrast | | |
 | Full-size finish and visual storytelling | | |
+| Independent aesthetic quality (distinctive hero, visual balance, material or imagery quality, intentional composition beyond a documentation slide) | | |
 
 ## Hard gates
 
@@ -25,6 +26,7 @@ Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Re
 - [ ] All important visible labels, claims, relationships and code are accurate; localized copy is correct.
 - [ ] Technology logos and semantic icons match verified original assets or appropriate text labels; no generated replicas.
 - [ ] Topic-specific palette and composition vary from recent covers unless intentionally part of a series; headline typeface and weight remain consistent.
+- [ ] Aesthetic review passes independently of factual and mechanical checks; the cover has a compelling editorial visual subject and avoids generic presentation-style diagrams. See [[Guides/Editorial Art Direction]].
 - [ ] Exact 1920 × 1080 cover export, intended MIME and filename verified.
 - [ ] No material synthetic artifact, invented evidence, important overlap or accidental crop.
 - [ ] Full-size and 320 × 180 thumbnail checked; relevant mobile and sharing previews checked or explicitly pending.

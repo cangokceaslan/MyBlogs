@@ -23,5 +23,6 @@ Use these examples to calibrate style rather than copying a composition. Each ex
 | [[Guides/Examples/Node.js 26 Cover Example]] | Revisions requested | Supporting text was too dense and alignment needed correction. Use meaningful subject imagery and shared layout anchors. |
 | [[Guides/Examples/CSS Container Queries Cover Example]] | Awaiting explicit approval | Minimal labels and a source-derived demonstration. Keep crop safety in review. |
 | [[Guides/Examples/Redis Cache-Aside Cover Example]] | Revisions requested | Too similar to the approved reference in palette and composition; improvised technology icons look unrealistic. Vary color and layout modestly while retaining typography, and source authentic assets. |
+| [[Guides/Examples/Three Topic Cover Calibration]] | B-tree and blue-green rejected; CSS Subgrid awaiting approval | Technical accuracy and tidy boxes are insufficient. Prioritize a real compelling hero and editorial aesthetics. Use fixed examples to verify improvements. |
 
 When the user gives feedback, store the exact example/version and decision here or in the linked example, capture the lesson in [[Guides/Editorial Memory]], and update shared design guidance only when the feedback generalizes. Preserve rejected examples as negative references; never promote them as preferred templates.

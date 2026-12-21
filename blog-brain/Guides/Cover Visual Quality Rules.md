@@ -45,8 +45,8 @@ Design the headline to remain immediately legible at card size. Preserve the art
 Use [[Templates/Cover Quality Review]] to score the actual version and document full-size, thumbnail and actual publication-surface evidence. Review the full-resolution export and a 320 × 180 thumbnail. Compare background richness and the overall hierarchy to the user reference, not merely the absence of visual artifacts. Compare with the article, the user's preferred reference, and existing approved covers. Record pass or fail and material corrections in the visual brief.
 
 - [ ] Research board contains inspected topic-specific materials and the composition uses their actual visual details.
-- [ ] The cover reads like a deliberately designed technical publication at both scales and retains the reference’s rich, layered technical composition.
-- [ ] The title is dominant, while the background remains an interesting, coherent visual composition in its own right. A headline-only poster or bare grid fails.
+- [ ] The cover reads like a deliberately designed technical publication at both scales. It has a distinctive editorial subject, not a mechanical assembly of presentation-style boxes. Apply [[Guides/Editorial Art Direction]].
+- [ ] The title is dominant, while the background remains an interesting, coherent visual composition in its own right. A headline-only poster, bare grid or technically correct presentation-style diagram without a compelling editorial focal subject fails.
 - [ ] Exact title, localized characters, line breaks, baseline, spacing and contrast are correct.
 - [ ] Text density is controlled; a brief headline dominates, optional supporting copy adds meaning, and no unnecessary explanatory blocks or duplicate labels compete with it.
 - [ ] Outer margins, column edges, baselines, panel padding, gutters, and spacing follow one deliberate grid. Important elements have adequate breathing room and no accidental overlap or clipping.
@@ -57,4 +57,4 @@ Use [[Templates/Cover Quality Review]] to score the actual version and document 
 - [ ] The background supports the cover rather than competing with the headline.
 - [ ] The output retains the required 1920 × 1080 dimensions and prompt-language copy.
 
-Reject candidates with unresolved artifacts and fix or regenerate the affected layers before delivery. Keep rejected and accepted examples in the calibration history; user approval establishes a reusable direction.
+Reject candidates with unresolved artifacts or inadequate aesthetic quality. Revise the underlying art direction when a diagram-only concept fails; fix or regenerate affected layers when the concept succeeds. Apply the separate aesthetic review in [[Templates/Cover Quality Review]]. Keep rejected and accepted examples in the calibration history; user approval establishes a reusable direction.

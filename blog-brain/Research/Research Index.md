@@ -27,3 +27,7 @@ Use these English notes for day-to-day editorial work. Working summaries link to
 | Image provenance, reuse, and attribution | [[Research/Visual Provenance and Attribution]] | |
 
 Apply findings in [[Guides/Editorial Workflow]], [[Guides/Language and Communication]], and [[Guides/Visual Production]]. The [[Research/Source Notes/Research Provenance Index|research provenance index]] records where the earlier notes came from.
+
+## Editorial visual design benchmark
+
+- [[Research/Editorial Design Benchmarks]] — Chrome-inspected Vercel, Linear and Stripe examples, supporting visual design evidence, and decisions for [[Guides/Editorial Art Direction]].

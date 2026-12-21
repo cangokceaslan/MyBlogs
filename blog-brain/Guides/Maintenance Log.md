@@ -234,3 +234,8 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Recorded Redis feedback and clarified the approved reference provides consistent headline typography and editorial quality, with topic-specific colors and modest variations in composition, positions and shapes. Compare recent covers for undesirable repetition.
 - Added [[Guides/Technology Icons and Brand Assets]], source/permission verification and controlled placement rules for actual official artwork and established semantic icons. Updated briefs and quality gates.
+
+## 2026-12-21 · Trendsetter-informed aesthetic quality
+
+- Researched Vercel design.md, Vercel Ship visual iteration and the Vercel, Linear and Stripe editorial surfaces directly in Chrome, plus supporting Adobe, NN/G and Google technical illustration guidance; retained findings in [[Research/Editorial Design Benchmarks]].
+- Added [[Guides/Editorial Art Direction]], source-grounded editorial hero selection, separate aesthetic quality gate and fixed comparison scenarios. Recorded user rejection of the B-tree and blue-green examples and retained all three topics and technical refinement variants in [[Guides/Examples/Three Topic Cover Calibration]]. The revised aesthetic strategy remains to be evaluated on future covers.

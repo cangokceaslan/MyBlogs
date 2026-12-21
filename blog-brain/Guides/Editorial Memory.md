@@ -23,6 +23,7 @@ For each significant feedback or editorial decision, record date, article/asset 
 | 2026-12-21 | User approved the style of [[Guides/Examples/View Transitions Cover Example]] | Use as the primary visual direction: confident type, grounded subject photography, aligned compact schema, restrained warm depth. |
 | 2026-12-21 | User selected all 13 improvement proposals | Apply visual design system, layered production, reference library, topic recipes, quality score and surface previews; strengthen voice, example validation, relationships, freshness, performance review and editorial memory. |
 | 2026-12-21 | Feedback on [[Guides/Examples/Redis Cache-Aside Cover Example]] | Vary colors, composition, position and shapes modestly based on the topic. Keep the approved condensed font consistent. Use authentic technology marks and appropriate verified generic icons instead of generated software symbols. |
+| 2026-12-21 | User rejected covers 1 and 3 in [[Guides/Examples/Three Topic Cover Calibration]] and requested aesthetic quality and trendsetter research, specifically Vercel | Apply [[Guides/Editorial Art Direction]] and [[Research/Editorial Design Benchmarks]]. Evaluate art direction independently of technical correctness; redesign slide-like concepts rather than merely adjusting layout or colors. |
 
 ## Learn without overgeneralizing
 

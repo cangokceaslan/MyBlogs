@@ -6,7 +6,7 @@ tags:
 
 # Visual Design System
 
-Use this shared system for the visual identity of MyBlogs. The user approved the visual direction of [[Guides/Examples/View Transitions Cover Example]] on 2026-12-21. It is an approved quality and editorial-art-direction reference, not a mandatory color palette or layout. The earlier user-supplied dark, oversized-title thumbnail remains a supplementary art-direction reference. Follow [[Guides/Article Visual Research]] before choosing materials and [[Guides/Cover Visual Quality Rules]] for final review.
+Use this shared system for the visual identity of MyBlogs. The user approved the visual direction of [[Guides/Examples/View Transitions Cover Example]] on 2026-12-21. It is an approved quality and editorial-art-direction reference, not a mandatory color palette or layout. The earlier user-supplied dark, oversized-title thumbnail remains a supplementary art-direction reference. Follow [[Guides/Article Visual Research]] before choosing materials, [[Guides/Editorial Art Direction]] to select a compelling editorial concept and [[Guides/Cover Visual Quality Rules]] for final review. Learn transferable principles from the inspected Vercel, Linear and Stripe examples in [[Research/Editorial Design Benchmarks]].
 
 ## Design tokens and layout
 
@@ -30,9 +30,9 @@ Tokens are starting points for building consistent covers. Adapt to the topic an
 | Article type or area | Background and schematic | Suggested composition |
 | --- | --- | --- |
 | Frontend, UI and CSS | Real interface, original rendered component or source-derived before/after | Paired aligned panels showing a visible behavior; reserve the bottom or middle area for the headline. |
-| Backend, APIs and databases | Actual request/response, compact trace, source-derived architecture or relevant real code excerpt | A meaningful flow between two or three entities behind the headline; avoid decorative terminal windows. |
+| Backend, APIs and databases | Actual request/response, compact trace, verified technical visual or relevant real code excerpt | Use a distinctive editorial subject or one visually integrated relationship. Move full trees, traces or architecture to the body where needed. |
 | AI and agents | Verified tool, context or model relationships; actual product UI where useful | Show the specific relationship with restrained technical layers; avoid generic glowing brains and unrelated network clouds. |
-| DevOps and infrastructure | Real deployment stages, architecture, environment or observed operational state | A small pipeline or topology with meaningful visual hierarchy, no invented status or metrics. |
+| DevOps and infrastructure | Actual deployment stages, architecture, environments or observed operational state | Show the central change through a compelling comparison or visual relationship. Integrate a small focused pipeline or topology if useful, avoiding generic rack imagery and prominent slide-like boxes. |
 | Architecture and system design | Grounded components, dependencies and decision constraints | Layered cause-and-effect or architecture diagram with labels outside the title block. |
 | Release and comparison | Actual before/after behavior or one changed feature | Use one representative mechanism; place detailed changelogs, version lists and comparison tables in the article. |
 
@@ -52,11 +52,11 @@ Use [[Guides/Technology Icons and Brand Assets]] for actual product logos, datab
 
 ## Layered production recipe
 
-1. Prepare the source board in [[Templates/Visual Brief]] and choose the article's one visual takeaway.
+1. Prepare the source board in [[Templates/Visual Brief]], choose the article's visual takeaway and formulate a standalone editorial hero concept with [[Guides/Editorial Art Direction]].
 2. Choose an approved quality reference and a topic-specific composition, palette and icon approach. Compare recent covers for unwanted repetition. Set up the safe area and alignment anchors on the 1920 × 1080 canvas.
 3. Assemble independent layers in order: background atmosphere, actual material or original subject illustration, evidence-based schematic, headline and optional essential labels, and contrast/readability adjustment.
 4. Prefer image generation for the illustration or photographic layer. Use actual captures or controlled drawing/layout for exact code, diagrams, screenshots and typography. If a generator produces the whole composition, inspect each layer; rebuild the defective layer rather than reprompting everything when feasible.
 5. Save versioned exports and record editable source or layer description when available. Keep the article, source board, candidate decisions and preview record connected.
-6. Apply [[Templates/Cover Quality Review]] and the actual publishing-surface checks before approval.
+6. Apply [[Templates/Cover Quality Review]], including both mechanical/technical checks and the independent aesthetic gate, before publication-surface review and human approval.
 
 See [[Guides/Visual Reference Library]] for approved and rejected directions.
