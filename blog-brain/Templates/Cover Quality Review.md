@@ -1,0 +1,47 @@
+---
+tags:
+  - editorial/template
+---
+
+# Cover Quality Review
+
+Link the [[Templates/Visual Brief]], reviewed export version, approved reference and intended article. Apply [[Guides/Visual Design System]] and [[Guides/Cover Visual Quality Rules]].
+
+Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Record an actual observation for each score. Initial editorial threshold: at least 12 of 14 points, no zero, and every hard gate passed. The human editor approves the specific version. Calibrate this threshold on more approved samples.
+
+| Dimension | Score | Observation / correction |
+| --- | --- | --- |
+| Article relevance and technical integrity | | |
+| Visual hierarchy and concise copy | | |
+| Alignment, spacing and safe area | | |
+| Coherent visual identity and originality | | |
+| Authentic detail and artifact control | | |
+| Thumbnail legibility and contrast | | |
+| Full-size finish and visual storytelling | | |
+
+## Hard gates
+
+- [ ] Topic-specific visual research inspected and material permissions recorded.
+- [ ] All important visible labels, claims, relationships and code are accurate; localized copy is correct.
+- [ ] Exact 1920 × 1080 cover export, intended MIME and filename verified.
+- [ ] No material synthetic artifact, invented evidence, important overlap or accidental crop.
+- [ ] Full-size and 320 × 180 thumbnail checked; relevant mobile and sharing previews checked or explicitly pending.
+
+## Surface preview
+
+| Surface | Viewport/crop evidence | Result | Correction or pending dependency |
+| --- | --- | --- | --- |
+| Full cover | 1920 × 1080 | | |
+| Card thumbnail | 320 × 180 | | |
+| Actual desktop blog card | Verified rendered size | | |
+| Actual mobile card/article | Verified narrow viewport | | |
+| Actual sharing preview | Verified target platform crop or metadata preview | | |
+
+Use authorized existing public or draft previews when available. A local simulation can assess layout and crop; mark it simulated and keep actual-surface verification pending. No Studio write is authorized solely by this review.
+
+## Decision
+
+- Total, hard-gate results and remaining corrections:
+- Candidate accepted / revise / rejected:
+- Human editor feedback and approval scope:
+- Export name and version:

@@ -2,6 +2,8 @@
 
 The vault's working notes are in English. Resolve the output language from the user’s prompt for every task. An explicit output-language request takes precedence. Write all reader-facing content, including articles, titles, summaries, cover copy, diagram labels, captions and responses, in that language. Record its language code in the brief. Keep internal vault documentation in English and preserve exact product names, code symbols and quoted evidence. This guide records editorial preferences for blog copy, visual explanations, and communication about the work.
 
+Apply [[Guides/Author Voice and Writing Quality]] for the observed author profile and anti-AI-slop writing review.
+
 ## Clear sentences
 
 - Start with the action, finding, or question the reader needs. Give each sentence one main job. Split a sentence when a condition, action, and result compete for attention.

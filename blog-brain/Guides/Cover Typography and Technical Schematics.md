@@ -6,7 +6,7 @@ tags:
 
 # Cover Typography and Technical Schematics
 
-Apply these rules with [[Guides/Article Image System]], [[Guides/Language and Communication]] and the mandatory [[Guides/Cover Visual Quality Rules]].
+Apply these rules with [[Guides/Visual Design System]], [[Guides/Article Image System]], [[Guides/Language and Communication]] and the mandatory [[Guides/Cover Visual Quality Rules]]. The primary approved reference is [[Guides/Examples/View Transitions Cover Example]]; use the earlier uploaded thumbnail as supporting direction.
 
 ## Output language
 
@@ -55,4 +55,4 @@ The user supplied `maxresdefault.jpg` as the preferred visual reference. Its vis
 
 Treat each example as pending until the user approves it. Record rejection and the stated reasons without guessing the user's preferences. Compare versions, apply concrete feedback to the shared rules, and retain an example of the approved direction.
 
-See [[Guides/Examples/MCP Cover Example]].
+See [[Guides/Visual Reference Library]] and [[Guides/Editorial Memory]].

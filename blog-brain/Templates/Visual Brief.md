@@ -17,9 +17,11 @@ Follow [[Guides/Article Image System]] for the MyBlogs cover defaults, prompt st
 - Subject, composition, safe crop, labels, and exclusions
 - Cover copy (exact title or concise summary in the article language), optional subtitle, essential schematic labels, typography, contrast, and justification for secondary copy
 - Layout grid, outer margins, alignment anchors, gutters, spacing and thumbnail text-density review
+- Approved style reference and topic recipe from [[Guides/Visual Design System]]
 - Production method, prompt and iteration history
+- Layer manifest (background, sourced subject, schematic, headline/labels, contrast treatment), editable source or exact layer placement where available
 - Candidate comparison and selected visual rationale
-- [[Guides/Cover Visual Quality Rules#Quality gate before handoff|Visual quality gate]] pass/fail at full resolution and 320 × 180, identified artifacts and corrections
+- [[Templates/Cover Quality Review|Cover quality score, hard gates and publication-surface preview]]; full resolution, 320 × 180, desktop/mobile card and sharing preview status, identified artifacts and corrections
 - Article path or Studio ID, prior cover ID for replacements, and versioned export name
 - Asset origin, source page, creator or tool, and material changes
 - Permission or license and version, applicable conditions, visible credit wording and placement, and reviewer. See [[Research/Visual Provenance and Attribution]].

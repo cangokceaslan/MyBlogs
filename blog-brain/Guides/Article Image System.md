@@ -9,7 +9,7 @@ aliases:
 
 # Article Image System
 
-Use this production system for every new article cover, existing-cover replacement, and useful inline image in MyBlogs. It establishes repeatable art direction and a verifiable handoff for the **Blog Yazısı ve Görsel Hazırlama** and **Makale Görseli Değiştirme** workflows.
+Use this production system for every new article cover, existing-cover replacement, and useful inline image in MyBlogs. Begin with [[Guides/Visual Design System]], the approved [[Guides/Visual Reference Library]], and the article-specific research board. It establishes repeatable art direction and a verifiable handoff for the **Blog Yazısı ve Görsel Hazırlama** and **Makale Görseli Değiştirme** workflows.
 
 > [!important] Before creating an image
 > Read the article's current title, subtitle, body and target reader. An image brief must express an actual idea from the article. Complete [[Guides/Article Visual Research]] and record inspected topic-specific visual materials before any generation or composition. For an existing article, confirm its Studio record and current cover through a read-only lookup. Keep content changes, media replacement and publication as separately reviewed actions.
@@ -32,7 +32,7 @@ Use one decisive subject per cover. If the article has several unrelated section
 
 Build a consistent family of technical editorial images while allowing each topic its own subject.
 
-- Use a typography-led editorial composition with a polished, coherent technical schematic. The headline is the dominant element. Use purposeful vector-like shapes, precise spacing, restrained depth and a consistent visual language. Physical objects must be directly relevant to the article.
+- Follow the approved visual direction in [[Guides/Examples/View Transitions Cover Example]] and choose the best topic recipe in [[Guides/Visual Design System]]. Use a typography-led editorial composition with a polished, coherent technical schematic. The headline is the dominant element. Use purposeful vector-like shapes, precise spacing, restrained depth and a consistent visual language. Physical objects must be directly relevant to the article.
 - Use a dark technical backdrop, white headline and warm orange or coral accent as the default visual direction. Adapt the palette to the article where appropriate. Keep saturation, contrast and depth controlled across the collection.
 - Give the centered, oversized stacked headline the strongest contrast and largest visual weight. Integrate a coherent supporting schematic, actual relevant screenshots or evidence-based technical panels behind and around it. Preserve the user reference’s layered detail and visual richness. Keep essential labels and connectors visible. Follow the user-reference art direction in [[Guides/Cover Typography and Technical Schematics#Reference-driven art direction]].
 - Represent real entities, mechanisms and relationships from the article using a concise schematic. Avoid invented hardware, fictional interfaces, generic AI motifs, random code, arbitrary icons and unsupported connections. Avoid sparse slide-like boxes with arrows as the complete cover design.
@@ -105,8 +105,8 @@ Construct every schematic from sourced technical relationships. Review every lab
 
 ## 5. Generate, compare and refine
 
-1. Complete the visual research board and generation-ready brief. Start with one brief and two or three distinct compositions based on the selected materials if generation is authorized and a suitable tool is available. Record prompts and tool/version in the brief.
-2. Inspect each output at full size and as a small thumbnail. Select the candidate whose subject is clearest and whose relationship best conveys the article's takeaway.
+1. Complete the visual research board and generation-ready brief. Choose the topic recipe, layout tokens, approved reference and independent design layers from [[Guides/Visual Design System]]. Start with one brief and two or three distinct compositions based on the selected materials if generation is authorized and a suitable tool is available. Record prompts and tool/version in the brief.
+2. Inspect each output at full size and as a small thumbnail. Score the actual candidate and record surface checks in [[Templates/Cover Quality Review]]. Select the candidate whose subject is clearest and whose relationship best conveys the article's takeaway.
 3. Refine one issue per iteration (for example composition, crop, palette, perspective or a demonstrably incorrect element). Preserve the successful art direction and record the revision.
 4. Export the chosen asset in the agreed shape and format. Check that the exported file matches the brief and has no compression artifacts that obscure the subject or labels.
 5. Keep the image, brief and article linked. Record provenance and rights using [[Research/Visual Provenance and Attribution]]. Use a configured writable Source for generated files and retain the vault as editorial knowledge.
@@ -140,14 +140,14 @@ See [[Studio/Studio Handoff]], [[Studio/Studio Article Schema]], [[Research/Blog
 
 ## Calibration examples
 
-Use [[Guides/Examples/MCP Cover Example]] to compare versioned samples and user feedback. Record user feedback against its version before changing the shared production defaults; keep example assets and decisions linked.
+Use [[Guides/Visual Reference Library]] to compare approved and rejected versioned samples, including the primary [[Guides/Examples/View Transitions Cover Example]]. Record user feedback against its version before changing the shared production defaults; keep example assets and decisions linked.
 
 ## Output checklist
 
 - [ ] Article and image assignment verified
 - [ ] Topic-specific visual research completed, selected materials inspected and source/permission/role recorded before generation
 - [ ] Visual brief, prompt and candidate decision recorded
-- [ ] Selected export visually reviewed
+- [ ] Selected export visually reviewed, scored in [[Templates/Cover Quality Review]], and actual preview state recorded
 - [ ] Exact 1920 × 1080 cover dimensions, format, bytes, name and version recorded
 - [ ] Cover title or summary language, spelling, hierarchy and legibility reviewed
 - [ ] Text density and optical alignment checked against [[Guides/Cover Typography and Technical Schematics#Text density and alignment]]

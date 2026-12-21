@@ -16,7 +16,7 @@ For a narrow layout, write the key comparison in prose so readers can understand
 
 ## Brief to approved asset
 
-Complete [[Guides/Article Visual Research]] before writing the generation prompt or composing any visual candidate.
+Complete [[Guides/Article Visual Research]] before writing the generation prompt or composing any visual candidate. Select a recipe and approved reference from [[Guides/Visual Design System]], assemble independent layers where possible, and finish with [[Templates/Cover Quality Review]].
 
 Use [[Research/Accessible Visuals]] for source-backed design and export checks. Write the caption or takeaway before producing the visual. For a table, identify its subject and use clear headers. See [[Research/Writing and Visual Source Checks]] for directly verified sources.
 

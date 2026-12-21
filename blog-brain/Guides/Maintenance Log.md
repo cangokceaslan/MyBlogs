@@ -223,3 +223,9 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 ## 2026-12-21 · General text density and alignment rules
 
 - Added cover-wide requirements to limit secondary text, preserve visual storytelling, align type and schematic elements to a shared grid, and verify margins, gutters, baselines and spacing at full size and thumbnail. Integrated these rules into the production prompt, quality gate and visual brief.
+
+## 2026-12-21 · Approved thirteen-part editorial improvement package
+
+- Recorded user approval of the View Transitions cover style and retained the aligned 1920 × 1080 example as the primary reference. Added a reusable visual design system, independent layer recipe, topic-specific composition recipes, visual reference library, cover scorecard and actual publication-surface preview review.
+- Added the observed author voice profile and anti-AI-slop writing rules from three public articles, technical example validation, relationship mapping, a seed published article register, freshness priorities, performance review template and editorial memory.
+- Wired every system into the existing article/visual workflows, brief and review templates, Studio handoff and vault navigation. Public source facts were retrieved via web research; no separate Chrome inspection this round. No data metrics or Studio record IDs were fabricated. Live article, preview and analytics operations remain separately scoped.

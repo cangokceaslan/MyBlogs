@@ -21,13 +21,17 @@ For a full article brief, use [[Templates/Article Brief]].
 - Reader and starting knowledge
 - Reader question and the answer the article will provide
 - Scope, version, and runtime conditions
-- Original contribution and example
+- Original contribution and example; apply [[Guides/Author Voice and Writing Quality]]
 
 ## Evidence
 
 | Claim | Primary source and section | Version or access date | Status |
 | --- | --- | --- | --- |
 | | | | Open |
+
+## Example validation
+
+- Runtime and version, prerequisites, tested command or interaction, expected and observed outcome, open limitations. Follow [[Guides/Technical Example Validation]].
 
 ## Studio Body
 

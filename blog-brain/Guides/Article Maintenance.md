@@ -11,6 +11,19 @@ Keep source checks and revisions with the original article brief. A review can b
 
 Use the original publication date for the first release. Where a meaningful revision changes what readers should understand or do, record the actual revision date and its scope. Keep any equivalent visible and structured dates consistent. Google's guidance cautions against date changes that merely make content appear fresh. Sources checked in Chrome on 17 December 2026. [Google Search Central on publication dates](https://developers.google.com/search/docs/appearance/publication-dates), [Google Search Central on helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 
+## Freshness review
+
+Record the technology/version, primary source, compatibility or support state, last verified date and next trigger in the article brief or published register. Use these triggers to prioritize work:
+
+| Priority | Trigger | Response |
+| --- | --- | --- |
+| Urgent | Security or correctness advisory, broken central example, removed API or harmful incorrect recommendation | Verify immediately during an authorized maintenance review; prioritize a correction and evidence. |
+| High | Major version release, support/EOL change, framework migration or compatibility shift that affects the reader task | Compare the specific article claims with the new version and reproduce affected examples. |
+| Routine | Link changes, reader questions, clarified docs or meaningful improvements | Review the affected sections and related links; preserve verified text that remains useful. |
+| Stable | Conceptual article with unchanged source and examples | Record the evidence check and defer revision until a change warrants it. |
+
+Use dated signals from official release notes, primary documentation and reader feedback. Check actual article scope before marking it stale. Link meaningful revisions and affected covers to [[Articles/Published Article Register]], [[Guides/Content Relationships]], and [[Guides/Editorial Memory]]. Use performance observations as additional discovery signals, following [[Guides/Editorial Performance and Learning]]. Review on user request and when a relevant trigger arises; this guide does not start automated monitoring.
+
 ## Studio handoff
 
 Local source maps article `publishedAt` to publication metadata and `updatedAt` to Open Graph modified time and `BlogPosting.dateModified`. An editorial check date in the vault is separate from Studio's saved record timestamp. Review visible and machine-readable dates in any future authorized preview and record discrepancies. See [[Research/Studio Search Metadata]] and [[Studio/Studio Handoff]].

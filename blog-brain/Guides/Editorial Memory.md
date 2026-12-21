@@ -1,0 +1,30 @@
+---
+tags:
+  - editorial/memory
+  - editorial/feedback
+---
+
+# Editorial Memory
+
+Maintain durable learning from real article work, review decisions, user feedback and published outcomes. Keep knowledge and reviewed decisions in Blog Brain; live execution and operation metadata belong in the runtime or Studio as applicable.
+
+## Decision record
+
+For each significant feedback or editorial decision, record date, article/asset version, source of the feedback, exact feedback or faithful summary, observed issue, decision, scope, and next verification. Distinguish an explicit user preference, observed failure, inferred cause, and tested change. Use the article brief for local decisions, the visual reference library for reusable style examples, and this note for durable cross-article lessons.
+
+## Current cross-article lessons
+
+| Date | Evidence | Durable rule |
+| --- | --- | --- |
+| 2026-12-21 | User requested 1920 × 1080 with text and later prompt-language output | Exact cover dimensions; English vault, prompt-language output. |
+| 2026-12-21 | User rejected synthetic imagery and requested grounded diagrams and relevant materials | Research actual topic-specific material before generation; build source-derived visuals. |
+| 2026-12-21 | User rejected overcorrection into a sparse cover | Preserve visual depth and meaningful context while removing synthetic filler. |
+| 2026-12-21 | [[Guides/Examples/Node.js 26 Cover Example]] feedback | Reduce secondary text and apply a shared alignment grid to every cover. |
+| 2026-12-21 | User approved the style of [[Guides/Examples/View Transitions Cover Example]] | Use as the primary visual direction: confident type, grounded subject photography, aligned compact schema, restrained warm depth. |
+| 2026-12-21 | User selected all 13 improvement proposals | Apply visual design system, layered production, reference library, topic recipes, quality score and surface previews; strengthen voice, example validation, relationships, freshness, performance review and editorial memory. |
+
+## Learn without overgeneralizing
+
+A rejected image and a stated correction apply to the exact example first. Promote a rule when the user specifies a general preference or comparable evidence warrants it. Record the decision and update the specific canonical guide, leaving example histories intact. Keep actionable rules discoverable through [[Guides/Editorial Workflow]] and [[Guides/Article Image System]]. Do not infer approval for publishing or a specific asset from approval of a style.
+
+Follow [[Articles/Published Article Register]] for observed published records and [[Guides/Editorial Performance and Learning]] for measured outcome reviews.

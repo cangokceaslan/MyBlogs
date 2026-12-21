@@ -42,7 +42,7 @@ Design the headline to remain immediately legible at card size. Preserve the art
 
 ## Quality gate before handoff
 
-Review the full-resolution export and a 320 × 180 thumbnail. Compare background richness and the overall hierarchy to the user reference, not merely the absence of visual artifacts. Compare with the article, the user's preferred reference, and existing approved covers. Record pass or fail and material corrections in the visual brief.
+Use [[Templates/Cover Quality Review]] to score the actual version and document full-size, thumbnail and actual publication-surface evidence. Review the full-resolution export and a 320 × 180 thumbnail. Compare background richness and the overall hierarchy to the user reference, not merely the absence of visual artifacts. Compare with the article, the user's preferred reference, and existing approved covers. Record pass or fail and material corrections in the visual brief.
 
 - [ ] Research board contains inspected topic-specific materials and the composition uses their actual visual details.
 - [ ] The cover reads like a deliberately designed technical publication at both scales and retains the reference’s rich, layered technical composition.

@@ -1,6 +1,6 @@
 # Vault Maintenance and Delivery
 
-Blog Brain is the durable editorial record for MyBlogs. Keep the working guides and index in English, preserve original-language evidence, and use Turkish for article drafts unless the user requests English.
+Blog Brain is the durable editorial record for MyBlogs. Keep the working guides and index in English, preserve original-language evidence, and use the language of the user’s prompt for reader-facing outputs unless explicitly overridden, as defined in [[Guides/Language and Communication]].
 
 ## Change the vault
 

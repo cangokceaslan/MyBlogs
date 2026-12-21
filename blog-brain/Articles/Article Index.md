@@ -11,6 +11,8 @@ Create an article note here from [[Templates/Article Brief]] when a topic is aut
 
 Plan a draft with [[Templates/Article Brief]], review it with [[Templates/Peer Review]], and prepare the approved revision with [[Studio/Studio Handoff]].
 
+Use [[Articles/Published Article Register]] for verified public records, [[Guides/Content Relationships]] for article relationships and [[Guides/Editorial Memory]] for durable feedback.
+
 ## Article queue
 
 Keep one `status` value in each article note. Choose the stage based on the current evidence and editorial decision.

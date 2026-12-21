@@ -20,6 +20,8 @@ Set `status` using the [[Articles/Article Index#Article queue|article queue stag
 - Format, scope, target version, and distinctive contribution
 - Terminology choices if they affect understanding, and the UI language if examples quote interface labels. See [[Guides/Language and Communication#Language pass for a technical article|the language pass]].
 - Link to the [[Research/Discovery Register|discovery signal]], including date, related articles, and overlap decision
+- Prerequisite, related article and follow-up links with their reader purpose; see [[Guides/Content Relationships]]
+- Author voice and original contribution, following [[Guides/Author Voice and Writing Quality]]
 
 ## Evidence
 
@@ -28,6 +30,14 @@ Use [[Research/Blog Writing Research#Carry evidence into the draft|the evidence 
 | Claim | Basis and source location | Version, date or environment | Observation or caveat | Status |
 | --- | --- | --- | --- | --- |
 | | | | | open |
+
+## Example validation
+
+Follow [[Guides/Technical Example Validation]].
+
+| Example and source location | Runtime, package or browser version | Setup and command or steps | Expected result | Observed result / verified status | Relevant failure case and evidence |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
 
 ## Visual plan
 
@@ -42,7 +52,8 @@ Link a [[Templates/Visual Brief|visual brief]] for each needed asset. Record pla
 - [ ] Reader goal, language and scope are confirmed. Apply [[Guides/Language and Communication]] to sentences, terminology and captions.
 - [ ] Headline, subtitle, opening and first example make the same promise. Use [[Research/Technical Blog Voice#Open with a result or a question the reader can test|the opening review]].
 - [ ] Technical claims, source links, code and caveats are reviewed. Link the [[Templates/Peer Review|peer review]] and its decision.
-- [ ] Media, alt text and rights are reviewed.
+- [ ] Author voice and anti-AI-slop writing review passed. Central example validation and reader-facing conditions recorded.
+- [ ] Media, alt text and rights are reviewed; cover quality score and actual preview evidence are linked.
 - [ ] [[Studio/Studio Handoff]] fields are ready. Keywords serialize as comma-separated text.
 
 ## Handoff record
@@ -58,5 +69,11 @@ Link a [[Templates/Visual Brief|visual brief]] for each needed asset. Record pla
 | Check date | Trigger and affected claim | Evidence or tested version | Editorial decision and next trigger |
 | --- | --- | --- | --- |
 | | | | |
+
+- Dependency, version, support status, and authoritative source links:
+- Next freshness trigger and priority:
+- Verified public article record, actual publication/updated dates, cover version:
+- [[Templates/Article Performance Review|Performance review]] link if data becomes available:
+- User feedback or resulting durable rule, linked to [[Guides/Editorial Memory]]:
 
 See [[Guides/Article Maintenance]].

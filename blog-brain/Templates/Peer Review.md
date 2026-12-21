@@ -4,15 +4,23 @@ Link the article brief and record the reviewed revision, review date, language, 
 
 ## Technical pass
 
+Apply [[Guides/Technical Example Validation]] and record the actual evidence, including any unrun cases.
+
 - For material claims, read the cited section and check the version or environment.
 - For each central code example, record prerequisites, expected output, observed output, and what was actually run. Mark an unrun example `not run`. Label fragments and pseudocode immediately before the block. Separate runnable source from output, and check that a screenshot does not contain the only copy of commands or errors.
 - Point out important consequences a reader would need before applying an example. Include the exact location and the smallest change that would resolve the issue.
 
 ## Blog pass
 
+Apply [[Guides/Author Voice and Writing Quality]]: check original contribution, specificity, repeated claims, generic filler and natural author voice.
+
 - Read the opening without the brief. Write one sentence describing who the article helps and what it promises.
 - Identify where the example becomes useful and where the reader first needs context or has to reread. Keep specific author observations that explain the reasoning.
 - Flag wording that feels translated, generic, or unexpectedly formal for the intended language. Check terminology and sentence clarity against [[Guides/Language and Communication]]. Explain the effect on the reader.
+
+## Visual and publication preview pass
+
+Verify the linked [[Templates/Cover Quality Review]], inspect actual screenshots or preview evidence where available, and check article-cover promise, source grounding and accessibility.
 
 ## Findings and decision
 

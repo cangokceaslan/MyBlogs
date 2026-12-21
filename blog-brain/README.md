@@ -12,13 +12,17 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | Start here | Use it for |
 | --- | --- |
 | [[Guides/Editorial Workflow]] | Move a topic from discovery through editorial sign-off |
-| [[Guides/Language and Communication]] | Write clear sentences and make consistent Turkish terminology choices |
+| [[Guides/Language and Communication]] | Write clear sentences and make consistent terminology choices in the requested output language |
 | [[Research/Research Index]] | Find research and its translated source trail |
 | [[Guides/Agentic Editorial System]] | Coordinate roles, evidence, and human decisions |
 | [[Guides/AgenticOS Integration]] | Understand the installed Workspace, Brain, and MCP boundary |
 | [[Studio/Studio Article Schema]] | Verify field types, relations, defaults, and constraints |
 | [[Studio/Studio Handoff]] | Prepare the fields, media, and preview review |
-| [[Guides/Article Image System]] · [[Guides/Visual Production]] | Apply repeatable article-cover art direction, generate, verify, and package editorial visuals |
+| [[Guides/Article Image System]] · [[Guides/Visual Design System]] · [[Guides/Visual Production]] | Research, compose, generate and verify editorial visuals using the approved design direction |
+| [[Guides/Visual Reference Library]] · [[Templates/Cover Quality Review]] | Approved reference examples, quality scoring and actual surface preview |
+| [[Guides/Author Voice and Writing Quality]] · [[Guides/Technical Example Validation]] | Author-specific writing and reproducible technical examples |
+| [[Guides/Content Relationships]] · [[Articles/Published Article Register]] | Verified published articles, related content and learning sequences |
+| [[Guides/Article Maintenance]] · [[Guides/Editorial Performance and Learning]] · [[Guides/Editorial Memory]] | Freshness, reader evidence, performance reviews and durable lessons |
 | [[Articles/Article Index]] · [[Templates/Article Brief]] · [[Templates/Visual Brief]] | Find article work and start reusable briefs |
 | [[Guides/Vault Maintenance and Delivery]] · [[Guides/Maintenance Log]] | Maintain and deliver vault changes |
 
