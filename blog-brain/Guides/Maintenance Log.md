@@ -267,3 +267,10 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 ## 2026-12-23 · Turkish alphabet house style
 
 - Added the mandatory 29-letter Turkish alphabet rule for authored Turkish text and visuals. Integrated the check into grammar, cover typography, evaluation, Studio handoff and quality review. Exact technical and source strings retain their required spelling.
+
+
+## 2026-12-23 · Category creation and taxonomy
+
+- Read all seven current Studio categories and their detail records, plus all 128 article list records. Added [[Studio/Studio Category Dataset]], [[Studio/Studio Category Schema]] and [[Guides/Category Creation and Taxonomy]].
+- Verified current tool declarations and local Studio source. Added live refresh, duplicate checks, scoped content, cover validation, automatic draft delivery and readback. No Studio category or article was changed during evidence collection.
+- Check category cover dimensions and appearance in the next authorized creation run.

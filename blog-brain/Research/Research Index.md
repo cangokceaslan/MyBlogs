@@ -22,6 +22,7 @@ Use these English notes for day-to-day editorial work. Working summaries link to
 | Author voice, reader relationship, and technical flow | [[Research/Technical Blog Voice]] | |
 | First-person technical blogging practices | [[Research/Technical Blogging Practices]] | |
 | Topic signals and candidate evidence | [[Research/Discovery Register]] | |
+| Live category inventory, article assignments and taxonomy decisions | [[Studio/Studio Category Dataset]] | [[Guides/Category Creation and Taxonomy]] |
 | Choosing and placing tables, diagrams, and images | [[Research/Visual-Storytelling-Side]] | |
 | Accessible images, diagrams and charts | [[Research/Accessible Visuals]] | |
 | Blog cover composition, generation briefs, and crop review | [[Research/Blog Cover Art]] | |
