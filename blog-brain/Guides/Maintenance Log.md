@@ -280,3 +280,7 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 - Researched technical writing, grammatical and rhetorical variation, detector generalization and Turkish academic classification limitations. Compared two public MyBlogs articles. Recorded sources and scope in [[Research/Natural Technical Writing Research]].
 - Added [[Guides/Natural Technical Writing Standard]] with topic-led drafting, contextual defect checks, Turkish editing examples, all-field evaluation and a mandatory zero-unresolved-required-findings gate. Linked the standard through drafting, review, category creation and the vault index.
 - No detector benchmark or live Studio write was performed. Validate on the next complete reviewed draft.
+
+## 2026-12-23 · Visual workflow delivery ownership
+
+- Inspected the AgenticOS Visual Designer role and the three current image workflows. Removed the role-level instruction that deferred authorized Studio delivery to another coordinator. The assigned visual Agent now owns verified upload, scoped image update and readback. Aligned [[Guides/Article Image System]], [[Guides/Agentic Editorial System]] and [[Studio/Studio Handoff]]. Verified the saved Agent identity and workflow delivery instructions. No live Studio mutation was performed during configuration.

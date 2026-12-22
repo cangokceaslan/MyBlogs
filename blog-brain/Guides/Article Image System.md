@@ -138,6 +138,8 @@ For a new article, prepare the selected cover separately from inline assets and 
 
 After upload and attachment are authorized, verify the completed Studio file ID and a refreshed article preview before replacing an existing cover. Use the file relation for the cover and the verified CDN URL for inline Markdown images. Record the accepted revision and preview evidence in the article brief. Do not alter the article body, category or publication state merely because the cover is being updated.
 
+For an explicitly started article or category image-update workflow, the assigned visual Agent is the workflow coordinator and owns the complete authorized delivery. Verify the target ID, research and produce the actual image, pass visual checks, upload the real file with the appropriate Studio MCP method, verify the completed file ID, update the requested image relation, and reread the target. A user-initiated image-update workflow supplies authorization for that scoped save. Complete the save directly after the quality gate. For a dedicated cover workflow, change the cover field only. For an explicitly targeted inline image, change only the intended Markdown image reference and its necessary alt text. Preserve all other fields and publication state. If MCP delivery fails technically, check the recorded state before trying the authorized Studio browser route. A cover is delivered only when the refreshed target confirms its new file ID.
+
 See [[Studio/Studio Handoff]], [[Studio/Studio Article Schema]], [[Research/Blog Cover Art]] and [[Templates/Visual Brief]].
 
 ## Calibration examples

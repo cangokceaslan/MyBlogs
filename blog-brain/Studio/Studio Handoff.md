@@ -19,3 +19,7 @@ Before handing off, use [[Guides/Search Discoverability and Publication Readines
 Prefer the Studio detail form for operator review. The source has a JSON import option that merges a parsed file into local form state before Save. Check the visible fields after import, especially the category and cover relation. For a future API/MCP handoff, supply only changed fields and use a verified ID. After an ambiguous response, read current state before repeating any write or upload. Signed addresses and upload tickets belong only to the authorized transfer session.
 
 Source for inline image behavior: Studio `src/components/MarkdownEditor/index.tsx`. Upload and metadata evidence is in the schema note.
+
+## Authorized image-only updates
+
+For the dedicated article-cover, category-cover or image-replacement workflows, apply [[Guides/Article Image System#7. Studio handoff and existing-cover replacement]]. The assigned visual coordinator completes the upload and exact target update without an additional editorial approval round. The visual review and completed media/file relationship are required. A full article rewrite or article-body quality evaluation is unnecessary for a scoped cover replacement. The original publication state and unrelated record fields remain intact.
