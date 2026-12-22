@@ -31,6 +31,8 @@ The author is a technical educator addressing readers directly. Prefer practical
 - Put useful examples early. Use the most concise format that teaches the concept, including an image or table when it clarifies an actual relationship. Follow [[Guides/Technical Example Validation]] and [[Guides/Article Image System]].
 - End by stitching the stages, verification points and practical decision into a useful process overview. Use an article-specific final heading. Avoid Conclusion, Sonuç and generic calls to learn more.
 
+Apply the mandatory [[Guides/Natural Technical Writing Standard]] to the complete draft and all authored fields. Use its contextual defect checks, Turkish editing examples and revision evidence.
+
 ## Editorial review
 
 Read the title, three-to-four sentence subtitle, opening, staged body and closing narrative process overview as one promise. Apply the all-field grammar gate and verify the final bibliography. Identify any sentence that could fit an unrelated technical article and revise it to convey specific meaning. Check facts and code before polishing voice. Review the actual localized draft using [[Templates/Peer Review]] and the mandatory [[Guides/Article Evaluation and Rewrite]] loop.

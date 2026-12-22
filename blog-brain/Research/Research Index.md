@@ -20,6 +20,7 @@ Use these English notes for day-to-day editorial work. Working summaries link to
 | Chrome-checked writing, terminology, captions, and table headers | [[Research/Writing and Visual Source Checks]] | |
 | Sentence clarity and Turkish technical terminology | [[Guides/Language and Communication]] | [[Research/Communication-Style-Side]] |
 | Author voice, reader relationship, and technical flow | [[Research/Technical Blog Voice]] | |
+| Natural prose, structural variation, and detection research | [[Research/Natural Technical Writing Research]] | [[Guides/Natural Technical Writing Standard]] |
 | First-person technical blogging practices | [[Research/Technical Blogging Practices]] | |
 | Topic signals and candidate evidence | [[Research/Discovery Register]] | |
 | Live category inventory, article assignments and taxonomy decisions | [[Studio/Studio Category Dataset]] | [[Guides/Category Creation and Taxonomy]] |

@@ -6,7 +6,7 @@ tags:
 
 # Category Creation and Taxonomy
 
-Use this workflow when the user supplies a subject for a new MyBlogs category. Write the working evidence in English and the category's authored fields in the user's language, following [[Guides/Language and Communication]] and [[Guides/Concise Communication and Grammar]]. The category is a durable collection with a clear technical reader need. It introduces the topic and gives future articles a coherent home.
+Use this workflow when the user supplies a subject for a new MyBlogs category. Write the working evidence in English and the category's authored fields in the user's language, following [[Guides/Language and Communication]], [[Guides/Concise Communication and Grammar]] and [[Guides/Natural Technical Writing Standard]]. The category is a durable collection with a clear technical reader need. It introduces the topic and gives future articles a coherent home.
 
 ## 1. Interpret the subject and refresh evidence
 
@@ -37,7 +37,7 @@ When the brief is ambiguous enough that two distinct subjects or multiple existi
 
 ## 4. Evaluate, save and verify
 
-Evaluate the complete category candidate against the live taxonomy and [[Studio/Studio Category Schema]]. Check title, path, language, content, search intent, keyword relevance, source evidence, overlap, cover quality and actual file relation. Correct any defects and repeat the evaluation before writing. User-initiated creation authorizes creating the new unpublished category and attaching its necessary media. Perform the save directly, without editorial review pauses. When the user explicitly asks only for proposals, return the research instead.
+Evaluate the complete category candidate against the live taxonomy and [[Studio/Studio Category Schema]]. Check title, path, language, content, search intent, keyword relevance, source evidence, overlap, cover quality and actual file relation. Apply the natural-writing review to all authored fields. Correct any defects and repeat the evaluation before writing. User-initiated creation authorizes creating the new unpublished category and attaching its necessary media. Perform the save directly, without editorial review pauses. When the user explicitly asks only for proposals, return the research instead.
 
 Use Studio MCP first: create one category draft, update the actual returned ID with the validated fields and link the actual uploaded cover. Verify all persisted fields and the publication state by re-reading. If MCP fails technically, use the authorized Chrome Studio interface to create or complete the same draft; check current state before retrying. A text-only result, failed upload or unverifiable record is incomplete. Keep new records unpublished by default; an explicit publication request is required to change publication state. Never create additional categories, delete existing categories, alter article assignments or rename an existing category as a side effect.
 

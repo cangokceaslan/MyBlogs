@@ -274,3 +274,9 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 - Read all seven current Studio categories and their detail records, plus all 128 article list records. Added [[Studio/Studio Category Dataset]], [[Studio/Studio Category Schema]] and [[Guides/Category Creation and Taxonomy]].
 - Verified current tool declarations and local Studio source. Added live refresh, duplicate checks, scoped content, cover validation, automatic draft delivery and readback. No Studio category or article was changed during evidence collection.
 - Check category cover dimensions and appearance in the next authorized creation run.
+
+## 2026-12-23 · Natural technical writing
+
+- Researched technical writing, grammatical and rhetorical variation, detector generalization and Turkish academic classification limitations. Compared two public MyBlogs articles. Recorded sources and scope in [[Research/Natural Technical Writing Research]].
+- Added [[Guides/Natural Technical Writing Standard]] with topic-led drafting, contextual defect checks, Turkish editing examples, all-field evaluation and a mandatory zero-unresolved-required-findings gate. Linked the standard through drafting, review, category creation and the vault index.
+- No detector benchmark or live Studio write was performed. Validate on the next complete reviewed draft.

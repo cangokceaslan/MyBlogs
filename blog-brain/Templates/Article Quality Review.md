@@ -24,6 +24,7 @@ Apply after every complete draft and after each rewrite, alongside [[Templates/P
 | Search discoverability: intent, unique contribution, field mapping, internal links, actual preview and technical evidence or labeled pending checks | | |
 | Scanning: meaningful headings, first sentences, links, essential emphasis and captions | | |
 | Author voice: natural language, terminology, specificity, no repetitive or generic prose | | |
+| [[Guides/Natural Technical Writing Standard]]: specific examples, paragraph and sentence rhythm, author voice comparison, evidence and all-field review | | |
 | Concise communication and grammar: focused sentences, unnecessary connectors removed, correct local spelling/punctuation, meaning preserved | | |
 | Reader action: useful result or decision with relevant constraints, failure cases or follow-up | | |
 | Visual and publishing quality: accessible visuals, covers and actual Markdown preview evidence | | |
@@ -42,6 +43,7 @@ Apply after every complete draft and after each rewrite, alongside [[Templates/P
 - [ ] [[Guides/Search Discoverability and Publication Readiness]] was checked; actual publication checks awaiting authorized access are labeled.
 - [ ] Original contribution and article-specific insight are visible; generic filler and redundant explanation have been removed.
 - [ ] Output language, terms, titles, links and figure descriptions are correct.
+- [ ] Natural-writing review records actual locations, corrections and zero unresolved required findings for this candidate.
 - [ ] [[Guides/Concise Communication and Grammar|Sentence and grammar review]] completed. All authored fields passed a minimal necessary connector and grammar check. Each sentence has a clear actor or context and predicate. Unnecessary conjunctions, prepositions and postpositions were removed through grammatical rewrites; genuine causal/conditional links and technical scope remain intact.
 - [ ] All authored Turkish fields and rendered visuals pass [[Guides/Language and Communication#Turkish alphabet policy]]. Circumflex letters and other non-Turkish letter variants are absent from Turkish prose; ambiguous phrases are rewritten.
 - [ ] The summary/opening leads with the useful result and does not repeat the title or later paragraphs unnecessarily.

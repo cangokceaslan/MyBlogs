@@ -22,7 +22,7 @@ Set `status` using the [[Articles/Article Index#Article queue|article queue stag
 - Terminology choices if they affect understanding, and the UI language if examples quote interface labels. See [[Guides/Language and Communication#Language pass for a technical article|the language pass]].
 - Link to the [[Research/Discovery Register|discovery signal]], including date, related articles, and overlap decision
 - Prerequisite, related article and follow-up links with their reader purpose; see [[Guides/Content Relationships]]
-- Author voice and original contribution, following [[Guides/Author Voice and Writing Quality]] and [[Guides/Technical Writing Craft]]
+- Author voice and original contribution, following [[Guides/Author Voice and Writing Quality]], [[Guides/Technical Writing Craft]] and [[Guides/Natural Technical Writing Standard]]
 
 ## Search intent and discoverability
 

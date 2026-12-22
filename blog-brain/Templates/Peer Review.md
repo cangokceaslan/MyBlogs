@@ -23,7 +23,7 @@ Apply [[Guides/Article Structure and Narrative]], [[Guides/Author Voice and Writ
 
 - Read the opening without the brief. Write one sentence describing who the article helps and what it promises.
 - Identify where the example becomes useful and where the reader first needs context or has to reread. Keep specific author observations that explain the reasoning.
-- Perform the [[Guides/Concise Communication and Grammar|language and communication pass]]: flag heavy sentences, redundant conjunction/postposition chains, unclear predicates, unnecessary repetition, and localized spelling or punctuation errors. Keep essential logical links and verify the rewrite against the source. Flag wording that feels translated, generic, or unexpectedly formal for the intended language. Check terminology and sentence clarity against [[Guides/Language and Communication]]. Explain the effect on the reader.
+- Perform the [[Guides/Concise Communication and Grammar|language and communication pass]]: flag heavy sentences, redundant conjunction/postposition chains, unclear predicates, unnecessary repetition, and localized spelling or punctuation errors. Keep essential logical links and verify the rewrite against the source. Flag wording that feels translated, generic, or unexpectedly formal for the intended language. Check terminology and sentence clarity against [[Guides/Language and Communication]]. Apply [[Guides/Natural Technical Writing Standard]] to record repetitive patterns, transferable filler, rhythm, source integrity and corrections. Explain the effect on the reader.
 
 ## SEO and field pass
 
