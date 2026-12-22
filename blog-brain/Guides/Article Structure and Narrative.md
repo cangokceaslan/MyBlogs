@@ -6,7 +6,7 @@ tags:
 
 # Article Structure and Narrative
 
-Start from one reader job, one central question, a distinctive contribution and a verifiable result. Use [[Research/Technical Blog Editorial Benchmarks]] to choose the narrative approach. Preserve the author's practical teaching voice in [[Guides/Author Voice and Writing Quality]]. This is an adaptable editorial system, not a universal sequence of headings.
+Start from one reader job, one central question, a distinctive contribution and a verifiable result. Use [[Research/Technical Blog Editorial Benchmarks]] to choose the narrative approach. Preserve the author's practical teaching voice in [[Guides/Author Voice and Writing Quality]]. This is an adaptable editorial system. Apply [[Guides/Long-form Article Development]] to the depth, stages and closing process overview of each published article.
 
 ## Choose a primary reader intent
 
@@ -23,7 +23,7 @@ Start from one reader job, one central question, a distinctive contribution and 
 | Product / engineering opinion | Decide how to approach a trade-off | Explicit position and reader situation → facts and direct experience → reasoning, alternatives and counter-case → practical decision or experiment | Reader can understand the author's rationale and decide for their own constraints. |
 | Reference / short learning note | Find a precise fact or useful observation | Scope and answer → small verified example or structured information → source and relevant limitation | Reader retrieves the needed fact without filler. |
 
-Do not invent a scenario, failure, research method, data, author experience or benchmark merely to fit a recipe. If an investigation was actually conducted only through documentation, present it as a source-based explanation. For a narrow insight, choose a short article or research note rather than padding.
+Do not invent a scenario, failure, research method, data, author experience or benchmark merely to fit a recipe. If an investigation was actually conducted only through documentation, present it as a source-based explanation. For a genuinely narrow insight or an explicitly requested short format, document the scope and keep it complete. Use the full long-form planning standard for substantive MyBlogs articles.
 
 ## Opening and promise
 
@@ -31,16 +31,16 @@ A useful opening answers what the reader gets and why it matters in their own si
 
 Choose headline, subtitle (Studio summary) and opening together. The headline carries the identifying technology, concrete outcome or question. The subtitle adds scope or value. The opening supplies the context and first useful finding. Avoid repeating the same sentence in all three.
 
-For a longer article that benefits from a skim-first orientation, use a concise summary containing the key insight and scope, optionally a small number of takeaways. A short and direct opening already serves this purpose for simpler posts. Avoid generic filler such as a formulaic introductory paragraph, redundant TL;DR, mechanical overview list and automatic conclusion all in one article.
+For a substantial article, orient the reader to the key insight, scope and progression near the opening. A concise early summary is useful when the reader needs a map of several stages. Avoid a redundant TL;DR and generic introduction. Plan the distinct closing process overview using [[Guides/Long-form Article Development#Stage 5 — Close with a process overview]].
 
 ## Outline and narrative flow
 
-1. List the questions the intended reader must answer to achieve the outcome. Put the first useful answer or example near the start.
+1. Map the essential reader questions to planned sections, evidence and expected outcomes using [[Guides/Long-form Article Development#Stage 1 — Scope and reader questions]]. Put the first useful answer or example near the start.
 2. Choose the section order from the reader's knowledge dependencies. Each H2 answers one meaningful reader question; use H3 for genuine subdivisions. Avoid identical H2 titles across unrelated articles.
 3. Introduce a concept with its behavior, then the term, then the mechanism as needed. Use an example to make the difference tangible before listing all options. Add a deliberately selected failure or boundary case where the reader could otherwise make the wrong choice.
 4. Where an explanation becomes difficult to follow, identify the smallest source-grounded illustration, comparison table or code/output pair that clarifies it. Follow [[Guides/Article Image System]] and [[Guides/Engineering Evidence and Examples]].
 5. Connect sections through real dependencies: the previous result raises the next question, or a limitation motivates the next experiment. Remove repetitive summaries and generic transitions.
-6. Finish with the practical answer, decision, verification or consequence. Include a specific useful next step or related article if appropriate. A full conclusion section is optional.
+6. Finish with a topic-specific process or reasoning overview that links the stages, verification points, boundaries and next decision. A section headed Conclusion, Sonuç or an equivalent generic conclusion is prohibited. Use a useful subject-specific heading.
 
 ## Small editorial example
 
@@ -52,4 +52,4 @@ Opening approach (illustrative, not tested output): “Yatay kayan bir kart list
 
 Possible sequence: sample behavior → scroll container property → child alignment → center vs start comparison → overflow and accessibility considerations → use case. Use a verified demo or code and output. Do not begin with the history of CSS, list every scroll property, or claim unsupported behavior.
 
-Record the selected recipe, one-sentence reader promise, original contribution, opening approach, and outline questions in [[Templates/Article Brief]].
+Record the selected recipe, one-sentence reader promise, original contribution, planned depth, opening approach, staged reader-question map and closing overview in [[Templates/Article Brief]]. Evaluate the finished candidate using [[Guides/Article Evaluation and Rewrite]].

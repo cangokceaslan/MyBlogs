@@ -28,9 +28,21 @@ Set `status` using the [[Articles/Article Index#Article queue|article queue stag
 
 - Working title and subtitle, both tied to the article promise
 - Opening approach (actual result, concrete problem, meaningful question or observed surprise)
-- Section questions in the order needed to learn or act; first useful example and evidence for each material claim
-- Relevant counter-case, compatibility boundary or trade-off and expected ending decision or verification
+- Planned long-form depth and approximate prose length, with a rationale based on the reader and scope. Apply [[Guides/Long-form Article Development]].
+- Section questions in dependency order; first useful example, prerequisites, conditions, evidence, verification and relevant failure branches.
+- Topic-specific closing process overview heading, connected stages, checkpoints, decision and next reader action. Avoid a generic Conclusion or Sonuç heading.
 - If useful, a concise early summary and a verified table of contents only where supported
+
+## Reader coverage and stage map
+
+| Essential reader question | Planned section or stage | Purpose and required context | Method or example and evidence | Expected result / verification | Failure, boundary or trade-off | Answered in candidate? |
+| --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | open |
+
+- Draft prose length and scope rationale:
+- Stage that contains the first concrete example:
+- Closing process overview format and heading:
+- Reader questions needing research before drafting:
 
 ## Evidence
 
@@ -62,17 +74,28 @@ Link a [[Templates/Visual Brief|visual brief]] for each needed asset. Record pla
 - [ ] Headline, subtitle, opening and first example make the same promise. The selected narrative recipe serves the reader and the original contribution is visible. Use [[Research/Technical Blog Voice#Open with a result or a question the reader can test|the opening review]].
 - [ ] Technical claims, source links, code and caveats are reviewed. Link the [[Templates/Peer Review|peer review]] and its decision.
 - [ ] Author voice, paragraph craft and anti-AI-slop writing review passed. [[Guides/Concise Communication and Grammar]] applied to sentence construction and localization. Central examples and reader-facing conditions recorded.
-- [ ] [[Templates/Article Quality Review]] completed with a skim check, technical evidence and the reader-result test.
+- [ ] [[Templates/Article Quality Review]] passed for the latest complete revision. Reader-question map, staged depth, verification and failure paths are covered. The closing process overview links the stages without a generic conclusion heading.
+- [ ] All blocking and required-revision findings resolved through [[Guides/Article Evaluation and Rewrite]]. The latest rewritten candidate has been reviewed again.
 - [ ] Media, alt text and rights are reviewed; cover quality score and actual preview evidence are linked.
 - [ ] [[Studio/Studio Handoff]] fields are ready. Keywords serialize as comma-separated text.
 
+## Evaluation and rewrite record
+
+| Candidate revision / date | Reviewer and mode | Failed dimensions, locations and evidence | Corrective rewrite or research | Rechecked result and open issues | Editorial decision |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | review pending |
+
+- Accepted revision and links to quality review and peer review:
+- Reason for any genuinely non-applicable criterion:
+- Concrete blocker, owner and required evidence if readiness cannot be achieved:
+
 ## Handoff record
 
-- **Reviewed revision:** Link the reviewed draft or record its revision and date. Link the peer-review decision.
+- **Reviewed revision:** Link the reviewed draft or record its revision and date. Link the passing quality-review decision, peer-review findings and iteration record for this exact version.
 - **Intended target:** New draft, or an existing article ID and public path verified by a read-only check. Record any open destination question.
 - **Media state:** Link approved visual briefs and distinguish proposed assets from completed Studio file IDs or CDN URLs if those already exist.
 - **Open issues:** Record missing proof, accessibility checks, or other exceptions and who owns the next action.
-- **Editorial decision:** Return to research, return to writing, or ready for local handoff. Record a later Studio authorization separately if the user grants one.
+- **Editorial decision:** Return to research, rewrite and re-evaluate, or ready for local handoff after passing all mandatory gates. Record a later Studio authorization separately if the user grants one.
 
 ## Maintenance
 

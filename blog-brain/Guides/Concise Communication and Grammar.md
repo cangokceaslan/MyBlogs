@@ -63,7 +63,7 @@ Choose the shortest complete response that serves the actual user request.
 - Remove duplicated conclusions, unnecessary context, nonessential examples, decorative headings and routine process narration. Keep necessary technical specifics, caveats and verified results.
 - Use natural prose for reasoning; use lists for actual parallel items or steps; use tables for meaningful comparisons. Avoid a table or heading when a single sentence answers the question.
 - Ask a concise question only when missing information materially changes the outcome. Keep other work moving when possible.
-- Calibrate length to the task. A simple update usually needs one to three useful sentences. A technical explanation can be detailed when each paragraph advances the reader's task. Do not impose word-count targets that remove necessary evidence or context.
+- Calibrate length to the task. A simple update usually needs one to three useful sentences. A technical explanation can be detailed when each paragraph advances the reader's task. Do not impose word-count targets that remove necessary evidence or context. For substantive blog articles, use the long-form planning ranges and reader-question coverage in [[Guides/Long-form Article Development]]. Keep sentences focused while expanding the overall article through necessary technical explanation, stages, examples, validation and failure handling.
 
 ## 5. Example rewrites
 

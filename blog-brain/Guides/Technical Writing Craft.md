@@ -8,6 +8,10 @@ tags:
 
 Apply this guide alongside [[Guides/Author Voice and Writing Quality]], [[Guides/Language and Communication]], [[Guides/Concise Communication and Grammar]] and [[Guides/Article Structure and Narrative]]. Keep vault guidance in English and published copy in the user's resolved output language. Use the source author's practical technical educator tone, not another writer's exact voice.
 
+## Detailed staged technical explanation
+
+Apply [[Guides/Long-form Article Development]] to article depth, prerequisites, staged mechanisms and implementation, examples, success checks and relevant failure handling. Clarify what changes and why at each stage. The final topic-specific process overview connects the reader journey and verification points. A full candidate must pass [[Guides/Article Evaluation and Rewrite]].
+
 ## Title, subtitle and visible structure
 
 - Identify the specific technology or problem and the reader benefit. A result-based, question-led or specific explanatory title can all work. Avoid unproven superlatives, misleading scope, clickbait, arbitrary years and repeated keywords.

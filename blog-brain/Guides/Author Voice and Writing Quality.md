@@ -23,17 +23,17 @@ The author is a technical educator addressing readers directly. Prefer practical
 ## Anti-AI-slop writing rules
 
 - Open with a concrete reader goal, problem, result or tested surprising behavior. Remove generic introductions such as broad claims about the importance of technology or rapid change.
-- Make each section answer one reader question. Avoid repetitive headings, introductions that restate the subtitle, and conclusions that repeat the entire article.
+- Make each section answer a meaningful reader question. Develop a substantial staged article using [[Guides/Long-form Article Development]]. Remove repetitive headings and introductions that restate the subtitle. Close with a topic-specific process overview instead of a generic conclusion.
 - Explain what the code or design choice actually does, including relevant conditions and constraints. Replace empty adjectives and universal claims with demonstrated outcomes, precise facts or qualified reasoning.
 - Remove inflated promotional language, formulaic list introductions, unnecessary emoji, generic encouragement, redundant conjunctions and postpositions, interchangeable transitions and mechanically repetitive sentence patterns. Keep genuine conditions and causal relationships.
 - Use the actual reader's domain and level of knowledge. Explain each unfamiliar term once. Keep code, API names and error output exact. Avoid awkward literal translation.
 - Add an original contribution, such as a reproducible example, real observation, worked comparison, migration caveat, or decision trade-off. Do not manufacture first-hand experiences or quotations.
 - Put useful examples early. Use the most concise format that teaches the concept, including an image or table when it clarifies an actual relationship. Follow [[Guides/Technical Example Validation]] and [[Guides/Article Image System]].
-- End with a useful decision, next action or check when the reader benefits. Avoid generic calls to learn more.
+- End by stitching the stages, verification points and practical decision into a useful process overview. Use an article-specific final heading. Avoid Conclusion, Sonuç and generic calls to learn more.
 
 ## Editorial review
 
-Read title, subtitle, opening, body and conclusion as one promise. Identify any sentence that could fit an unrelated technical article and revise it to convey specific meaning. Check facts and code before polishing voice. Review the actual localized draft against [[Templates/Peer Review]].
+Read the title, subtitle, opening, staged body and closing process overview as one promise. Identify any sentence that could fit an unrelated technical article and revise it to convey specific meaning. Check facts and code before polishing voice. Review the actual localized draft using [[Templates/Peer Review]] and the mandatory [[Guides/Article Evaluation and Rewrite]] loop.
 
 As new user-approved writing becomes available, record examples and the observed transferable preference in [[Guides/Editorial Memory]]. Never borrow passages verbatim from past public articles as filler.
 

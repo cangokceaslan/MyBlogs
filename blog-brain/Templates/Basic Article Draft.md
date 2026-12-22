@@ -23,7 +23,14 @@ For a full article brief, use [[Templates/Article Brief]].
 - Scope, version, and runtime conditions
 - Original contribution and example; apply [[Guides/Author Voice and Writing Quality]] and [[Guides/Technical Writing Craft]]
 - Selected reader-intent recipe and opening from [[Guides/Article Structure and Narrative]]
-- Outline questions, first useful result, applicable boundary and ending decision
+- Planned long-form depth and prose length rationale using [[Guides/Long-form Article Development]]
+- Reader questions and staged outline, first useful example, relevant checks, failure/decision boundaries and subject-specific closing process overview
+
+## Reader question map
+
+| Reader question | Stage/heading | Context and rationale | Method/example | Result/check | Failure or decision boundary | Covered? |
+| --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | open |
 
 ## Evidence
 
@@ -39,7 +46,13 @@ For a full article brief, use [[Templates/Article Brief]].
 
 Opening and main result.
 
-<!-- Add H2/H3 headings, examples, and public source links here. -->
+<!-- Develop the article in stages using meaningful H2/H3 headings. Explain the prerequisite, purpose, method, result, verification and relevant failure or trade-off for each stage. Insert examples and public source links near the claims. Finish with a topic-specific overview that reconnects the process and checks. Do not use a generic Conclusion or Sonuç heading. -->
+
+## Evaluation record
+
+| Revision | Reviewer/mode | Findings | Rewritten sections or research | Fresh review decision |
+| --- | --- | --- | --- | --- |
+| | | | | review pending |
 
 ## Handoff Checklist
 
@@ -47,5 +60,7 @@ Opening and main result.
 - [ ] Keywords are ready to serialize as comma-separated text.
 - [ ] Video and cover were checked when used.
 - [ ] [[Guides/Concise Communication and Grammar|Concise sentence and localized grammar pass]] completed.
-- [ ] [[Templates/Article Quality Review]] completed.
+- [ ] [[Templates/Article Quality Review]] passed on the exact reviewed revision.
+- [ ] All essential reader questions are covered, meaningful stages and checks are explained, and the final section maps the process.
+- [ ] Record the evaluation result and complete any necessary rewrite/re-evaluation using [[Guides/Article Evaluation and Rewrite]].
 - [ ] Only the Studio body is selected for handoff. The editorial summary, evidence table, YAML, and checklist remain in the vault.

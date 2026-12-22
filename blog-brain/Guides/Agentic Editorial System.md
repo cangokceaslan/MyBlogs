@@ -6,11 +6,11 @@ Obsidian owns durable editorial decisions. Each future request starts with one a
 | --- | --- | --- |
 | Coordinator | Topic and reader goal | Scope, article language, assignment boundaries, stage decision |
 | Researcher | Questions and target versions | Claim ledger with exact source sections and open questions |
-| Writer | Approved scope and evidence | Markdown body, worked example, and change summary |
+| Writer | Approved scope, reader question map and evidence | Detailed staged Markdown body, worked example, closing process overview, and revision summary |
 | Visual editor | Outline and visual briefs | Cover and body asset specifications with alt text and review notes |
-| Reviewer | Draft, evidence and visual instructions | [[Templates/Peer Review|Peer review]] with locations, severity, and evidence status |
+| Reviewer | Complete draft revision, reader questions, evidence and visuals | [[Templates/Peer Review|Peer review]] and [[Templates/Article Quality Review|quality evaluation]] with locations, severity, evidence and pass/revise/blocker decision |
 | Studio operator | Reviewed handoff and authorization | Draft preview and actual IDs or URLs if authorized at a later stage |
 
-One owner edits each note at a time. Parallel researchers use distinct linked notes. The coordinator incorporates findings and preserves source URLs. Label results `verified`, `assumption`, or `open`. A failed claim check returns the article to research. A contradictory source stays linked with the reason for the editorial decision.
+One owner edits each note at a time. Parallel researchers use distinct linked notes. The coordinator incorporates findings and preserves source URLs. Label results `verified`, `assumption`, or `open`. A failed claim check returns the article to research. A failed depth, stage, reader-coverage or ending check returns the draft to writing. The coordinator assigns or performs the corrections and evaluates the new full candidate through [[Guides/Article Evaluation and Rewrite]]. Continue until the revision passes or an actual blocker prevents delivery. A separate reviewer is preferred; when unavailable, record a separate self-review pass and apply the same gate. A contradictory source stays linked with the reason for the editorial decision.
 
-The human editor decides when scope is ready, resolves material exceptions, and authorizes any later Studio write or publication individually. This design adds no runnable workflow. See [[Guides/AgenticOS Integration]] and [[Studio/Studio Handoff]].
+The human editor decides when scope is ready and resolves material exceptions. Studio writes and publication follow their separately applicable user authorization. The coordinator must complete the editorial gate before authorized delivery. This design adds no runnable workflow. See [[Guides/AgenticOS Integration]] and [[Studio/Studio Handoff]].

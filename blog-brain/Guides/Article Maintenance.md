@@ -9,6 +9,8 @@ Keep source checks and revisions with the original article brief. A review can b
 | Reader reports an error | Specific claim, reported conditions, and available evidence | Verify the issue and describe the material correction in a dated reader-facing note when helpful |
 | Claim remains supported | Source checked, date, and relevant version | Record the review in Obsidian |
 
+For a substantive revision, review the final complete article using [[Guides/Long-form Article Development]] and [[Guides/Article Evaluation and Rewrite]]. Resolve missing stages and reader questions, replace a generic conclusion with a subject-specific process overview, and send the rewritten candidate through the mandatory evaluation gate before authorized delivery.
+
 Use the original publication date for the first release. Where a meaningful revision changes what readers should understand or do, record the actual revision date and its scope. Keep any equivalent visible and structured dates consistent. Google's guidance cautions against date changes that merely make content appear fresh. Sources checked in Chrome on 17 December 2026. [Google Search Central on publication dates](https://developers.google.com/search/docs/appearance/publication-dates), [Google Search Central on helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 
 ## Freshness review

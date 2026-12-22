@@ -1,6 +1,6 @@
 # Peer Review
 
-Link the article brief and record the reviewed revision, review date, language, and scope. Complete [[Templates/Article Quality Review]] alongside this findings record; review actual output instead of merely asserting that the rules were followed. Use a separate review note if work is divided among reviewers. Keep review material outside the article's Studio body.
+Link the article brief and record the reviewed revision, review date, language, and scope. Complete [[Templates/Article Quality Review]] alongside this findings record; review actual output instead of merely asserting that the rules were followed. Use a separate review note if work is divided among reviewers. Apply [[Guides/Article Evaluation and Rewrite]] as a distinct post-draft review of every candidate, and record the reviewer and whether the review was independent or a self-review. Keep review material outside the article's Studio body.
 
 ## Technical pass
 
@@ -9,6 +9,13 @@ Apply [[Guides/Technical Example Validation]] plus [[Guides/Engineering Evidence
 - For material claims, read the cited section and check the version or environment.
 - For each central code example, record prerequisites, expected output, observed output, and what was actually run. Mark an unrun example `not run`. Label fragments and pseudocode immediately before the block. Separate runnable source from output, and check that a screenshot does not contain the only copy of commands or errors.
 - Point out important consequences a reader would need before applying an example. Include the exact location and the smallest change that would resolve the issue.
+
+## Staged depth and reader simulation
+
+- Read the body without access to editorial notes. Compare it with the planned reader-question map and locate each essential answer.
+- Check depth, prerequisites, purpose, logical order, reasoning, examples, expected results and verification. Identify meaningful failure cases, diagnostics, recovery or decision branches the reader still needs.
+- Check that a reader can follow the central process without filling in an unstated step. Record the location and precise unanswered question wherever they would have to guess.
+- Evaluate the closing subject-specific process overview. It connects the actual stages, checkpoints, relevant conditions and next reader decision. Flag a generic Conclusion, Sonuç, or repetitive recap section for rewriting.
 
 ## Blog pass
 
@@ -28,6 +35,6 @@ Verify the linked [[Templates/Cover Quality Review]], inspect actual screenshots
 | --- | --- | --- | --- | --- |
 | | | | | |
 
-Use **blocker** for material accuracy or a failed core example, **revision** when an issue affects understanding or usefulness, and **suggestion** for optional improvements. The editor records what was fixed, what remains open, and whether the draft returns to research, returns to writing, or is ready for [[Studio/Studio Handoff|handoff preparation]].
+Use **blocker** for material accuracy or a failed core example, **revision** when an issue affects understanding or usefulness, and **suggestion** for optional improvements. The editor records what was fixed, what remains open, and whether the draft returns to research, returns to writing, or passes for [[Studio/Studio Handoff|handoff preparation]]. All blockers and required revisions must be corrected. If the overall piece is shallow or incomplete, rewrite the full narrative and evaluate it again. Record the actual revised candidate, fixed findings and new pass/revise/blocker decision. Repeat the review and rewrite loop until the applicable quality gates pass or a genuine blocker prevents completion.
 
 Google's peer-editing guidance asks for specific feedback. Its sample-code guidance emphasizes correctness, concision, and useful sequencing. These sources informed the review prompts and were checked in Chrome on 17 December 2026. [Peer editing](https://developers.google.com/tech-writing/two/editing#find_a_peer_editor), [Creating sample code](https://developers.google.com/tech-writing/two/sample-code)
