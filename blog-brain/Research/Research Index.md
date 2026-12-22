@@ -15,6 +15,7 @@ Use these English notes for day-to-day editorial work. Working summaries link to
 | Detailed discovery, evidence and maintenance practices | [[Research/Blog Writing Supplement]] | [[Research/Source Notes/Blog Writing Initial Research]] |
 | Search intent, titles, links and accessible images | [[Research/SEO and Content Quality]] | [[Research/Source Notes/SEO and Quality Side Chat]] |
 | Studio title, subtitle, metadata, and search snippets | [[Research/Studio Search Metadata]] | |
+| Search visibility, AI search, Discover, technical readiness and measured publishing | [[Research/Search Discoverability Evidence]] | [[Guides/Search Discoverability and Publication Readiness]] |
 | Search infrastructure and editorial scoring | [[Research/SEO and Quality Supplement]] | [[Research/Source Notes/SEO and Quality Initial Research]] |
 | Chrome-checked writing, terminology, captions, and table headers | [[Research/Writing and Visual Source Checks]] | |
 | Sentence clarity and Turkish technical terminology | [[Guides/Language and Communication]] | [[Research/Communication-Style-Side]] |

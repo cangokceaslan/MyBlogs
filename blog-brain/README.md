@@ -14,6 +14,7 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | [[Guides/Editorial Workflow]] | Move a topic from discovery through editorial sign-off |
 | [[Guides/Long-form Article Development]] · [[Guides/Article Evaluation and Rewrite]] | Comprehensive staged articles, reader-question coverage, topic-specific process overview, mandatory evaluation and rewriting until accepted |
 | [[Guides/Language and Communication]] · [[Guides/Concise Communication and Grammar]] | Direct, concise communication; sentence structure, connector use, localized grammar and terminology |
+| [[Guides/Search Discoverability and Publication Readiness]] · [[Research/Search Discoverability Evidence]] | Search intent, SEO fields, technical publication readiness, source tables and measured visibility |
 | [[Research/Research Index]] | Find research and its translated source trail |
 | [[Guides/Agentic Editorial System]] | Coordinate roles, evidence, and human decisions |
 | [[Guides/AgenticOS Integration]] | Understand the installed Workspace, Brain, and MCP boundary |

@@ -14,7 +14,7 @@ Repeat the field and relation checks using [[Studio/Read-only Studio Verificatio
 | Field | MongoDB type and default | MCP and observed behavior |
 | --- | --- | --- |
 | Title · `title` | String, null | Required to create over MCP. Trimmed 1–300 characters. Optional on update. |
-| Subtitle · `subtitle` | String, null | Optional string, up to 4096 characters. Studio uses a textarea. |
+| Subtitle · `subtitle` | String, null | Optional string, up to 4096 characters. Studio uses a textarea. MyBlogs requires a 3–4 sentence article summary; this is an editorial requirement, not an MCP schema constraint. See [[Guides/Search Discoverability and Publication Readiness]]. |
 | Categories · `category` | One ObjectId → `ArticleCategories`, null | Optional 24-digit hex string or null. Single selection. Expanded object on reads, with category body additionally included in preview. Example `688e11bd8d44ff42b43a4101`, Frontend Geliştirme. |
 | Article URL · `path` | String, empty | Optional trimmed string, 1–250 characters, Unicode letters/numbers, underscores and hyphens. Public route `/yazi/{path}`. Example `nextjs-react-ssr-csr-isr-karsilastirma`. |
 | Keywords · `keywords` | String, empty | Optional text up to 4096 characters. Studio expects comma-separated text. |

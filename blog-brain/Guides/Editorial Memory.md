@@ -33,3 +33,7 @@ For each significant feedback or editorial decision, record date, article/asset 
 A rejected image and a stated correction apply to the exact example first. Promote a rule when the user specifies a general preference or comparable evidence warrants it. Record the decision and update the specific canonical guide, leaving example histories intact. Keep actionable rules discoverable through [[Guides/Editorial Workflow]] and [[Guides/Article Image System]]. Do not infer approval for publishing or a specific asset from approval of a style.
 
 Follow [[Articles/Published Article Register]] for observed published records and [[Guides/Editorial Performance and Learning]] for measured outcome reviews.
+
+## 2026-12-23 — Subtitle, language and bibliography
+
+The user requires a 3–4 sentence article-summary subtitle, minimum necessary conjunctions/prepositions/postpositions throughout all authored fields, grammatically correct meaningful sentence construction, and a final public bibliography table with source titles and links. SEO must be researched and incorporated into drafting, review, handoff and maintenance. Apply [[Guides/Technical Writing Craft]], [[Guides/Concise Communication and Grammar]] and [[Guides/Search Discoverability and Publication Readiness]] to every new article and substantive revision. Correct failed fields through the existing rewrite loop.

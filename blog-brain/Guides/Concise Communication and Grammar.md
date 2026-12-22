@@ -9,6 +9,14 @@ tags:
 
 Use these rules for all human-facing Blog Brain outputs: blog articles, summaries, subtitles, instructions, responses, review notes and operational updates. The vault remains English; each output follows the user's prompt language or explicit language selection. Apply [[Guides/Language and Communication]] and [[Guides/Technical Writing Craft]]. Source basis and observed gaps are recorded in [[Research/Language and Communication Quality Research]].
 
+## Mandatory all-field editorial gate
+
+Use the smallest number of conjunctions, prepositions and postpositions needed for grammatically complete, idiomatic and technically unambiguous expression. This is mandatory across all authored article fields and reader-facing materials: title, subtitle, body, headings, captions, alt text, table cells, cover text, metadata, review notes, instructions and responses. No field is exempt from the language pass. Preserve official source titles, code, exact quotations, product identifiers and natural compact labels as literal evidence.
+
+Before accepting a sentence, identify its subject or implied actor, finite predicate, intended object or complement, and the relation between clauses. Check meaning, subject–predicate agreement, word order, tense, case and pronoun references. If removing a connector would make the sentence incomplete, awkward, ambiguous or false, keep the minimum necessary connector or rewrite the whole sentence. Do not create meaningless fragments to meet an arbitrary word count. Labels and alt text may use short, natural descriptive phrases when their function calls for them.
+
+Reject and rewrite any draft field with unnecessary connector chains, unclear syntax or weakened technical meaning. Re-read the corrected text aloud in the resolved language. Confirm causality, conditions, negation, alternatives and sequence survived. Mandatory grammar and connector checks must pass before delivery through [[Guides/Article Evaluation and Rewrite]].
+
 ## 1. Build a sentence around one thought
 
 - Start with the subject or relevant context and a clear predicate. Place the action close to the actor. In Turkish, use natural language order rather than mechanically imposing English syntax.
@@ -56,7 +64,8 @@ Choose the shortest complete response that serves the actual user request.
 | Operational status | Observed result, relevant evidence or verification, then any unresolved issue or requested next action. |
 | Decision / comparison | Recommended or selected option first, concrete rationale, meaningful alternatives and trade-offs where requested. |
 | Technical guidance | State the task/result and conditions, give executable steps where appropriate, then how to verify and recover from failures. |
-| Article title/subtitle/summary | Say what the reader learns or achieves. Keep the summary concise and scoped, adding information beyond the title without repeating it. |
+| Article title/summary | Say what the reader learns or achieves. Keep the summary concise and scoped, adding information beyond the title without repeating it. |
+| Studio subtitle | Exactly three or four complete summary sentences. Give the central answer early, add the meaningful mechanism and expected outcome, then an essential constraint when useful. Check the actual metadata excerpt. |
 | Review / feedback | State the material finding and its reader consequence, cite the evidence, then identify the specific correction. |
 
 - Lead with the useful result, action or decision. Avoid restating the request, announcing the plan repeatedly, or filling an answer with general introductions.

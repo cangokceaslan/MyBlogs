@@ -24,9 +24,16 @@ Set `status` using the [[Articles/Article Index#Article queue|article queue stag
 - Prerequisite, related article and follow-up links with their reader purpose; see [[Guides/Content Relationships]]
 - Author voice and original contribution, following [[Guides/Author Voice and Writing Quality]] and [[Guides/Technical Writing Craft]]
 
+## Search intent and discoverability
+
+- Primary query/reader intent, language and locale, date checked, search result observations and unique contribution:
+- Relevant related terms and verified internal links:
+- Title, subtitle opening excerpt, canonical path, category, keywords, media and existing overlap review:
+- Technical/preview checks, actual observations or pending checks using [[Guides/Search Discoverability and Publication Readiness]]:
+
 ## Narrative plan
 
-- Working title and subtitle, both tied to the article promise
+- Working title and exactly 3–4 complete subtitle sentences, tied to the article promise. First approximately 155 characters reviewed for metadata.
 - Opening approach (actual result, concrete problem, meaningful question or observed surprise)
 - Planned long-form depth and approximate prose length, with a rationale based on the reader and scope. Apply [[Guides/Long-form Article Development]].
 - Section questions in dependency order; first useful example, prerequisites, conditions, evidence, verification and relevant failure branches.
@@ -66,17 +73,18 @@ Link a [[Templates/Visual Brief|visual brief]] for each needed asset. Record pla
 
 ## Studio body
 
-<!-- Place only publication Markdown between this heading and the review section. -->
+<!-- Place only publication Markdown between this heading and the review section. End the narrative with the subject-specific process overview, then the Sources/Kaynakça heading and a two-column table of verified source titles and clickable links. Keep internal editorial evidence outside the body. -->
 
 ## Editorial review
 
 - [ ] Reader goal, language and scope are confirmed. Apply [[Guides/Language and Communication]] to sentences, terminology and captions.
-- [ ] Headline, subtitle, opening and first example make the same promise. The selected narrative recipe serves the reader and the original contribution is visible. Use [[Research/Technical Blog Voice#Open with a result or a question the reader can test|the opening review]].
+- [ ] Headline, 3–4 sentence subtitle, opening and first example make the same promise. The complete subtitle and metadata excerpt are reviewed. The selected narrative recipe serves the reader and the original contribution is visible. Use [[Research/Technical Blog Voice#Open with a result or a question the reader can test|the opening review]].
 - [ ] Technical claims, source links, code and caveats are reviewed. Link the [[Templates/Peer Review|peer review]] and its decision.
 - [ ] Author voice, paragraph craft and anti-AI-slop writing review passed. [[Guides/Concise Communication and Grammar]] applied to sentence construction and localization. Central examples and reader-facing conditions recorded.
 - [ ] [[Templates/Article Quality Review]] passed for the latest complete revision. Reader-question map, staged depth, verification and failure paths are covered. The closing process overview links the stages without a generic conclusion heading.
 - [ ] All blocking and required-revision findings resolved through [[Guides/Article Evaluation and Rewrite]]. The latest rewritten candidate has been reviewed again.
 - [ ] Media, alt text and rights are reviewed; cover quality score and actual preview evidence are linked.
+- [ ] Final public bibliography uses the required two-column source-title/link format. All authored fields pass the mandatory grammar and low-connector review. [[Guides/Search Discoverability and Publication Readiness]] checks passed or are accurately pending when they require authorized preview.
 - [ ] [[Studio/Studio Handoff]] fields are ready. Keywords serialize as comma-separated text.
 
 ## Evaluation and rewrite record

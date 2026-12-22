@@ -76,11 +76,11 @@ Use [[Guides/Article Image System]] for illustrations that explain actual mechan
 
 ## Stage 5 — Close with a process overview
 
-Every full article closes with a useful, subject-specific view of the process or reasoning. A standalone body section titled **Conclusion**, **Sonuç**, **Sonuç olarak**, or a generic equivalent is prohibited. Also avoid disguising the same repetitive conclusion under a generic summary heading.
+Every full article closes its narrative with a useful, subject-specific view of the process or reasoning. After this overview, append the required final two-column public bibliography under Sources/Kaynakça in the article language, following [[Guides/Technical Writing Craft#Public references table]]. A standalone body section titled **Conclusion**, **Sonuç**, **Sonuç olarak**, or a generic equivalent is prohibited. Also avoid disguising the same repetitive conclusion under a generic summary heading.
 
 Choose a natural heading in the resolved article language that describes the last practical decision or complete process. Examples of suitable heading approaches include `Önbellek akışını üretimde doğrulamak`, `Bir prompt değişikliğini release kararına bağlamak`, `Migrasyon öncesinden doğrulanmış geçişe`, or an English equivalent specific to the topic. These are illustrative headings, not standard copy.
 
-The final section should:
+The last narrative section should:
 
 - Reconnect the stages using their real dependencies, from the initial problem or setup to the verified result.
 - Show the main decision points, checks and relevant recovery branches so the reader can apply the process independently.

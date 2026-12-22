@@ -33,7 +33,7 @@ The author is a technical educator addressing readers directly. Prefer practical
 
 ## Editorial review
 
-Read the title, subtitle, opening, staged body and closing process overview as one promise. Identify any sentence that could fit an unrelated technical article and revise it to convey specific meaning. Check facts and code before polishing voice. Review the actual localized draft using [[Templates/Peer Review]] and the mandatory [[Guides/Article Evaluation and Rewrite]] loop.
+Read the title, three-to-four sentence subtitle, opening, staged body and closing narrative process overview as one promise. Apply the all-field grammar gate and verify the final bibliography. Identify any sentence that could fit an unrelated technical article and revise it to convey specific meaning. Check facts and code before polishing voice. Review the actual localized draft using [[Templates/Peer Review]] and the mandatory [[Guides/Article Evaluation and Rewrite]] loop.
 
 As new user-approved writing becomes available, record examples and the observed transferable preference in [[Guides/Editorial Memory]]. Never borrow passages verbatim from past public articles as filler.
 

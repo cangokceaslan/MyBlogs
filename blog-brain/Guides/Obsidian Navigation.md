@@ -12,6 +12,7 @@ Start at [[README|Blog Brain Home]], then choose a hub that matches the task.
 | Hub | Follow these connections |
 | --- | --- |
 | [[Research/Research Index]] | Working findings → translated source notes → editorial or visual guidance |
+| [[Guides/Search Discoverability and Publication Readiness]] · [[Research/Search Discoverability Evidence]] | Query intent → Studio fields → final references → publication and measurement |
 | [[Guides/Editorial Workflow]] | Reader questions and evidence → detailed article brief → complete draft → evaluation and rewrite → handoff |
 | [[Guides/Long-form Article Development]] · [[Guides/Article Evaluation and Rewrite]] | Depth and stages → reader coverage → process overview → quality decision and revision loop |
 | [[Articles/Article Index]] | Article records → brief, review, and Studio handoff |

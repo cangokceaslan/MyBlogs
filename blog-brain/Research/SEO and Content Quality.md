@@ -1,6 +1,6 @@
 # SEO and Content Quality
 
-Working summary of [[Research/Source Notes/SEO and Quality Side Chat]].
+Working summary of [[Research/Source Notes/SEO and Quality Side Chat]]. For the mandatory current workflow and 2026-12-23 source refresh, see [[Guides/Search Discoverability and Publication Readiness]] and [[Research/Search Discoverability Evidence]].
 
 - **Intent and value:** Identify the reader's question and expected outcome. Use their terminology naturally. Add first-hand experience, testing, analysis or a worked comparison. Include enough detail to complete the reader's task.
 - **Title and structure:** Keep titles distinct, clear, accurate and short enough to scan. Establish one clear page heading and organize subsections around questions or decisions. Check that the title and opening deliver the same promise.

@@ -19,7 +19,9 @@ Apply after every complete draft and after each rewrite, alongside [[Templates/P
 | Narrative architecture: appropriate article recipe, substantive planned depth and logical staged progression | | |
 | Reader-question coverage: every essential question has an explicit answer and location in the body | | |
 | Stage completeness: prerequisites, purpose, method, rationale, result, verification and relevant failure/decision conditions | | |
-| Closing process overview: topic-specific final heading, connected steps/checkpoints and concrete next decision; no generic Conclusion or Sonuç | | |
+| Closing process overview: topic-specific last narrative heading, connected steps/checkpoints and concrete next decision; no generic Conclusion or Sonuç | | |
+| Subtitle and bibliography: 3–4 complete summary sentences, useful metadata excerpt, final title/link table | | |
+| Search discoverability: intent, unique contribution, field mapping, internal links, actual preview and technical evidence or labeled pending checks | | |
 | Scanning: meaningful headings, first sentences, links, essential emphasis and captions | | |
 | Author voice: natural language, terminology, specificity, no repetitive or generic prose | | |
 | Concise communication and grammar: focused sentences, unnecessary connectors removed, correct local spelling/punctuation, meaning preserved | | |
@@ -34,10 +36,13 @@ Apply after every complete draft and after each rewrite, alongside [[Templates/P
 - [ ] A reader who scans the title, subtitle and headings can find the main answer. A reader following the main example can identify prerequisites, the purpose and method of each stage, expected outcome, verification and any critical limitation.
 - [ ] The reader-question map has been checked against the actual body. Missing essential explanations, transitions, setup, meaningful failure scenarios or decision criteria have been corrected.
 - [ ] The article has developed sufficient long-form depth for its scope, with a documented length rationale and no padding.
-- [ ] The final body section uses a topic-specific process overview linking the stages, success checks, boundaries and next practical decision. A generic Conclusion, Sonuç or equivalent section is absent.
+- [ ] The last narrative section uses a topic-specific process overview linking the stages, success checks, boundaries and next practical decision. A generic Conclusion, Sonuç or equivalent section is absent.
+- [ ] The final body section is the localized Sources/Kaynakça bibliography. It contains a two-column Markdown table of actual source titles and verified clickable links, with primary evidence cited near material claims.
+- [ ] The Studio subtitle contains exactly 3–4 grammatically complete summary sentences. The first approximately 155 characters give a useful standalone description.
+- [ ] [[Guides/Search Discoverability and Publication Readiness]] was checked; actual publication checks awaiting authorized access are labeled.
 - [ ] Original contribution and article-specific insight are visible; generic filler and redundant explanation have been removed.
 - [ ] Output language, terms, titles, links and figure descriptions are correct.
-- [ ] [[Guides/Concise Communication and Grammar|Sentence and grammar review]] completed. Heavy sentences, repeated conjunctions and postpositions and empty clauses were inspected; genuine causal/conditional links and technical scope remain intact.
+- [ ] [[Guides/Concise Communication and Grammar|Sentence and grammar review]] completed. All authored fields passed a minimal necessary connector and grammar check. Each sentence has a clear actor or context and predicate. Unnecessary conjunctions, prepositions and postpositions were removed through grammatical rewrites; genuine causal/conditional links and technical scope remain intact.
 - [ ] The summary/opening leads with the useful result and does not repeat the title or later paragraphs unnecessarily.
 - [ ] The intended Studio body uses supported Markdown, no duplicate article title or internal metadata, and actual render, narrow layout and media checks are recorded or explicitly pending.
 - [ ] All mandatory dimensions pass for this exact version. Any required revision was rewritten and a fresh full evaluation passed. A previous pass is not sufficient after material edits.

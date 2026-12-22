@@ -6,7 +6,7 @@ Obsidian owns durable editorial decisions. Each future request starts with one a
 | --- | --- | --- |
 | Coordinator | Topic and reader goal | Scope, article language, assignment boundaries, stage decision |
 | Researcher | Questions and target versions | Claim ledger with exact source sections and open questions |
-| Writer | Approved scope, reader question map and evidence | Detailed staged Markdown body, worked example, closing process overview, and revision summary |
+| Writer | Approved scope, reader question map and evidence | Detailed staged Markdown body, three-to-four sentence subtitle, worked example, closing process overview, final title/link bibliography, and revision summary |
 | Visual editor | Outline and visual briefs | Cover and body asset specifications with alt text and review notes |
 | Reviewer | Complete draft revision, reader questions, evidence and visuals | [[Templates/Peer Review|Peer review]] and [[Templates/Article Quality Review|quality evaluation]] with locations, severity, evidence and pass/revise/blocker decision |
 | Studio operator | Reviewed handoff and authorization | Draft preview and actual IDs or URLs if authorized at a later stage |

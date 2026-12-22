@@ -15,9 +15,17 @@ Apply [[Guides/Long-form Article Development]] to article depth, prerequisites, 
 ## Title, subtitle and visible structure
 
 - Identify the specific technology or problem and the reader benefit. A result-based, question-led or specific explanatory title can all work. Avoid unproven superlatives, misleading scope, clickbait, arbitrary years and repeated keywords.
-- The subtitle is a self-contained, concise value statement. It adds the relevant outcome, conditions or what will be learned. Keep the central promise consistent with the opening and cover. Never introduce a claim absent from the article.
+- The Studio subtitle is a self-contained summary of exactly **three or four complete sentences** in the resolved article language. Sentence one gives the central problem or answer and scope. The following sentences give the mechanism or distinctive contribution and reader outcome, with a fourth sentence for a meaningful limitation or decision when useful. Put the essential description in the first approximately 155 characters for Studio metadata. Do not repeat the title, use filler, or promise material absent from the body. The whole visible subtitle must pass the grammar gate and the truncated metadata preview. See [[Guides/Search Discoverability and Publication Readiness]].
 - Write H2/H3 headings in natural sentence case appropriate to the output language, with meaningful technical words up front. Use question headings when they naturally match a reader's problem. Do not add headings such as “Introduction”, “Benefits”, “Detailed explanation” or “Conclusion” automatically.
 - Read only the title, subtitle, headings, first sentence of each section and captions. A scanning reader should be able to find the answer, example, constraints and result. Add a table of contents only if useful for a long piece and the actual anchors render correctly.
+
+### Subtitle calibration example
+
+Illustrative Turkish summary for an article explaining API latency measurement. Use an actual verified example in the article.
+
+> Bir API isteğinin süresi gecikmenin kaynağını her zaman göstermez. Bu yazıda istemci süresini sunucu ölçümünden ayırmayı öğreneceksin. Örnek isteklerle ölçüm noktalarını belirleyeceksin. Sonuçları aynı koşullarda karşılaştırabileceksin.
+
+The four sentences form one concise summary. Each has a clear job. The opening identifies the mechanism within the metadata budget, and the last two sentences describe the practical work and outcome. An article-specific summary must match the actual verified body and chosen reader address.
 
 ## Paragraphs and sentence-level craft
 
@@ -59,3 +67,15 @@ Examples use hypothetical contexts. Verify technical details in the actual artic
 - Place figures and captions beside the claim or concept they explain. Use alt text and adjacent explanation for technical visuals. For interactive examples, confirm available renderer support first or use an accessible static series, code-and-output pair, or link to an openly available verified demo. Do not presume arbitrary JSX/MDX, scripts or heading anchors work in Studio.
 
 Use [[Templates/Article Quality Review]] to perform the separate skimming, paragraph, localization and rendered checks. Sources: [Google Technical Writing paragraphs](https://developers.google.com/tech-writing/one/paragraphs), [Google self-editing](https://developers.google.com/tech-writing/two/editing), [NN/g scanning](https://www.nngroup.com/articles/layer-cake-pattern-scanning/), [Vercel copywriting guidelines](https://vercel.com/design/guidelines#copywriting), [[Studio/Studio Handoff]].
+
+## Public references table
+
+Every complete article and substantive revision ends with a public bibliography section titled **Sources** in English, **Kaynakça** in Turkish, or its natural equivalent in the article language. Preserve the subject-specific process overview as the last narrative section. Put the bibliography immediately after it as the final body section. Do not add a generic Conclusion or Sonuç heading.
+
+Use a simple Markdown table with exactly these two functional columns, localized to the article language. Give the verified source's accurate title or a faithful concise title and a working clickable Markdown link.
+
+| Source title | Link |
+| --- | --- |
+| Google Technical Writing — Short sentences | [Short sentences](https://developers.google.com/tech-writing/one/short-sentences) |
+
+This row illustrates the required format using a verified source. Include it in an article only if it actually supports that article. Use distinct, descriptive link text or the readable source URL in the Link column. Include every distinct external source used as article evidence, deduplicate identical destinations, preserve section/version anchors when meaningful, and order by first relevant use or logical reading order. Verify the title and destination together. Keep the source links near the supported claims as well. Internal editorial notes, access tokens, unverified URLs and unused sources stay outside the published table. Do not turn reader-facing related articles into evidence citations unless they support a claim. Review Markdown rendering and narrow layout through [[Studio/Studio Handoff]].

@@ -29,7 +29,7 @@ Do not invent a scenario, failure, research method, data, author experience or b
 
 A useful opening answers what the reader gets and why it matters in their own situation. Start with a compact credible result, a concrete problem, a specific behavioral question, or an observed surprise. Technical terms belong in the opening when the reader needs them; lengthy background follows the main promise.
 
-Choose headline, subtitle (Studio summary) and opening together. The headline carries the identifying technology, concrete outcome or question. The subtitle adds scope or value. The opening supplies the context and first useful finding. Avoid repeating the same sentence in all three.
+Choose headline, subtitle (Studio summary) and opening together. The headline carries the identifying technology, concrete outcome or question. The subtitle summarizes the article in exactly three or four complete sentences, leading with the central answer and useful scope. Apply the field rules in [[Guides/Technical Writing Craft#Title, subtitle and visible structure]] and [[Guides/Search Discoverability and Publication Readiness]]. The opening supplies the context and first useful finding. Avoid repeating the same sentence in all three.
 
 For a substantial article, orient the reader to the key insight, scope and progression near the opening. A concise early summary is useful when the reader needs a map of several stages. Avoid a redundant TL;DR and generic introduction. Plan the distinct closing process overview using [[Guides/Long-form Article Development#Stage 5 — Close with a process overview]].
 

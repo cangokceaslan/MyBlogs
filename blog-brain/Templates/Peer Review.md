@@ -15,7 +15,7 @@ Apply [[Guides/Technical Example Validation]] plus [[Guides/Engineering Evidence
 - Read the body without access to editorial notes. Compare it with the planned reader-question map and locate each essential answer.
 - Check depth, prerequisites, purpose, logical order, reasoning, examples, expected results and verification. Identify meaningful failure cases, diagnostics, recovery or decision branches the reader still needs.
 - Check that a reader can follow the central process without filling in an unstated step. Record the location and precise unanswered question wherever they would have to guess.
-- Evaluate the closing subject-specific process overview. It connects the actual stages, checkpoints, relevant conditions and next reader decision. Flag a generic Conclusion, Sonuç, or repetitive recap section for rewriting.
+- Evaluate the closing subject-specific narrative process overview and final title/link Sources table. It connects the actual stages, checkpoints, relevant conditions and next reader decision. Flag a generic Conclusion, Sonuç, or repetitive recap section for rewriting.
 
 ## Blog pass
 
@@ -24,6 +24,10 @@ Apply [[Guides/Article Structure and Narrative]], [[Guides/Author Voice and Writ
 - Read the opening without the brief. Write one sentence describing who the article helps and what it promises.
 - Identify where the example becomes useful and where the reader first needs context or has to reread. Keep specific author observations that explain the reasoning.
 - Perform the [[Guides/Concise Communication and Grammar|language and communication pass]]: flag heavy sentences, redundant conjunction/postposition chains, unclear predicates, unnecessary repetition, and localized spelling or punctuation errors. Keep essential logical links and verify the rewrite against the source. Flag wording that feels translated, generic, or unexpectedly formal for the intended language. Check terminology and sentence clarity against [[Guides/Language and Communication]]. Explain the effect on the reader.
+
+## SEO and field pass
+
+Check the actual title, three-to-four sentence subtitle, metadata excerpt, final bibliography and search intent against [[Guides/Search Discoverability and Publication Readiness]]. Verify field-wide grammatical correctness and minimal necessary connectors. Review bibliography titles and targets, internal links, and available rendered search metadata. Record unverified live checks as pending.
 
 ## Visual and publication preview pass
 

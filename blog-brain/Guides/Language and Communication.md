@@ -2,7 +2,7 @@
 
 The vault's working notes are in English. Resolve the output language from the user’s prompt for every task. An explicit output-language request takes precedence. Write all reader-facing content, including articles, titles, summaries, cover copy, diagram labels, captions and responses, in that language. Record its language code in the brief. Keep internal vault documentation in English and preserve exact product names, code symbols and quoted evidence. This guide records editorial preferences for blog copy, visual explanations, and communication about the work.
 
-Apply [[Guides/Concise Communication and Grammar]] for sentence-level clarity, conjunction/postposition reduction, localized spelling and concise output structure. Use [[Guides/Author Voice and Writing Quality]] for the observed author profile and anti-AI-slop writing review.
+Apply [[Guides/Concise Communication and Grammar]] as a mandatory all-field gate. Minimize authored conjunctions, prepositions and postpositions, preserve essential grammatical and logical links, and rewrite defective sentences rather than deleting words mechanically. Apply the same rule to every output field, caption, table and metadata value. Use [[Guides/Author Voice and Writing Quality]] for the observed author profile and anti-AI-slop writing review.
 
 ## Clear sentences
 
