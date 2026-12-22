@@ -37,3 +37,7 @@ Follow [[Articles/Published Article Register]] for observed published records an
 ## 2026-12-23 — Subtitle, language and bibliography
 
 The user requires a 3–4 sentence article-summary subtitle, minimum necessary conjunctions/prepositions/postpositions throughout all authored fields, grammatically correct meaningful sentence construction, and a final public bibliography table with source titles and links. SEO must be researched and incorporated into drafting, review, handoff and maintenance. Apply [[Guides/Technical Writing Craft]], [[Guides/Concise Communication and Grammar]] and [[Guides/Search Discoverability and Publication Readiness]] to every new article and substantive revision. Correct failed fields through the existing rewrite loop.
+
+## 2026-12-23 — Turkish alphabet
+
+The user requires standard Turkish alphabet letters in all authored Turkish content, without circumflex or other non-Turkish letter variants. Apply [[Guides/Language and Communication#Turkish alphabet policy]] during drafting, visual production, review and Studio handoff.

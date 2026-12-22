@@ -10,7 +10,7 @@ Apply these rules with [[Guides/Visual Design System]], [[Guides/Article Image S
 
 ## Output language
 
-Keep the Obsidian knowledge base in English. Resolve reader-facing language from the user's prompt, with explicit language instructions taking precedence. Use that language consistently for headlines, subtitles, summaries, diagram labels, legends, captions and alt text. Product names, API identifiers and exact quoted evidence retain their original spelling.
+Keep the Obsidian knowledge base in English. Resolve reader-facing language from the user's prompt, with explicit language instructions taking precedence. Use that language consistently for headlines, subtitles, summaries, diagram labels, legends, captions and alt text. Product names, API identifiers and exact quoted evidence retain their original spelling. Apply [[Guides/Language and Communication#Turkish alphabet policy]] to all authored Turkish visual copy. Inspect the rendered headline and labels for circumflex and other non-Turkish letter variants.
 
 ## Typography and composition
 

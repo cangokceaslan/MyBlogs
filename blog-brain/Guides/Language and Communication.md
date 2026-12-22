@@ -13,6 +13,12 @@ Apply [[Guides/Concise Communication and Grammar]] as a mandatory all-field gate
 
 For example, “Önbellek geçersiz kılma işleminin gerçekleştirilmesinin ardından görünümün yeniden değerlendirilmesi gerekmektedir” becomes “Önbelleği geçersiz kıldıktan sonra sayfayı yeniden kontrol edin.”
 
+## Turkish alphabet policy
+
+Use the 29-letter Turkish alphabet for authored Turkish words. The MyBlogs house style prohibits circumflex letters (â, î, û and their uppercase forms) and other non-Turkish letter variants in Turkish prose. Use forms such as “zeka”, “imkan” and “kağıt”. If removing a circumflex makes the meaning ambiguous, rewrite the phrase or choose an unambiguous Turkish expression, such as “devam ediyor” when describing an ongoing process. Keep standard Turkish letters ç, ğ, ı, İ, ö, ş and ü.
+
+Apply this rule to every authored Turkish field, including headlines, subtitles, article body, keywords, captions, alternative text, cover copy, diagram labels and reader-facing messages. Preserve exact technical identifiers, URLs, established foreign technical terms, proper names and verbatim source quotations when their original spelling is necessary. Review the final rendered text and images for prohibited characters before acceptance.
+
 ## Turkish terminology
 
 1. Use an established Turkish equivalent when it is natural for the intended reader and preserves the technical meaning.

@@ -263,3 +263,7 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 - Established exactly 3–4 complete summary sentences in Studio subtitle, minimum necessary connectors in every authored field, grammatical sentence construction, and final localized source-title/link table following the topic-specific narrative overview. Integrated all requirements into drafting, peer review, mandatory re-evaluation and Studio handoff.
 - Verified current Search Central documentation in Chrome on people-first quality, title links/snippets, Article structured data, Discover, generative AI search, Core Web Vitals, Search Console, Search Essentials, starter guide, canonical URLs, sitemaps, image SEO, crawlable links and spam policies. Checked Google Technical Writing short sentences. Recorded source-specific findings in [[Research/Search Discoverability Evidence]] and implemented the mandatory [[Guides/Search Discoverability and Publication Readiness]].
 - Rechecked Studio source for subtitle description cleaning and title threshold; no live article updates, Search Console access or ranking results were performed. Validate the new gates on the next actual reviewed article and its authorized Studio preview.
+
+## 2026-12-23 · Turkish alphabet house style
+
+- Added the mandatory 29-letter Turkish alphabet rule for authored Turkish text and visuals. Integrated the check into grammar, cover typography, evaluation, Studio handoff and quality review. Exact technical and source strings retain their required spelling.

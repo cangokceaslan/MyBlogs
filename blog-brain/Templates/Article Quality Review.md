@@ -43,6 +43,7 @@ Apply after every complete draft and after each rewrite, alongside [[Templates/P
 - [ ] Original contribution and article-specific insight are visible; generic filler and redundant explanation have been removed.
 - [ ] Output language, terms, titles, links and figure descriptions are correct.
 - [ ] [[Guides/Concise Communication and Grammar|Sentence and grammar review]] completed. All authored fields passed a minimal necessary connector and grammar check. Each sentence has a clear actor or context and predicate. Unnecessary conjunctions, prepositions and postpositions were removed through grammatical rewrites; genuine causal/conditional links and technical scope remain intact.
+- [ ] All authored Turkish fields and rendered visuals pass [[Guides/Language and Communication#Turkish alphabet policy]]. Circumflex letters and other non-Turkish letter variants are absent from Turkish prose; ambiguous phrases are rewritten.
 - [ ] The summary/opening leads with the useful result and does not repeat the title or later paragraphs unnecessarily.
 - [ ] The intended Studio body uses supported Markdown, no duplicate article title or internal metadata, and actual render, narrow layout and media checks are recorded or explicitly pending.
 - [ ] All mandatory dimensions pass for this exact version. Any required revision was rewritten and a fresh full evaluation passed. A previous pass is not sufficient after material edits.

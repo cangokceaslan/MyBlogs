@@ -50,6 +50,7 @@ Review a sentence that joins three or more separate propositions, uses several c
 - Use periods between independent propositions. Follow TDK comma conventions around conjunctions such as ve, veya, yahut and ya … ya, repeated conjunction structures and bağlaç da/de. A comma does not repair an overly long sentence. Apply punctuation to actual grammatical structure; avoid English comma conventions in Turkish.
 - Review apostrophes in proper names, abbreviations and foreign technical terms according to actual usage and spelling rules. Keep exact code, identifiers, product names, file paths, error messages, quotations and command syntax unchanged. Use code formatting for literal technical tokens instead of altering their spelling.
 - Maintain consistent person, formality and technical terminology. Avoid switching between “sen”, “siz”, impersonal language and “biz” without a meaningful change of audience or author perspective.
+- Enforce [[Guides/Language and Communication#Turkish alphabet policy]] across all authored Turkish fields. Flag circumflex letters (â, î, û, Â, Î, Û) and other non-Turkish variants; rewrite ambiguous phrases.
 - Check Turkish characters (ı/i, İ/I, ş, ç, ğ, ö, ü), vowel harmony, spacing, repeated words and typographic punctuation. Use the spelling guide for the actual output language when not writing in Turkish.
 
 See the official TDK sources in [[Research/Language and Communication Quality Research]]. Use the source rules for orthography; this guide's concision rules are editorial choices.
