@@ -22,7 +22,7 @@ Apply [[Guides/Technical Example Validation]] plus [[Guides/Engineering Evidence
 Apply [[Guides/Article Structure and Narrative]], [[Guides/Author Voice and Writing Quality]] and [[Guides/Technical Writing Craft]]: check reader-intent recipe, original contribution, specificity, repeated claims, logical section order, meaningful headings, generic filler and natural author voice.
 
 - Read the opening without the brief. Write one sentence describing who the article helps and what it promises.
-- Identify where the example becomes useful and where the reader first needs context or has to reread. Keep specific author observations that explain the reasoning.
+- Verify that the technical explanation precedes illustrative cases and remains understandable when examples are skipped. Flag recurring fictional scenarios or headings organized around a case for revision. Identify where an example becomes useful and where the reader first needs context or has to reread. Keep specific author observations that explain the reasoning.
 - Perform the [[Guides/Concise Communication and Grammar|language and communication pass]]: flag heavy sentences, redundant conjunction/postposition chains, unclear predicates, unnecessary repetition, and localized spelling or punctuation errors. Keep essential logical links and verify the rewrite against the source. Flag wording that feels translated, generic, or unexpectedly formal for the intended language. Check terminology and sentence clarity against [[Guides/Language and Communication]]. Apply [[Guides/Natural Technical Writing Standard]] to record repetitive patterns, transferable filler, rhythm, source integrity and corrections. Explain the effect on the reader.
 
 ## SEO and field pass

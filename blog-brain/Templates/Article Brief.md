@@ -36,7 +36,7 @@ Set `status` using the [[Articles/Article Index#Article queue|article queue stag
 - Working title and exactly 3–4 complete subtitle sentences, tied to the article promise. First approximately 155 characters reviewed for metadata.
 - Opening approach (actual result, concrete problem, meaningful question or observed surprise)
 - Planned long-form depth and approximate prose length, with a rationale based on the reader and scope. Apply [[Guides/Long-form Article Development]].
-- Section questions in dependency order; first useful example, prerequisites, conditions, evidence, verification and relevant failure branches.
+- Section questions in technical dependency order; prerequisites, mechanism, conditions, evidence, verification and relevant failure branches. Plan brief examples after their technical explanations.
 - Topic-specific closing process overview heading, connected stages, checkpoints, decision and next reader action. Avoid a generic Conclusion or Sonuç heading.
 - If useful, a concise early summary and a verified table of contents only where supported
 
@@ -47,7 +47,7 @@ Set `status` using the [[Articles/Article Index#Article queue|article queue stag
 | | | | | | | open |
 
 - Draft prose length and scope rationale:
-- Stage that contains the first concrete example:
+- Technical explanation preceding each illustrative case or example; any brief opening example and its purpose:
 - Closing process overview format and heading:
 - Reader questions needing research before drafting:
 
@@ -80,7 +80,7 @@ Link a [[Templates/Visual Brief|visual brief]] for each needed asset. Record pla
 - [ ] Reader goal, language and scope are confirmed. Apply [[Guides/Language and Communication]] to sentences, terminology and captions.
 - [ ] Headline, 3–4 sentence subtitle, opening and first example make the same promise. The complete subtitle and metadata excerpt are reviewed. The selected narrative recipe serves the reader and the original contribution is visible. Use [[Research/Technical Blog Voice#Open with a result or a question the reader can test|the opening review]].
 - [ ] Technical claims, source links, code and caveats are reviewed. Link the [[Templates/Peer Review|peer review]] and its decision.
-- [ ] Author voice, paragraph craft and anti-AI-slop writing review passed. [[Guides/Concise Communication and Grammar]] applied to sentence construction and localization. Central examples and reader-facing conditions recorded.
+- [ ] Author voice, paragraph craft and anti-AI-slop writing review passed. [[Guides/Concise Communication and Grammar]] applied to sentence construction and localization. Supporting examples and reader-facing conditions recorded. The main technical narrative stands on its own without an illustrative case.
 - [ ] [[Templates/Article Quality Review]] passed for the latest complete revision. Reader-question map, staged depth, verification and failure paths are covered. The closing process overview links the stages without a generic conclusion heading.
 - [ ] All blocking and required-revision findings resolved through [[Guides/Article Evaluation and Rewrite]]. The latest rewritten candidate has been reviewed again.
 - [ ] Media, alt text and rights are reviewed; cover quality score and actual preview evidence are linked.

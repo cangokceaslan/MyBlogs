@@ -15,7 +15,8 @@ Apply after every complete draft and after each rewrite, alongside [[Templates/P
 | Reader promise: title, subtitle, opening, cover and first example agree | | |
 | Distinctive usefulness: a specific original contribution for the intended reader | | |
 | Technical truth: material claims, release status, source and conditions; inferences marked | | |
-| Example and evidence: central examples checked or appropriately bounded; benchmarks/diagrams traceable | | |
+| Example and evidence: supporting examples checked or appropriately bounded; benchmarks/diagrams traceable | | |
+| Technical-first narrative: concepts and mechanisms explained before illustrative cases, examples proportionate and the main body independently understandable | | |
 | Narrative architecture: appropriate article recipe, substantive planned depth and logical staged progression | | |
 | Reader-question coverage: every essential question has an explicit answer and location in the body | | |
 | Stage completeness: prerequisites, purpose, method, rationale, result, verification and relevant failure/decision conditions | | |
@@ -34,7 +35,8 @@ Apply after every complete draft and after each rewrite, alongside [[Templates/P
 - [ ] Central promise is true and fulfilled within the stated scope.
 - [ ] Material facts and necessary evidence are verified or explicitly bounded. No invented observations, metrics, citations or test results.
 - [ ] Central code, commands, output and environmental conditions are checked or explicitly described as an untested illustration where appropriate.
-- [ ] A reader who scans the title, subtitle and headings can find the main answer. A reader following the main example can identify prerequisites, the purpose and method of each stage, expected outcome, verification and any critical limitation.
+- [ ] A reader who scans the title, subtitle and headings can find the main answer. A reader can identify prerequisites, the purpose and method of each stage, expected outcome, verification and any critical limitation from the technical explanation.
+- [ ] General technical explanation precedes illustrative cases; any opening case is at most a brief orientation. The main article is organized around the technical topic, and the explanation remains complete when examples are skipped. An explicitly requested case study or project tutorial may use its real implementation as the organizing subject. See [[Guides/Article Structure and Narrative#Technical explanation first]].
 - [ ] The reader-question map has been checked against the actual body. Missing essential explanations, transitions, setup, meaningful failure scenarios or decision criteria have been corrected.
 - [ ] The article has developed sufficient long-form depth for its scope, with a documented length rationale and no padding.
 - [ ] The last narrative section uses a topic-specific process overview linking the stages, success checks, boundaries and next practical decision. A generic Conclusion, Sonuç or equivalent section is absent.

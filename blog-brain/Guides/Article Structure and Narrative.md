@@ -8,6 +8,14 @@ tags:
 
 Start from one reader job, one central question, a distinctive contribution and a verifiable result. Use [[Research/Technical Blog Editorial Benchmarks]] to choose the narrative approach. Preserve the author's practical teaching voice in [[Guides/Author Voice and Writing Quality]]. This is an adaptable editorial system. Apply [[Guides/Long-form Article Development]] to the depth, stages and closing process overview of each published article.
 
+## Technical explanation first
+
+For all ordinary technical articles and substantive revisions, organize the main narrative around the subject's concepts, mechanisms, APIs, implementation stages, constraints and decisions. Explain each relevant technical point in its own terms before illustrating it with a case, business scenario or fictional project. A brief opening example of one or two sentences may establish the problem when it genuinely helps; move immediately to the technical explanation.
+
+Use compact, self-contained examples after the corresponding explanation or a clearly identified practical example section after the necessary concepts. Include only the context, code and result needed to demonstrate the point. Avoid carrying a single invented e-commerce, authentication, logistics or other domain scenario through the article, repeatedly referring back to it, or choosing headings and technical scope to serve that scenario. Use subject-specific headings that remain meaningful without any example. Readers should be able to skip the examples and still understand the technical explanation, its conditions and its practical implications.
+
+An explicitly requested case study, project walkthrough or hands-on tutorial may use a central implementation because it is part of the reader's stated goal. Actual investigations may present their observed evidence and timeline. Even in those formats, explain the relevant technical concept before each application and keep incidental story context short. A topic that can be explained directly does not need a fictional case.
+
 ## Choose a primary reader intent
 
 | Article type | Reader wants | Opening and suggested progression | Exit check |
@@ -35,9 +43,9 @@ For a substantial article, orient the reader to the key insight, scope and progr
 
 ## Outline and narrative flow
 
-1. Map the essential reader questions to planned sections, evidence and expected outcomes using [[Guides/Long-form Article Development#Stage 1 — Scope and reader questions]]. Put the first useful answer or example near the start.
+1. Map the essential reader questions to planned sections, evidence and expected outcomes using [[Guides/Long-form Article Development#Stage 1 — Scope and reader questions]]. Put the first useful technical answer near the start. Place illustrative examples after the relevant explanation.
 2. Choose the section order from the reader's knowledge dependencies. Each H2 answers one meaningful reader question; use H3 for genuine subdivisions. Avoid identical H2 titles across unrelated articles.
-3. Introduce a concept with its behavior, then the term, then the mechanism as needed. Use an example to make the difference tangible before listing all options. Add a deliberately selected failure or boundary case where the reader could otherwise make the wrong choice.
+3. Introduce a concept with its behavior, then the term and the mechanism as needed. Explain relevant technical options and conditions, then use a brief example to make the difference tangible. Add a deliberately selected failure or boundary case where the reader could otherwise make the wrong choice.
 4. Where an explanation becomes difficult to follow, identify the smallest source-grounded illustration, comparison table or code/output pair that clarifies it. Follow [[Guides/Article Image System]] and [[Guides/Engineering Evidence and Examples]].
 5. Connect sections through real dependencies: the previous result raises the next question, or a limitation motivates the next experiment. Remove repetitive summaries and generic transitions.
 6. Finish with a topic-specific process or reasoning overview that links the stages, verification points, boundaries and next decision. A section headed Conclusion, Sonuç or an equivalent generic conclusion is prohibited. Use a useful subject-specific heading.
@@ -48,8 +56,8 @@ Topic: CSS Scroll Snap. For a concept article, the reader wants to understand wh
 
 Possible Turkish title: “CSS Scroll Snap ile kayan kartları nasıl hizalarsın?”
 
-Opening approach (illustrative, not tested output): “Yatay kayan bir kart listesinde kaydırmayı bıraktığında bir kart yarım görünüyorsa, kaydırma alanına snap noktaları tanımlayabilirsin. CSS Scroll Snap ile her kaydırmanın belirli bir hizaya oturmasını sağlayan küçük bir örnek üzerinden başlayalım.”
+Opening approach (illustrative, not tested output): “CSS Scroll Snap, kaydırma alanındaki öğelerin tanımlanan snap noktalarına hizalanmasını sağlar. Hizalama, kaydırma kapsayıcısının ve içindeki öğelerin CSS özellikleriyle belirlenir.”
 
-Possible sequence: sample behavior → scroll container property → child alignment → center vs start comparison → overflow and accessibility considerations → use case. Use a verified demo or code and output. Do not begin with the history of CSS, list every scroll property, or claim unsupported behavior.
+Possible sequence: mechanism → scroll container property → child alignment → center vs start comparison → overflow and accessibility considerations → compact carousel example → practical decision. Use a verified demo or code and output. Do not begin with the history of CSS, list every scroll property, or claim unsupported behavior.
 
 Record the selected recipe, one-sentence reader promise, original contribution, planned depth, opening approach, staged reader-question map and closing overview in [[Templates/Article Brief]]. Evaluate the finished candidate using [[Guides/Article Evaluation and Rewrite]].

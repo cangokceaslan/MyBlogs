@@ -45,3 +45,7 @@ The user requires standard Turkish alphabet letters in all authored Turkish cont
 ## 2026-12-23 · Category and article composition variety
 
 The user requested substantially different compositions across category and article covers, with recognizable official technology logos where the technology is the subject of an article (TypeScript was the example). Apply [[Guides/Visual Design System#Vary art direction deliberately]], [[Guides/Category Cover Art Direction]] and [[Guides/Technology Icons and Brand Assets]]. This updated preference supersedes earlier modest-layout-variation guidance while retaining the approved headline font and editorial quality.
+
+## Technical explanation before examples
+
+The user requested that illustrative cases appear after the technical concepts have been explained, or remain very brief when introducing the topic. Do not organize an entire ordinary technical article around a fictional use case. Apply [[Guides/Article Structure and Narrative#Technical explanation first]] to the outline, staged drafting and mandatory quality review. Cases support the topic; explicitly requested project tutorials and actual case studies retain their appropriate structure.

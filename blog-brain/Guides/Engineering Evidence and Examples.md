@@ -36,8 +36,8 @@ State the question before the numbers. Provide enough method to interpret the re
 
 ## Explanation through examples
 
-- One clear phenomenon at a time; maintain a small consistent scenario across successive examples.
-- State the baseline or prediction, change one meaningful variable, show the output or result, then explain the mechanism and implications.
+- Explain the general technical mechanism and applicable conditions first. Illustrate one phenomenon at a time with a minimal example when useful. Keep case context local to the example and follow [[Guides/Article Structure and Narrative#Technical explanation first]].
+- After the explanation, state the baseline or prediction, change one meaningful variable, and show the output or result. Connect the observation to the already explained mechanism and implications.
 - Introduce edge cases at the point where the mental model needs refinement. Choose the ones that materially affect the reader's decision or successful implementation.
 - Use technical visuals where the relationship requires them; prefer source-grounded diagrams, authentic screenshots, tested outputs, and captions that tell the reader what to notice.
 - Interactive learning from MDX-based blogs is a transferable pedagogy, not authorization to inject executable code into Studio. Use compatible static code/outputs or a tested external demo when the rendering capability is unavailable.

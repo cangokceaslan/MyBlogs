@@ -26,7 +26,7 @@ For a full article brief, use [[Templates/Article Brief]].
 - Original contribution and example; apply [[Guides/Author Voice and Writing Quality]] and [[Guides/Technical Writing Craft]]
 - Selected reader-intent recipe and opening from [[Guides/Article Structure and Narrative]]
 - Planned long-form depth and prose length rationale using [[Guides/Long-form Article Development]]
-- Reader questions and staged outline, first useful example, relevant checks, failure/decision boundaries and subject-specific closing process overview
+- Reader questions and staged outline, technical explanations followed by brief supporting examples, relevant checks, failure/decision boundaries and subject-specific closing process overview
 
 ## Reader question map
 

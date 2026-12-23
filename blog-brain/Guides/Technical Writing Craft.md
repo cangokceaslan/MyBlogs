@@ -42,7 +42,7 @@ The four sentences form one concise summary. Each has a clear job. The opening i
 - Explain the concrete reason behind a recommendation, especially when a simpler or more familiar approach exists. Share a genuine observation or experiment when available; attribute another author's observation to that author.
 - Expose the turning point in an investigation and the piece of evidence that changed the conclusion. If an attempted approach failed, describe what it taught and why it was discarded only when it actually happened.
 - A useful analogy explains an unfamiliar behavior without inventing its internals. State the relevant mapping and important limit. Follow with the actual technical mechanism.
-- Prefer one strong illustrative code example over many unrelated snippets. Explain the important lines, output and why the change works. The reader should know what to inspect before they run or compare the example.
+- Explain the technical concept and its behavior before introducing a supporting code example. Prefer a compact relevant example over many unrelated snippets or an extended fictional case. Explain the important lines, output and why the change works. The reader should know what to inspect before they run or compare the example.
 - Do not write separate prose that merely paraphrases every code line or table row. Use prose to explain the result, implications, limits and relevant next decision.
 
 ## Worked micro-edits
