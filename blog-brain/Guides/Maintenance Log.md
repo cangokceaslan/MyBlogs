@@ -292,8 +292,3 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 ## 2026-12-23 · Composition diversity and authentic technology marks
 
 - Updated the category and article visual systems, research and quality gates, brief templates, and editorial memory to require materially distinct compositions and verified central technology logos in article covers. Verified TypeScript’s official branding page in Chrome and linked the asset entry point. Reviewed affected note links and the applicable square and landscape export rules.
-
-## 2026-12-23 · Restore editorial cover direction
-
-- Reverted the rejected visual-production experiment and its calibration rules. Retained the three rejected outcomes as concise negative reference feedback.
-- Added a shorter reference-led production path to the existing art direction and category guides. Preserved research, exact formats, authentic logos, varied composition and necessary quality checks. The revised approach awaits a new visual request for aesthetic validation.

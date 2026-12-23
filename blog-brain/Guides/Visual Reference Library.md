@@ -25,8 +25,4 @@ Use these examples to calibrate style rather than copying a composition. Each ex
 | [[Guides/Examples/Redis Cache-Aside Cover Example]] | Revisions requested | Too similar to the approved reference in palette and composition; improvised technology icons look unrealistic. Vary color and layout modestly while retaining typography, and source authentic assets. |
 | [[Guides/Examples/Three Topic Cover Calibration]] | B-tree and blue-green rejected; CSS Subgrid awaiting approval | Technical accuracy and tidy boxes are insufficient. Prioritize a real compelling hero and editorial aesthetics. Use fixed examples to verify improvements. |
 
-| 2026-12-23 software testing category, TypeScript satisfies, HTTP/2 covers | All three rejected by the user | Decorative test pyramid lacked software identity; paper stencil and added TypeScript title felt disconnected from the subject; HTTP/2 frame diagram resembled an instructional slide. Preserve real editorial character and meaningful technical visual detail. See [[Guides/Editorial Art Direction#Reference-led production]]. |
-
-The rejected files remain local in the user's Downloads/MyBlogs-Visual-Calibration-2026-12-23 folder. They are negative references only. Their correct dimensions and readable text did not establish visual acceptance.
-
 When the user gives feedback, store the exact example/version and decision here or in the linked example, capture the lesson in [[Guides/Editorial Memory]], and update shared design guidance only when the feedback generalizes. Preserve rejected examples as negative references; never promote them as preferred templates.

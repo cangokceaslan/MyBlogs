@@ -8,16 +8,6 @@ tags:
 
 A cover must be technically credible and visually desirable as an independent editorial image. A correct diagram, aligned grid or successful score for text alone does not establish aesthetic quality. Apply the user-approved [[Guides/Examples/View Transitions Cover Example]] visual character and the research in [[Research/Editorial Design Benchmarks]].
 
-## Reference-led production
-
-Use the actual approved [[Guides/Examples/View Transitions Cover Example]] image as the primary quality benchmark. Open it alongside relevant topic material before composing the prompt. Carry forward its editorial finish, prominent headline, layered real-looking technical context and meaningful subject. Select the palette and layout independently for the new topic.
-
-Choose a visual subject the reader can recognize as relevant even before reading the headline. Prefer a real interface, actual code or protocol artifact, recognizable technical object, or visually faithful demonstration of the mechanism. For abstract subjects, start with a concrete usage scenario. Reject literal craft metaphors (paper stencils, toy blocks, decorative relief pyramids) and bare diagram treatments when they lose the technical identity. Keep the visual context rich enough to support the headline without crowding it.
-
-Produce one complete, intentional composition with the headline integrated into the art direction. Use a verified original mark when a named technology is central. Controlled typography, logos and screenshots are useful when precision requires them; make their position, scale, lighting and surrounding space part of the original composition. Avoid adding a disconnected title to generic generated artwork.
-
-Keep the normal production path short: inspect the approved image and the most relevant primary visual evidence, choose the strongest concept, generate one candidate, then inspect that actual candidate at full and card size. Combine factual, aesthetic, crop and export checks in that review. Compare against the approved visual and the specific rejected examples in [[Guides/Visual Reference Library]]. If the core visual concept fails, change the concept; if only exact text, a mark or alignment fails, correct that layer. Generate additional candidates only when a specific defect requires it. Use existing research and verified assets when still applicable, and avoid duplicate review loops, mandatory contact sheets or multiple generation runs for every cover. Complete authorized delivery after the final candidate passes the applicable checks.
-
 ## Decide the visual idea before generation
 
 After the source research, write one sentence describing what the reader should see and understand, and one sentence about why the selected image would be compelling even without the headline. Find a meaningful central subject from the article's own visual evidence: a real interface or screenshot crop, recognizable product or component, source-derived visual behavior, or relevant original illustration. Choose how the subject and short title will fit together. If the idea reads like a documentation schematic or presentation slide, explore a stronger editorial concept before committing.
@@ -35,7 +25,7 @@ Choose a restrained, topic-specific palette, surface treatment, lighting or illu
 
 ## Aesthetic review and recovery
 
-Before handing over a draft, assess two distinct aspects in one review with [[Templates/Cover Quality Review]]:
+Before handing over a draft, perform two distinct reviews with [[Templates/Cover Quality Review]]:
 
 1. Mechanical and factual review: verify exact dimensions, language, alignment, spacing, text density, asset provenance and technical relationships.
 2. Editorial aesthetic review: inspect the whole image at full size and thumbnail, compare with the approved cover and appropriate trendsetter principles. Ask whether the image attracts attention through the subject, has one clear focal composition, feels designed rather than assembled from generic boxes, and has enough contrast, warmth or depth without unrelated ornament.

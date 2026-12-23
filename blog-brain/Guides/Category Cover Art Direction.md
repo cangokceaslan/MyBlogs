@@ -14,10 +14,6 @@ Apply this mandatory standard to category creation and category-cover replacemen
 2. Inspect at least two relevant primary visual references where available: official architecture diagrams, technical documentation illustrations, actual product screenshots, or original technical artifacts. Include a relevant editorial design reference for composition. Record the source, specific observed material, technical relationship, permitted use and intended adaptation in [[Templates/Visual Brief]]. Search for visual evidence as well as textual sources. Use alternatives when a source is unavailable.
 3. Define a single recognizable subject, visual mechanism, composition, palette, materials and crop. The relationship must be traceable to the inspected sources and appropriate to the entire category. Generate original editorial artwork with ImageGen; use the evidence to ground the composition and preserve technical meaning. Avoid copying third-party artwork and proprietary screens as decorative material.
 
-## Category concept selection
-
-Use the category's real technical subject and article collection as the visual starting point. Choose a recognizable editorial scene or technical artifact that communicates the domain with no embedded title, then compose it for the square master and listing crop. A decorative pyramid representing test levels is a rejected example: its shape survives cropping, but the software-testing identity disappears. Prefer a visually credible testing context derived from actual test tooling or a representative testing scenario. Follow [[Guides/Editorial Art Direction#Reference-led production]] for a single strong candidate and targeted correction.
-
 ## Format and composition
 
 - Export exactly **1080 × 1080 px PNG** for current MyBlogs category covers. Recheck the live presentation before changing the standard. Current listing cards use a centered 4:5 crop and the category detail hero uses a square image.
