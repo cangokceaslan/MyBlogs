@@ -12,7 +12,7 @@ A cover must be technically credible and visually desirable as an independent ed
 
 After the source research, write one sentence describing what the reader should see and understand, and one sentence about why the selected image would be compelling even without the headline. Find a meaningful central subject from the article's own visual evidence: a real interface or screenshot crop, recognizable product or component, source-derived visual behavior, or relevant original illustration. Choose how the subject and short title will fit together. If the idea reads like a documentation schematic or presentation slide, explore a stronger editorial concept before committing.
 
-Choose a restrained, topic-specific palette, surface treatment, lighting or illustrative medium, and visual framing. Keep the established heavy condensed headline character consistent. Apply the shared grid and vary arrangement, shapes, colors and scale according to the topic. Do not force dark backgrounds, warm accents, server racks, plants, repeated icon tiles or the same two-row composition into unrelated subjects.
+Choose a restrained, topic-specific palette, surface treatment, lighting or illustrative medium, and visual framing. Keep the established heavy condensed headline character consistent. Apply the shared grid and vary arrangement, shapes, colors, scale, viewpoint, focal geometry and visual medium substantially according to the topic. Compare distinct concepts with the current gallery and recent article covers before committing to one. Do not force dark backgrounds, warm accents, server racks, plants, repeated icon tiles or the same two-row composition into unrelated subjects.
 
 ## Composition standards
 

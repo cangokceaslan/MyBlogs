@@ -288,3 +288,7 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 ## 2026-12-23 · Category cover art direction
 
 - Verified public category gallery and hero geometry against live Studio assets. Added category-specific original artwork, research, crop and visual acceptance requirements. Linked the standard from category creation, image production and Studio schema.
+
+## 2026-12-23 · Composition diversity and authentic technology marks
+
+- Updated the category and article visual systems, research and quality gates, brief templates, and editorial memory to require materially distinct compositions and verified central technology logos in article covers. Verified TypeScript’s official branding page in Chrome and linked the asset entry point. Reviewed affected note links and the applicable square and landscape export rules.

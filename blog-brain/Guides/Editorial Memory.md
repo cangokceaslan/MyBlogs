@@ -41,3 +41,7 @@ The user requires a 3–4 sentence article-summary subtitle, minimum necessary c
 ## 2026-12-23 — Turkish alphabet
 
 The user requires standard Turkish alphabet letters in all authored Turkish content, without circumflex or other non-Turkish letter variants. Apply [[Guides/Language and Communication#Turkish alphabet policy]] during drafting, visual production, review and Studio handoff.
+
+## 2026-12-23 · Category and article composition variety
+
+The user requested substantially different compositions across category and article covers, with recognizable official technology logos where the technology is the subject of an article (TypeScript was the example). Apply [[Guides/Visual Design System#Vary art direction deliberately]], [[Guides/Category Cover Art Direction]] and [[Guides/Technology Icons and Brand Assets]]. This updated preference supersedes earlier modest-layout-variation guidance while retaining the approved headline font and editorial quality.

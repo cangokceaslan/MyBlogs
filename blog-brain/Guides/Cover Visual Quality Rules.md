@@ -50,8 +50,8 @@ Use [[Templates/Cover Quality Review]] to score the actual version and document 
 - [ ] Exact title, localized characters, line breaks, baseline, spacing and contrast are correct.
 - [ ] Text density is controlled; a brief headline dominates, optional supporting copy adds meaning, and no unnecessary explanatory blocks or duplicate labels compete with it.
 - [ ] Outer margins, column edges, baselines, panel padding, gutters, and spacing follow one deliberate grid. Important elements have adequate breathing room and no accidental overlap or clipping.
-- [ ] Every recognizable technical element is verified and relevant; charts and UI come from actual evidence. Named technology marks and generic symbols use appropriate verified source assets rather than generated imitations.
-- [ ] Palette and composition suit the article and do not unnecessarily repeat recent covers; headline typeface and visual identity remain consistent.
+- [ ] Every recognizable technical element is verified and relevant; charts and UI come from actual evidence. A central named technology or product appears through its authentic official mark when editorial use is permitted. The logo is legible, exact and meaningfully integrated. Document any unavailable or restricted mark; never generate an approximation.
+- [ ] Palette, dominant composition structure, focal subject treatment and framing visibly differ from recent covers. Compare the actual images; a recolored template or substituted logo fails. Headline typeface and editorial quality remain consistent.
 - [ ] No meaningless placeholder UI, fabricated information, pseudo-text, decorative AI motifs or uncontrolled glow; purposeful depth, accent lighting and detail are preserved.
 - [ ] Shapes, icons, strokes, spacing, connectors and lighting are coherent.
 - [ ] The background supports the cover rather than competing with the headline.

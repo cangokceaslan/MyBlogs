@@ -24,8 +24,8 @@ Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Re
 
 - [ ] Topic-specific visual research inspected and material permissions recorded.
 - [ ] All important visible labels, claims, relationships and code are accurate; localized copy is correct.
-- [ ] Technology logos and semantic icons match verified original assets or appropriate text labels; no generated replicas.
-- [ ] Topic-specific palette and composition vary from recent covers unless intentionally part of a series; headline typeface and weight remain consistent.
+- [ ] The authentic, recognizable official mark for the central named technology/product is included when permitted; mark source, clear space, placement and thumbnail legibility are verified. Any restricted or unavailable official mark is documented and handled truthfully.
+- [ ] The candidate is visibly different from the recent collection in dominant composition structure and subject treatment as well as other topic-led design attributes. Recoloring or replacing a logo on an identical template fails. Article headline typeface and weight remain consistent; a deliberate series can justify a shared structure.
 - [ ] Aesthetic review passes independently of factual and mechanical checks; the cover has a compelling editorial visual subject and avoids generic presentation-style diagrams. See [[Guides/Editorial Art Direction]].
 - [ ] Exact 1920 × 1080 cover export, intended MIME and filename verified.
 - [ ] No material synthetic artifact, invented evidence, important overlap or accidental crop.
