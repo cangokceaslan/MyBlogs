@@ -22,7 +22,11 @@ Follow [[Guides/Article Image System]] for article covers and [[Guides/Category 
 - [[Guides/Technology Icons and Brand Assets|Technology asset source board]]: central named technology/product, required official mark, exact URL, permission, thumbnail-legible placement and source comparison; document exceptions where editorial use is unavailable
 - Production method, prompt and iteration history
 - Layer manifest (background, sourced subject, schematic, headline/labels, contrast treatment), editable source or exact layer placement where available
-- Candidate comparison and selected visual rationale
+- Candidate comparison and selected visual rationale; contact sheet or thumbnail observations (current category collection / recent articles), explicit structural differences, rejected concepts and reasons
+- Palette and lighting rationale, viewpoint, material, focal silhouette and intentional detail
+- Actual artifact verification: file properties, exact text and source mark checks, target crop, aesthetic review, defect and corrected layer; record tool limits and reviewer mode
+- Inline visual plan by article section, reader question and text equivalent where applicable
+- Run and calibration record: attempts, elapsed time when observed, actual export and user feedback status
 - Apply [[Templates/Cover Quality Review]] for article covers and the acceptance gate in [[Guides/Category Cover Art Direction]] for category covers; record full resolution, article 320 × 180 or category centered 4:5 and square hero previews, desktop/mobile card and applicable sharing preview status, defects and corrections
 - Article path or Studio ID, prior cover ID for replacements, and versioned export name
 - Asset origin, source page, creator or tool, and material changes

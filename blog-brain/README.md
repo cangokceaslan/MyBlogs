@@ -23,6 +23,7 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | [[Guides/Category Creation and Taxonomy]] · [[Studio/Studio Category Dataset]] · [[Studio/Studio Category Schema]] | Create distinct topic-led categories using the live taxonomy and verified Studio fields |
 | [[Studio/Studio Handoff]] | Prepare the fields, media, and preview review |
 | [[Guides/Article Image System]] · [[Guides/Visual Design System]] · [[Guides/Visual Production]] | Research, compose, generate and verify editorial visuals using the approved design direction |
+| [[Guides/Visual Production Review and Calibration]] · [[Research/Visual Production Evaluation Evidence]] | Art direction, gallery comparison, official asset layers, final artifact tests, responsive delivery and visual calibration |
 | [[Guides/Visual Reference Library]] · [[Guides/Technology Icons and Brand Assets]] · [[Templates/Cover Quality Review]] | Approved reference examples, authentic assets, quality scoring and actual surface preview |
 | [[Guides/Editorial Art Direction]] · [[Research/Editorial Design Benchmarks]] | Trendsetter-informed visual concepts and independent aesthetic review |
 | [[Guides/Natural Technical Writing Standard]] | Mandatory natural technical narrative, contextual defect checks, Turkish edits and evidence-based rewrite gate |

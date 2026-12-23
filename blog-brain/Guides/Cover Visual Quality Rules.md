@@ -8,6 +8,8 @@ aliases:
 
 # Cover Visual Quality Rules
 
+Apply [[Guides/Visual Production Review and Calibration]] for the actual artifact and repair checks. Article-specific copy and dimensions below apply to article covers; category covers use [[Guides/Category Cover Art Direction]].
+
 The user described version 04 of [[Guides/Examples/MCP Cover Example]] as still looking AI-generated, then rejected version 05 after its visual complexity was reduced. Preserve the reference’s rich technical visual context and strong headline while removing synthetic artifacts. Treat a sparse text poster or bare flowchart as a failed cover. Apply this rule set to every cover, including candidates inspired by the supplied dark technical reference. Retain the typography and evidence requirements in [[Guides/Cover Typography and Technical Schematics]].
 
 ## Production method

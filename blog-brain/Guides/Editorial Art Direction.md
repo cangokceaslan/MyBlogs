@@ -6,6 +6,8 @@ tags:
 
 # Editorial Art Direction
 
+Complete the art-direction decision and collection-level comparison in [[Guides/Visual Production Review and Calibration]] before production.
+
 A cover must be technically credible and visually desirable as an independent editorial image. A correct diagram, aligned grid or successful score for text alone does not establish aesthetic quality. Apply the user-approved [[Guides/Examples/View Transitions Cover Example]] visual character and the research in [[Research/Editorial Design Benchmarks]].
 
 ## Decide the visual idea before generation

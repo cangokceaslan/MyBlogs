@@ -6,6 +6,8 @@ tags:
 
 # Visual Design System
 
+Use [[Guides/Visual Production Review and Calibration]] for the mandatory concept comparison and production review.
+
 Use this shared system for the visual identity of MyBlogs. The user approved the visual direction of [[Guides/Examples/View Transitions Cover Example]] on 2026-12-21. It is an approved quality and editorial-art-direction reference, not a mandatory color palette or layout. The earlier user-supplied dark, oversized-title thumbnail remains a supplementary art-direction reference. Follow [[Guides/Article Visual Research]] before choosing materials, [[Guides/Editorial Art Direction]] to select a compelling editorial concept and [[Guides/Cover Visual Quality Rules]] for final review. Learn transferable principles from the inspected Vercel, Linear and Stripe examples in [[Research/Editorial Design Benchmarks]].
 
 ## Design tokens and layout

@@ -28,6 +28,7 @@ Use these English notes for day-to-day editorial work. Working summaries link to
 | Choosing and placing tables, diagrams, and images | [[Research/Visual-Storytelling-Side]] | |
 | Accessible images, diagrams and charts | [[Research/Accessible Visuals]] | |
 | Blog cover composition, generation briefs, and crop review | [[Research/Blog Cover Art]] | |
+| Visual evaluation, responsive production and image discovery | [[Research/Visual Production Evaluation Evidence]] | [[Guides/Visual Production Review and Calibration]] |
 | Image provenance, reuse, and attribution | [[Research/Visual Provenance and Attribution]] | |
 
 Apply findings in [[Guides/Editorial Workflow]], [[Guides/Language and Communication]], and [[Guides/Visual Production]]. The [[Research/Source Notes/Research Provenance Index|research provenance index]] records where the earlier notes came from.

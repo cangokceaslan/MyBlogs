@@ -22,6 +22,8 @@ Evaluate published article usefulness and discovery independently from pre-publi
 
 Record sources, date ranges, URLs, segment, definitions, denominators and missing information. Use a consistent comparison group and equivalent time windows. Baseline before changing a cover or headline where possible; avoid attributing a change to the cover when query mix, position, subject, distribution or seasonality changed. No fabricated metrics; missing is a distinct state.
 
+Use the fixed visual calibration protocol in [[Guides/Visual Production Review and Calibration]]. Track the reviewed candidate, actual first-pass result, attempts, elapsed time when observed, defect class and user feedback; distinguish self-review and confirmed user approval.
+
 ## Review loop
 
 1. Choose the reader outcome and hypothesis, for example a clearer cover improves recognition on a card, or a tested demo improves reader usefulness.

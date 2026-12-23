@@ -6,6 +6,8 @@ tags:
 
 # Category Cover Art Direction
 
+Follow [[Guides/Visual Production Review and Calibration]] for collection comparison, production layers, artifact review and calibration. The category-specific export and crop rules here take precedence.
+
 Apply this mandatory standard to category creation and category-cover replacement. Category covers represent a durable technical subject and its article collection. Follow [[Research/Category Cover Format and Visual Research]] for the verified public presentation. The category-specific dimensions and typography below take precedence over article-cover defaults.
 
 ## Research before generation

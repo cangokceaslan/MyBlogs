@@ -9,6 +9,8 @@ aliases:
 
 # Article Image System
 
+Follow the mandatory [[Guides/Visual Production Review and Calibration]] for art direction, collection comparison, layer assembly, actual file evaluation, repair and calibration.
+
 Category covers follow [[Guides/Category Cover Art Direction]], including their own dimensions, crop, typography and acceptance criteria.
 
 
