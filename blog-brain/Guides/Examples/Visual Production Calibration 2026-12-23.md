@@ -40,3 +40,5 @@ Use the official TypeScript logo from the [branding page](https://www.typescript
 - Inline visual candidates: a test-scope comparison diagram for the category's introductory article, a copyable TypeScript code example and resulting type comparison, and a labeled HTTP/2 frame sequence with equivalent explanatory prose.
 
 No acceptance rate, publication lift, or reviewer score is claimed. Preserve the actual editor's response when received and update the applicable rules through [[Guides/Visual Production Review and Calibration]].
+
+macOS Vision OCR independently returned `TS`, `satisfies`, `TİPİ KORU` for the TypeScript cover and `HTTP/2`, `ÇOKLU AKIŞ` for the HTTP/2 cover. No text was detected on the category master. File header inspection confirmed PNG and JPEG formats.
