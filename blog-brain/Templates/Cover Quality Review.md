@@ -7,7 +7,7 @@ tags:
 
 Link the [[Templates/Visual Brief]], reviewed export version, approved reference and intended article. Apply [[Guides/Visual Design System]] and [[Guides/Cover Visual Quality Rules]].
 
-Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Record an actual observation for each score. Updated editorial threshold: at least 14 of 16 points, no zero, aesthetic quality scored 2, and applicable hard gates passed. Earlier approved example scores remain recorded under the earlier rubric. Mechanical scores cannot compensate for insufficient aesthetic quality. Record the actual reviewer and evaluation mode. For explicitly authorized automatic delivery apply the artifact quality gate and repair loop without an additional editorial pause; record human approval only when actually given. Calibrate this threshold on more approved samples.
+Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Record an actual observation for each score. Updated editorial threshold: at least 14 of 16 points, no zero, aesthetic quality scored 2, and applicable hard gates passed. Earlier approved example scores remain recorded under the earlier rubric. Mechanical scores cannot compensate for insufficient aesthetic quality. The human editor approves the specific version. Calibrate this threshold on more approved samples.
 
 | Dimension | Score | Observation / correction |
 | --- | --- | --- |
@@ -19,8 +19,6 @@ Score each dimension 0 (fails), 1 (needs a targeted revision), or 2 (passes). Re
 | Thumbnail legibility and contrast | | |
 | Full-size finish and visual storytelling | | |
 | Independent aesthetic quality (distinctive hero, visual balance, material or imagery quality, intentional composition beyond a documentation slide) | | |
-
-In addition, apply [[Guides/Visual Production Review and Calibration]] to the exact final raster, including its collection comparison, actual tool checks and versioned corrections.
 
 ## Hard gates
 

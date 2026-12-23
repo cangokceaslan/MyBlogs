@@ -293,6 +293,7 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 
 - Updated the category and article visual systems, research and quality gates, brief templates, and editorial memory to require materially distinct compositions and verified central technology logos in article covers. Verified TypeScript’s official branding page in Chrome and linked the asset entry point. Reviewed affected note links and the applicable square and landscape export rules.
 
-## 2026-12-23 · Visual production and evaluation upgrade
+## 2026-12-23 · Restore editorial cover direction
 
-- Added a mandatory art-direction, collection comparison, verified material, layered production, artifact review, repair, inline visual planning, export and calibration procedure. Reconciled category and article dimensions in the shared visual production guide and linked workflow briefs and review gates.
+- Reverted the rejected visual-production experiment and its calibration rules. Retained the three rejected outcomes as concise negative reference feedback.
+- Added a shorter reference-led production path to the existing art direction and category guides. Preserved research, exact formats, authentic logos, varied composition and necessary quality checks. The revised approach awaits a new visual request for aesthetic validation.

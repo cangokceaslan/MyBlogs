@@ -6,8 +6,6 @@ tags:
 
 # Category Cover Art Direction
 
-Follow [[Guides/Visual Production Review and Calibration]] for collection comparison, production layers, artifact review and calibration. The category-specific export and crop rules here take precedence.
-
 Apply this mandatory standard to category creation and category-cover replacement. Category covers represent a durable technical subject and its article collection. Follow [[Research/Category Cover Format and Visual Research]] for the verified public presentation. The category-specific dimensions and typography below take precedence over article-cover defaults.
 
 ## Research before generation
@@ -15,6 +13,10 @@ Apply this mandatory standard to category creation and category-cover replacemen
 1. Read the actual category by ID, its description, keywords, live article assignments and neighboring categories. Inspect the current public category hero and collection cards. Identify the category's scope and a single visual idea that distinguishes it.
 2. Inspect at least two relevant primary visual references where available: official architecture diagrams, technical documentation illustrations, actual product screenshots, or original technical artifacts. Include a relevant editorial design reference for composition. Record the source, specific observed material, technical relationship, permitted use and intended adaptation in [[Templates/Visual Brief]]. Search for visual evidence as well as textual sources. Use alternatives when a source is unavailable.
 3. Define a single recognizable subject, visual mechanism, composition, palette, materials and crop. The relationship must be traceable to the inspected sources and appropriate to the entire category. Generate original editorial artwork with ImageGen; use the evidence to ground the composition and preserve technical meaning. Avoid copying third-party artwork and proprietary screens as decorative material.
+
+## Category concept selection
+
+Use the category's real technical subject and article collection as the visual starting point. Choose a recognizable editorial scene or technical artifact that communicates the domain with no embedded title, then compose it for the square master and listing crop. A decorative pyramid representing test levels is a rejected example: its shape survives cropping, but the software-testing identity disappears. Prefer a visually credible testing context derived from actual test tooling or a representative testing scenario. Follow [[Guides/Editorial Art Direction#Reference-led production]] for a single strong candidate and targeted correction.
 
 ## Format and composition
 

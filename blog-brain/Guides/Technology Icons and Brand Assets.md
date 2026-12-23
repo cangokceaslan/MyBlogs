@@ -6,8 +6,6 @@ tags:
 
 # Technology Icons and Brand Assets
 
-Follow the verified material registry and layer manifest in [[Guides/Visual Production Review and Calibration]].
-
 Use real, recognizable visual assets when an article names a technology, product, platform, database or protocol. A cover for an article centered on a specific named technology or product must include its recognizable official logo when editorial use is permitted. An incidental mention does not require a logo. The user specifically flagged the generated Redis and database symbols in [[Guides/Examples/Redis Cache-Aside Cover Example]] as unconvincing.
 
 ## Source hierarchy
