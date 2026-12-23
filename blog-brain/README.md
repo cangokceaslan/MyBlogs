@@ -19,6 +19,7 @@ This Obsidian vault is the editorial knowledge base for the **MyBlogs** Workspac
 | [[Guides/Agentic Editorial System]] | Coordinate roles, evidence, and human decisions |
 | [[Guides/AgenticOS Integration]] | Understand the installed Workspace, Brain, and MCP boundary |
 | [[Studio/Studio Article Schema]] | Verify field types, relations, defaults, and constraints |
+| [[Guides/Category Cover Art Direction]] · [[Research/Category Cover Format and Visual Research]] | Research-led original category covers, square master and real crop checks |
 | [[Guides/Category Creation and Taxonomy]] · [[Studio/Studio Category Dataset]] · [[Studio/Studio Category Schema]] | Create distinct topic-led categories using the live taxonomy and verified Studio fields |
 | [[Studio/Studio Handoff]] | Prepare the fields, media, and preview review |
 | [[Guides/Article Image System]] · [[Guides/Visual Design System]] · [[Guides/Visual Production]] | Research, compose, generate and verify editorial visuals using the approved design direction |

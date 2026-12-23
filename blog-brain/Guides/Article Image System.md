@@ -9,6 +9,9 @@ aliases:
 
 # Article Image System
 
+Category covers follow [[Guides/Category Cover Art Direction]], including their own dimensions, crop, typography and acceptance criteria.
+
+
 Use this production system for every new article cover, existing-cover replacement, and useful inline image in MyBlogs. Begin with [[Guides/Visual Design System]], the approved [[Guides/Visual Reference Library]], and the article-specific research board. It establishes repeatable art direction and a verifiable handoff for the **Blog Yazısı ve Görsel Hazırlama** and **Makale Görseli Değiştirme** workflows.
 
 > [!important] Before creating an image

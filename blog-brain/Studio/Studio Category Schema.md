@@ -6,6 +6,9 @@ tags:
 
 # Studio Category Schema
 
+Category cover production must pass [[Guides/Category Cover Art Direction]] before upload.
+
+
 Verified on 23 December 2026 using read-only Studio MCP category list and detail responses for all seven live categories, current exposed create/update tool declarations, and the local Studio source at `44854fd`. See [[Studio/Studio Category Dataset]] for the complete baseline and [[Guides/Category Creation and Taxonomy]] for the workflow.
 
 | Field | Current contract and editorial requirement |

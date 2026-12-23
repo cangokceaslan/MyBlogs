@@ -284,3 +284,7 @@ See [[Guides/Vault Maintenance and Delivery]] for delivery checks and [[Guides/O
 ## 2026-12-23 · Visual workflow delivery ownership
 
 - Inspected the AgenticOS Visual Designer role and the three current image workflows. Removed the role-level instruction that deferred authorized Studio delivery to another coordinator. The assigned visual Agent now owns verified upload, scoped image update and readback. Aligned [[Guides/Article Image System]], [[Guides/Agentic Editorial System]] and [[Studio/Studio Handoff]]. Verified the saved Agent identity and workflow delivery instructions. No live Studio mutation was performed during configuration.
+
+## 2026-12-23 · Category cover art direction
+
+- Verified public category gallery and hero geometry against live Studio assets. Added category-specific original artwork, research, crop and visual acceptance requirements. Linked the standard from category creation, image production and Studio schema.

@@ -7,6 +7,9 @@ tags:
 
 # Article Visual Research
 
+For category covers, apply [[Guides/Category Cover Art Direction]] and [[Research/Category Cover Format and Visual Research]] before generation.
+
+
 Visual research is a required pre-production stage for every article cover, replacement cover and inline visual. Complete it before writing the generation prompt or composing the first candidate. The actual article determines the visual materials; a generic visual style reference alone cannot establish the subject.
 
 ## Research in this order

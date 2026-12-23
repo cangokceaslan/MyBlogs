@@ -23,6 +23,7 @@ Use these English notes for day-to-day editorial work. Working summaries link to
 | Natural prose, structural variation, and detection research | [[Research/Natural Technical Writing Research]] | [[Guides/Natural Technical Writing Standard]] |
 | First-person technical blogging practices | [[Research/Technical Blogging Practices]] | |
 | Topic signals and candidate evidence | [[Research/Discovery Register]] | |
+| Category cover dimensions, crop and primary visual evidence | [[Research/Category Cover Format and Visual Research]] | [[Guides/Category Cover Art Direction]] |
 | Live category inventory, article assignments and taxonomy decisions | [[Studio/Studio Category Dataset]] | [[Guides/Category Creation and Taxonomy]] |
 | Choosing and placing tables, diagrams, and images | [[Research/Visual-Storytelling-Side]] | |
 | Accessible images, diagrams and charts | [[Research/Accessible Visuals]] | |
